@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist gettext-domain="motherboard">
+  <enum id="org.gnome.shell.extensions.motherboard.DockPosition">
+    <value nick="bottom" value="0"/>
+    <value nick="top" value="1"/>
+    <value nick="left" value="2"/>
+    <value nick="right" value="3"/>
+    <value nick="floating" value="4"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.motherboard.FileDefaultPaste">
+    <value nick="path" value="0"/>
+    <value nick="file" value="1"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.motherboard.TextAlternateAction">
+    <value nick="plain" value="0"/>
+    <value nick="trim" value="1"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.motherboard.BlurMode">
+    <value nick="auto" value="0"/>
+    <value nick="always" value="1"/>
+    <value nick="off" value="2"/>
+  </enum>
+
+  <enum id="org.gnome.shell.extensions.motherboard.ColorFormat">
+    <value nick="hex" value="0"/>
+    <value nick="rgb" value="1"/>
+    <value nick="hsl" value="2"/>
+  </enum>
+
+  <schema id="org.gnome.shell.extensions.motherboard" path="/org/gnome/shell/extensions/motherboard/">
+    <!-- Appearance & Layout -->
+    <key name="dock-position" enum="org.gnome.shell.extensions.motherboard.DockPosition">
+      <default>'right'</default>
+      <summary>Dock position</summary>
+      <description>Screen edge where the Motherboard drawer docks (bottom, top, left, right, or floating at cursor).</description>
+    </key>
+
+    <key name="show-panel-indicator" type="b">
+      <default>true</default>
+      <summary>Show top bar icon</summary>
+      <description>Display the Motherboard icon in the GNOME top bar.</description>
+    </key>
+
+    <key name="drawer-size" type="i">
+      <default>420</default>
+      <range min="320" max="1000"/>
+      <summary>Drawer thickness</summary>
+      <description>Height (when docked top/bottom) or width (when docked left/right) of the Motherboard drawer in pixels, adjusted by dragging the drawer edge.</description>
+    </key>
+
+    <key name="floating-width" type="i">
+      <default>420</default>
+      <range min="360" max="1400"/>
+      <summary>Floating window width</summary>
+      <description>Width of the floating Motherboard window in pixels, adjusted by dragging its edges or corners.</description>
+    </key>
+
+    <key name="floating-height" type="i">
+      <default>560</default>
+      <range min="320" max="1200"/>
+      <summary>Floating window height</summary>
+      <description>Height of the floating Motherboard window in pixels, adjusted by dragging its edges or corners.</description>
+    </key>
+
+    <key name="edge-margin" type="i">
+      <default>6</default>
+      <range min="0" max="48"/>
+      <summary>Screen edge margin</summary>
+      <description>Empty space in pixels around the Motherboard drawer (0 attaches flush to the screen edges).</description>
+    </key>
+
+    <key name="remember-state" type="b">
+      <default>false</default>
+      <summary>Remember UI state</summary>
+      <description>Remember the active tab, search queries, and selected filters when closing and reopening Motherboard.</description>
+    </key>
+
+    <key name="background-blur" enum="org.gnome.shell.extensions.motherboard.BlurMode">
+      <default>'auto'</default>
+      <summary>Background blur</summary>
+      <description>Enable frosted background blur behind Motherboard (Follow Blur my Shell, Always On, or Off).</description>
+    </key>
+
+    <!-- Clipboard & Persistence -->
+    <key name="history-size" type="i">
+      <default>60</default>
+      <range min="10" max="500"/>
+      <summary>Maximum clipboard history size</summary>
+      <description>Maximum number of unpinned clipboard items to retain.</description>
+    </key>
+
+    <key name="emoji-history-size" type="i">
+      <default>48</default>
+      <range min="8" max="200"/>
+      <summary>Maximum emoji history size</summary>
+      <description>Maximum number of recently used emojis to remember.</description>
+    </key>
+
+    <key name="emoticon-history-size" type="i">
+      <default>48</default>
+      <range min="8" max="200"/>
+      <summary>Maximum emoticon history size</summary>
+      <description>Maximum number of recently used emoticons to remember.</description>
+    </key>
+
+    <key name="symbol-history-size" type="i">
+      <default>48</default>
+      <range min="8" max="200"/>
+      <summary>Maximum symbol history size</summary>
+      <description>Maximum number of recently used Unicode symbols to remember.</description>
+    </key>
+
+    <key name="emoji-skin-tone" type="s">
+      <default>''</default>
+      <summary>Default emoji skin tone</summary>
+      <description>Unicode Fitzpatrick skin tone modifier applied to supported emojis (empty for default yellow).</description>
+    </key>
+
+    <key name="persist-history" type="b">
+      <default>true</default>
+      <summary>Persist history across reboots and logouts</summary>
+      <description>Save clipboard, emoji, emoticon, and symbol history to local disk so it survives logouts and reboots.</description>
+    </key>
+
+    <key name="max-image-size-mb" type="i">
+      <default>15</default>
+      <range min="1" max="50"/>
+      <summary>Maximum image size (MB)</summary>
+      <description>Maximum image payload size in megabytes to capture from the clipboard.</description>
+    </key>
+
+    <key name="detect-file-paths" type="b">
+      <default>true</default>
+      <summary>Detect copied local file paths</summary>
+      <description>Recognize copied text that points to existing local files so you can paste either the file itself or its path.</description>
+    </key>
+
+    <key name="file-default-paste" enum="org.gnome.shell.extensions.motherboard.FileDefaultPaste">
+      <default>'path'</default>
+      <summary>Default file paste action</summary>
+      <description>Whether clicking or pressing Enter on a file item pastes its path or the file itself.</description>
+    </key>
+
+    <key name="text-alternate-action" enum="org.gnome.shell.extensions.motherboard.TextAlternateAction">
+      <default>'plain'</default>
+      <summary>Alternate text paste action</summary>
+      <description>Action performed on Shift+Click or Shift+Enter for text items (paste without formatting or paste trimmed).</description>
+    </key>
+
+    <key name="track-source-app" type="b">
+      <default>true</default>
+      <summary>Track source application</summary>
+      <description>Record and display which application each clipboard item was copied from.</description>
+    </key>
+
+    <key name="enable-app-exclusions" type="b">
+      <default>false</default>
+      <summary>Ignore excluded applications</summary>
+      <description>Skip recording clipboard content copied from applications in the exclusion list.</description>
+    </key>
+
+    <key name="excluded-apps" type="as">
+      <default>['1Password', 'Bitwarden', 'KeePassXC', 'KeePass', 'Proton Pass', 'Secrets', 'Dashlane', 'Enpass', 'NordPass', 'LastPass', 'Seahorse', 'Passwords']</default>
+      <summary>Excluded applications</summary>
+      <description>List of application names or window classes whose clipboard copies should be ignored when exclusions are enabled.</description>
+    </key>
+
+    <key name="auto-paste" type="b">
+      <default>true</default>
+      <summary>Auto-paste on selection</summary>
+      <description>Automatically simulate paste into the previously focused window after choosing an item from Motherboard.</description>
+    </key>
+
+    <key name="enable-copy-color" type="b">
+      <default>true</default>
+      <summary>Enable Copy Color</summary>
+      <description>Show the Copy Color eyedropper button in Motherboard and allow using the Copy Color shortcut.</description>
+    </key>
+
+    <key name="color-copy-format" enum="org.gnome.shell.extensions.motherboard.ColorFormat">
+      <default>'hex'</default>
+      <summary>Copy Color format</summary>
+      <description>Color format copied to the clipboard when picking a color from the screen (hex, rgb, or hsl).</description>
+    </key>
+
+    <key name="incognito-mode" type="b">
+      <default>false</default>
+      <summary>Incognito mode</summary>
+      <description>Temporarily pause clipboard recording.</description>
+    </key>
+
+    <key name="incognito-timeout-minutes" type="i">
+      <default>0</default>
+      <range min="0" max="120"/>
+      <summary>Incognito auto-disable timer (minutes)</summary>
+      <description>Automatically disable Incognito mode after this many minutes (0 disables the timer).</description>
+    </key>
+
+    <key name="auto-clear-hours" type="i">
+      <default>0</default>
+      <range min="0" max="720"/>
+      <summary>Auto-expire unpinned clipboard items (hours)</summary>
+      <description>Automatically remove unpinned clipboard items older than this many hours (0 keeps items until history limit is reached).</description>
+    </key>
+
+    <!-- Global Keyboard Shortcuts -->
+    <key name="shortcut-toggle-board" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;v']</default>
+      <summary>Toggle Motherboard (Clipboard)</summary>
+      <description>Global shortcut to open or close the Motherboard clipboard drawer.</description>
+    </key>
+
+    <key name="shortcut-open-emoji" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;e']</default>
+      <summary>Open Emoji Picker</summary>
+      <description>Global shortcut to open Motherboard directly to the Emoji picker.</description>
+    </key>
+
+    <key name="shortcut-open-emoticon" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;k']</default>
+      <summary>Open Emoticon Picker</summary>
+      <description>Global shortcut to open Motherboard directly to the Emoticons picker.</description>
+    </key>
+
+    <key name="shortcut-open-symbol" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;s']</default>
+      <summary>Open Symbol Picker</summary>
+      <description>Global shortcut to open Motherboard directly to the Symbols picker.</description>
+    </key>
+
+    <key name="shortcut-toggle-incognito" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;p']</default>
+      <summary>Toggle Incognito Mode</summary>
+      <description>Global shortcut to pause or resume clipboard recording.</description>
+    </key>
+
+    <key name="shortcut-copy-color" type="as">
+      <default>['&lt;Super&gt;&lt;Shift&gt;c']</default>
+      <summary>Copy Color</summary>
+      <description>Global shortcut to pick a color from the screen and copy it to the clipboard.</description>
+    </key>
+  </schema>
+</schemalist>

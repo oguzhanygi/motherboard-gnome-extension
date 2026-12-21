@@ -1,0 +1,12 @@
+{
+  "uuid": "motherboard@oguzhanygi.github.io",
+  "name": "Motherboard — Clipboard & Emoji",
+  "description": "Fast clipboard manager with support for text, images, files, emoji, emoticon and symbols.",
+  "shell-version": [
+    "51"
+  ],
+  "version-name": "1.0",
+  "gettext-domain": "motherboard",
+  "settings-schema": "org.gnome.shell.extensions.motherboard",
+  "url": "https://github.com/oguzhanygi/motherboard-gnome-extension"
+}

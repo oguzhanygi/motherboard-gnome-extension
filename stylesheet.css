@@ -1,0 +1,1610 @@
+/* Motherboard — Libadwaita Theme */
+
+/* Top Panel Indicator */
+.board-panel-button {
+    padding: 0 6px;
+}
+
+.board-panel-icon {
+    icon-size: 16px;
+}
+
+/* Transparent click-outside catcher */
+.board-backdrop {
+    background-color: transparent;
+}
+
+/* Main Drawer — Dark Surface */
+.board-drawer {
+    background-color: #242428;
+    border: 1px solid rgba(255, 255, 255, 0.09);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.44);
+    color: #fafafb;
+    border-radius: 18px;
+    padding: 12px;
+    spacing: 10px;
+}
+
+/* Flush-to-screen-edge drawer when Edge Margin is 0 */
+.board-drawer.board-drawer-flush {
+    border-radius: 0;
+}
+
+.board-drawer.board-drawer-flush-bottom {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-bottom-width: 0;
+}
+
+.board-drawer.board-drawer-flush-top {
+    border-left-width: 0;
+    border-right-width: 0;
+    border-top-width: 0;
+}
+
+.board-drawer.board-drawer-flush-left {
+    border-left-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+}
+
+.board-drawer.board-drawer-flush-right {
+    border-right-width: 0;
+    border-top-width: 0;
+    border-bottom-width: 0;
+}
+
+/* Frosted glass surface when Blur my Shell or fallback rounded blur is active */
+.board-drawer.board-drawer-blurred {
+    background-color: rgba(0, 0, 0, 0.06);
+    border-color: rgba(255, 255, 255, 0.10);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.28);
+}
+
+.board-drawer-blurred .board-card,
+.board-drawer-blurred .board-emoticon-btn,
+.board-drawer-blurred .board-symbol-btn {
+    background-color: rgba(255, 255, 255, 0.09);
+    border-color: rgba(255, 255, 255, 0.07);
+}
+
+.board-drawer-blurred .board-card:hover,
+.board-drawer-blurred .board-emoticon-btn:hover,
+.board-drawer-blurred .board-symbol-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+    border-color: rgba(255, 255, 255, 0.13);
+}
+
+.board-drawer-blurred .board-card:focus,
+.board-drawer-blurred .board-card:focus:hover,
+.board-drawer-blurred .board-card.board-card-selected,
+.board-drawer-blurred .board-card.board-card-selected:hover,
+.board-drawer-blurred .board-emoticon-btn:focus,
+.board-drawer-blurred .board-emoticon-btn:focus:hover,
+.board-drawer-blurred .board-symbol-btn:focus,
+.board-drawer-blurred .board-symbol-btn:focus:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.18);
+}
+
+.board-drawer-blurred .board-card.board-card-pinned {
+    background-color: st-transparentize(-st-accent-color, 0.84);
+}
+
+.board-drawer-blurred .board-card.board-card-pinned:hover {
+    background-color: st-transparentize(-st-accent-color, 0.74);
+}
+
+.board-drawer-blurred .board-card.board-card-pinned:active {
+    background-color: st-transparentize(-st-accent-color, 0.68);
+}
+
+.board-drawer-blurred .board-image-frame,
+.board-drawer-blurred .board-card-code {
+    background-color: rgba(0, 0, 0, 0.16);
+}
+
+.board-drawer-blurred .board-circle-btn,
+.board-drawer-blurred .board-search-entry,
+.board-drawer-blurred .board-dropdown-btn {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.board-drawer-blurred .board-circle-btn:hover,
+.board-drawer-blurred .board-search-entry:hover,
+.board-drawer-blurred .board-dropdown-btn:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.board-drawer-blurred .board-search-entry:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.board-drawer-blurred .board-circle-btn-incognito:hover,
+.board-drawer-blurred .board-circle-btn-active {
+    background-color: rgba(246, 211, 45, 0.24);
+    color: #f8e45c;
+}
+
+.board-drawer-blurred .board-circle-btn-danger:hover,
+.board-drawer-blurred .board-circle-btn-danger-armed {
+    background-color: rgba(224, 27, 36, 0.28);
+    color: #ff7b63;
+}
+
+.board-drawer-blurred .board-mode-tab-active {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.board-drawer-blurred .board-mode-tab-active:hover {
+    background-color: rgba(255, 255, 255, 0.20);
+}
+
+/* Native Tooltip */
+.board-tooltip {
+    background-color: #18181b;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 8px;
+    padding: 5px 10px;
+    color: #fafafb;
+    font-size: 11px;
+    font-weight: 500;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.42);
+}
+
+/* HeaderBar */
+.board-header {
+    spacing: 8px;
+}
+
+.board-header-row {
+    spacing: 8px;
+}
+
+/* Tab Strip */
+.board-tab-bar {
+    background-color: transparent;
+    spacing: 4px;
+}
+
+.board-tab-divider {
+    width: 1px;
+    height: 18px;
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.board-mode-tab {
+    border-radius: 9px;
+    padding: 8px 13px;
+    font-size: 12px;
+    font-weight: 600;
+    color: rgba(250, 250, 251, 0.70);
+    background-color: transparent;
+    border: none;
+    box-shadow: none;
+    transition-duration: 100ms;
+}
+
+.board-tab-bar-compact .board-mode-tab {
+    padding: 7px 9px;
+    font-size: 11px;
+}
+
+.board-tab-bar-compact .board-mode-tab-content {
+    spacing: 4px;
+}
+
+.board-mode-tab:hover {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.07);
+}
+
+.board-mode-tab:active {
+    background-color: rgba(255, 255, 255, 0.12);
+}
+
+.board-mode-tab:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.22);
+}
+
+.board-mode-tab-active {
+    color: #ffffff;
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.board-mode-tab-active:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.board-mode-tab-content {
+    spacing: 6px;
+}
+
+/* Circular GNOME Header Action Buttons */
+.board-header-actions {
+    spacing: 6px;
+}
+
+.board-circle-btn {
+    width: 30px;
+    height: 30px;
+    border-radius: 99px;
+    color: rgba(250, 250, 251, 0.88);
+    background-color: rgba(255, 255, 255, 0.09);
+    border: none;
+    box-shadow: none;
+    transition-duration: 100ms;
+}
+
+.board-circle-btn:hover {
+    background-color: rgba(255, 255, 255, 0.15);
+    color: #ffffff;
+}
+
+.board-circle-btn:active {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.board-circle-btn:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.22);
+    color: #ffffff;
+}
+
+.board-circle-btn-incognito:hover,
+.board-circle-btn-active {
+    background-color: rgba(246, 211, 45, 0.22);
+    color: #f8e45c;
+}
+
+.board-circle-btn-active:hover {
+    background-color: rgba(246, 211, 45, 0.32);
+    color: #f9f06b;
+}
+
+.board-circle-btn-danger:hover,
+.board-circle-btn-danger-armed {
+    background-color: rgba(224, 27, 36, 0.26);
+    color: #ff7b63;
+}
+
+.board-circle-btn-danger-armed:hover {
+    background-color: rgba(224, 27, 36, 0.36);
+    color: #ff9c8a;
+}
+
+/* Adwaita SearchEntry — single crisp 1.5px inset focus ring (no stacked border) */
+.board-search-entry {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 9px;
+    padding: 7px 11px;
+    color: #fafafb;
+    caret-color: st-mix(-st-accent-color, #ffffff, 60%);
+    selected-color: #ffffff;
+    selection-background-color: st-transparentize(-st-accent-color, 0.65);
+    box-shadow: none;
+    font-size: 13px;
+    min-width: 120px;
+    transition-duration: 120ms;
+}
+
+.board-search-entry:hover {
+    background-color: rgba(255, 255, 255, 0.11);
+}
+
+.board-search-entry:focus {
+    background-color: rgba(255, 255, 255, 0.12);
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.25) !important;
+}
+
+.board-search-icon,
+.board-search-clear-icon {
+    icon-size: 14px;
+    color: rgba(250, 250, 251, 0.58);
+}
+
+.board-search-icon {
+    margin-right: 6px;
+}
+
+.board-search-clear-icon {
+    margin-left: 6px;
+}
+
+.board-search-clear-icon:hover {
+    color: #ffffff;
+}
+
+/* Native Adwaita Dropdown Trigger & Popover Menu */
+.board-dropdown-btn {
+    background-color: rgba(255, 255, 255, 0.08);
+    border: none;
+    border-radius: 9px;
+    padding: 7px 11px;
+    color: #fafafb;
+    font-size: 12px;
+    font-weight: 600;
+    box-shadow: none;
+    transition-duration: 100ms;
+}
+
+.board-dropdown-btn:hover {
+    background-color: rgba(255, 255, 255, 0.13);
+    color: #ffffff;
+}
+
+.board-dropdown-btn:active {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.board-dropdown-btn-open {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.board-dropdown-btn:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.25);
+}
+
+.board-dropdown-btn-content {
+    spacing: 6px;
+}
+
+.board-dropdown-chevron {
+    color: rgba(250, 250, 251, 0.65);
+}
+
+.board-dropdown-popover {
+    background-color: #2e2e33;
+    border: 1px solid rgba(255, 255, 255, 0.11);
+    border-radius: 14px;
+    padding: 6px;
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.50);
+}
+
+.board-dropdown-scroll {
+    max-height: 330px;
+}
+
+.board-dropdown-list {
+    spacing: 2px;
+}
+
+.board-dropdown-item {
+    border-radius: 8px;
+    padding: 7px 10px;
+    color: rgba(250, 250, 251, 0.88);
+    background-color: transparent;
+    font-size: 12px;
+    font-weight: 500;
+    border: none;
+    box-shadow: none;
+    transition-duration: 80ms;
+}
+
+.board-dropdown-item:hover,
+.board-dropdown-item:focus {
+    background-color: rgba(255, 255, 255, 0.11);
+    color: #ffffff;
+}
+
+.board-dropdown-item-selected {
+    color: #ffffff;
+    font-weight: 600;
+}
+
+.board-dropdown-item-row {
+    spacing: 8px;
+}
+
+.board-dropdown-check {
+    color: st-mix(-st-accent-color, #ffffff, 60%);
+}
+
+.board-menu-separator {
+    height: 1px;
+    margin: 4px 6px;
+    background-color: rgba(255, 255, 255, 0.09);
+}
+
+.board-menu-shortcut {
+    font-family: monospace;
+    font-size: 10px;
+    color: rgba(250, 250, 251, 0.44);
+    padding-left: 14px;
+}
+
+.board-dropdown-item-danger:hover,
+.board-dropdown-item-danger:focus {
+    background-color: rgba(224, 27, 36, 0.22);
+    color: #ff7b63;
+}
+
+/* View Container & ScrollViews */
+.board-view-root {
+    spacing: 8px;
+}
+
+.board-top-row {
+    spacing: 6px;
+}
+
+.board-scrollview {
+    padding: 0;
+}
+
+.board-rail-horizontal {
+    spacing: 10px;
+    padding: 2px 2px 10px 2px;
+}
+
+.board-rail-vertical {
+    spacing: 8px;
+    padding: 2px 10px 4px 2px;
+}
+
+.board-grid-row,
+.board-grid-col {
+    spacing: 8px;
+}
+
+/* Interactive Drawer Resize Edge Handle */
+.board-resize-handle {
+    background-color: transparent;
+}
+
+.board-resize-grip-h,
+.board-resize-grip-v {
+    border-radius: 99px;
+    background-color: rgba(255, 255, 255, 0.20);
+    transition-duration: 120ms;
+}
+
+.board-resize-grip-h {
+    width: 44px;
+    height: 4px;
+}
+
+.board-resize-grip-v {
+    width: 4px;
+    height: 44px;
+}
+
+.board-resize-handle:hover .board-resize-grip-h,
+.board-resize-handle:hover .board-resize-grip-v,
+.board-resize-handle-active .board-resize-grip-h,
+.board-resize-handle-active .board-resize-grip-v {
+    background-color: rgba(255, 255, 255, 0.58);
+}
+
+/* Libadwaita Cards — 12px radius, 1px hairline border, 1.5px inset accent ring */
+.board-card {
+    background-color: #303035;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+    padding: 10px 12px;
+    box-shadow: none;
+    transition-duration: 100ms;
+}
+
+.board-card-horizontal {
+    width: 248px;
+    min-width: 248px;
+    max-width: 248px;
+}
+
+.board-card:hover {
+    background-color: #38383e;
+    border-color: rgba(255, 255, 255, 0.13);
+}
+
+.board-card:active {
+    background-color: #3e3e45;
+}
+
+.board-card:focus,
+.board-card:focus:hover,
+.board-card.board-card-selected,
+.board-card.board-card-selected:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.18);
+}
+
+.board-card.board-card-pinned {
+    background-color: st-mix(-st-accent-color, #303035, 10%);
+}
+
+.board-card.board-card-pinned:hover {
+    background-color: st-mix(-st-accent-color, #38383e, 19%);
+}
+
+.board-card.board-card-pinned:active {
+    background-color: st-mix(-st-accent-color, #3e3e45, 24%);
+}
+
+.board-card-inner {
+    spacing: 8px;
+}
+
+.board-card-header {
+    spacing: 6px;
+}
+
+.board-type-badge {
+    border-radius: 6px;
+    padding: 2px 6px;
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.3px;
+    background-color: rgba(255, 255, 255, 0.09);
+    color: rgba(250, 250, 251, 0.84);
+}
+
+.board-badge-link {
+    color: #8ff0a4;
+}
+
+.board-badge-image {
+    color: #dc8add;
+}
+
+.board-badge-file {
+    color: #99c1f1;
+}
+
+.board-badge-emoji {
+    color: #f9f06b;
+}
+
+.board-badge-color {
+    color: #ffbe6f;
+}
+
+.board-badge-email {
+    color: #6bd5cb;
+}
+
+.board-badge-phone {
+    color: #c0a5ff;
+}
+
+.board-card-time {
+    font-size: 10px;
+    color: rgba(250, 250, 251, 0.48);
+}
+
+.board-card-index {
+    font-family: monospace;
+    font-size: 10px;
+    font-weight: 700;
+    color: rgba(250, 250, 251, 0.46);
+    background-color: rgba(255, 255, 255, 0.06);
+    border-radius: 5px;
+    padding: 1px 5px;
+}
+
+.board-color-formats {
+    spacing: 4px;
+}
+
+.board-card-actions {
+    spacing: 2px;
+}
+
+.board-card-action-btn {
+    border-radius: 6px;
+    padding: 4px 5px;
+    background-color: transparent;
+    color: rgba(250, 250, 251, 0.64);
+    border: none;
+    box-shadow: none;
+    transition-duration: 90ms;
+}
+
+.board-card-action-btn:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    color: #ffffff;
+}
+
+.board-card-action-btn:active {
+    background-color: rgba(255, 255, 255, 0.18);
+}
+
+.board-card-action-btn:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.22);
+}
+
+.board-card-action-unpinned {
+    color: rgba(250, 250, 251, 0.46);
+}
+
+.board-card-action-pinned {
+    color: st-mix(-st-accent-color, #ffffff, 60%);
+    background-color: st-transparentize(-st-accent-color, 0.80);
+}
+
+.board-card-action-delete:hover {
+    background-color: rgba(224, 27, 36, 0.24);
+    color: #ff7b63;
+}
+
+/* Card Body Content */
+.board-card-text {
+    font-size: 12px;
+    color: rgba(250, 250, 251, 0.92);
+}
+
+.board-card-code {
+    font-family: monospace;
+    font-size: 11px;
+    color: #deddda;
+    background-color: rgba(0, 0, 0, 0.24);
+    border-radius: 8px;
+    padding: 6px 8px;
+    spacing: 2px;
+}
+
+.board-card-link-domain {
+    font-size: 13px;
+    font-weight: 700;
+    color: st-mix(-st-accent-color, #ffffff, 65%);
+}
+
+.board-card-link-url {
+    font-size: 11px;
+    color: rgba(250, 250, 251, 0.64);
+}
+
+/* Email & Phone Contact Cards */
+.board-contact-primary {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.board-contact-email-domain {
+    font-size: 12px;
+    font-weight: 600;
+    color: #6bd5cb;
+}
+
+.board-phone-number {
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+/* Differentiated Emoji Clipboard Card */
+.board-card-emoji-box {
+    padding: 8px 4px;
+}
+
+.board-card-emoji-xl {
+    font-size: 42px;
+}
+
+.board-card-emoji-lg {
+    font-size: 30px;
+}
+
+.board-card-emoji-md {
+    font-size: 22px;
+}
+
+/* Differentiated Color Clipboard Card — color as bg with harmonious tonal foreground */
+.board-color-chip {
+    border-radius: 8px;
+    padding: 14px 12px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+}
+
+.board-color-chip-label {
+    font-family: monospace;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+/* Image & SVG Frame */
+.board-image-frame {
+    background-color: rgba(0, 0, 0, 0.22);
+    border-radius: 8px;
+    padding: 4px;
+}
+
+/* Shared Icon-Tile & Media Row (File, Email, Phone Cards) */
+.board-card-row {
+    spacing: 8px;
+}
+
+.board-icon-tile {
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+    background-color: rgba(255, 255, 255, 0.08);
+    padding: 6px;
+}
+
+.board-file-name {
+    font-size: 13px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.board-file-path {
+    font-size: 11px;
+    color: rgba(250, 250, 251, 0.56);
+}
+
+.board-file-missing {
+    font-size: 10px;
+    color: #ff7b63;
+    font-weight: 600;
+}
+
+.board-card-footer {
+    spacing: 6px;
+}
+
+.board-card-meta {
+    font-size: 10px;
+    color: rgba(250, 250, 251, 0.50);
+}
+
+.board-card-mini-pill {
+    border-radius: 6px;
+    padding: 3px 8px;
+    font-size: 10px;
+    font-weight: 600;
+    background-color: rgba(255, 255, 255, 0.09);
+    color: rgba(250, 250, 251, 0.90);
+    border: none;
+    box-shadow: none;
+    transition-duration: 90ms;
+}
+
+.board-card-mini-pill:hover {
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #ffffff;
+}
+
+.board-card-mini-pill:active {
+    background-color: rgba(255, 255, 255, 0.22);
+}
+
+.board-card-mini-pill:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.22);
+}
+
+/* Catalog Picker Grid (Emoji, Emoticons, Symbols) */
+.board-picker-grid {
+    spacing: 4px;
+}
+
+.board-picker-row {
+    spacing: 4px;
+}
+
+.board-emoji-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+    background-color: transparent;
+    border: 1.5px solid transparent;
+    box-shadow: none;
+    transition-duration: 80ms;
+}
+
+.board-emoji-btn:hover {
+    background-color: rgba(255, 255, 255, 0.10);
+}
+
+.board-emoji-btn:active {
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.board-emoji-btn:focus,
+.board-emoji-btn:focus:hover {
+    background-color: rgba(255, 255, 255, 0.12);
+    border-color: st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.18);
+}
+
+.board-emoji-char {
+    font-size: 23px;
+}
+
+/* Emoticons / Kaomoji Chips & Unicode Symbol Tiles */
+.board-emoticon-btn,
+.board-symbol-btn {
+    background-color: #303035;
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    box-shadow: none;
+    transition-duration: 85ms;
+}
+
+.board-emoticon-btn {
+    height: 40px;
+    padding: 4px 10px;
+    border-radius: 10px;
+}
+
+.board-symbol-btn {
+    width: 42px;
+    height: 42px;
+    border-radius: 9px;
+}
+
+.board-emoticon-btn:hover,
+.board-symbol-btn:hover {
+    background-color: #38383e;
+    border-color: rgba(255, 255, 255, 0.14);
+}
+
+.board-emoticon-btn:active,
+.board-symbol-btn:active {
+    background-color: #3e3e45;
+}
+
+.board-emoticon-btn:focus,
+.board-emoticon-btn:focus:hover,
+.board-symbol-btn:focus,
+.board-symbol-btn:focus:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(st-mix(-st-accent-color, #ffffff, 60%), 0.20);
+}
+
+.board-emoticon-text {
+    font-size: 13px;
+    color: #fafafb;
+}
+
+.board-symbol-char {
+    font-size: 18px;
+    color: #fafafb;
+}
+
+/* Emoji Skin Tone Selector Bar */
+.board-skin-tone-bar {
+    spacing: 4px;
+}
+
+.board-skin-tone-btn {
+    padding: 3px;
+    border-radius: 99px;
+    border: 2px solid transparent;
+    background-color: transparent;
+    transition-duration: 90ms;
+}
+
+.board-skin-tone-btn:hover {
+    background-color: rgba(255, 255, 255, 0.14);
+}
+
+.board-skin-tone-btn:focus,
+.board-skin-tone-btn-active {
+    border-color: st-mix(-st-accent-color, #ffffff, 60%);
+    background-color: rgba(255, 255, 255, 0.16);
+}
+
+.board-skin-tone-swatch {
+    width: 12px;
+    height: 12px;
+    border-radius: 99px;
+}
+
+.board-picker-status {
+    font-size: 11px;
+    color: rgba(250, 250, 251, 0.60);
+}
+
+/* Empty & Loading States */
+.board-empty-box {
+    spacing: 8px;
+    padding: 20px;
+}
+
+.board-empty-icon {
+    icon-size: 36px;
+    color: rgba(250, 250, 251, 0.34);
+}
+
+.board-empty-title {
+    font-size: 13px;
+    font-weight: 600;
+    color: rgba(250, 250, 251, 0.82);
+}
+
+.board-empty-subtitle {
+    font-size: 11px;
+    color: rgba(250, 250, 251, 0.50);
+}
+
+/* Subtle Adwaita Toast Pill */
+.board-toast {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    border-radius: 99px;
+    padding: 4px 12px;
+    font-size: 11px;
+    font-weight: 600;
+}
+
+/* Keyboard Shortcuts Overlay */
+.board-shortcuts-catcher {
+    background-color: rgba(0, 0, 0, 0.36);
+}
+
+.board-shortcuts-dialog {
+    background-color: #28282c;
+    border: 1px solid rgba(255, 255, 255, 0.12);
+    border-radius: 18px;
+    padding: 16px;
+    spacing: 12px;
+    color: #fafafb;
+    box-shadow: 0 10px 32px rgba(0, 0, 0, 0.56);
+}
+
+.board-shortcuts-header {
+    spacing: 8px;
+}
+
+.board-shortcuts-header-icon {
+    color: rgba(250, 250, 251, 0.82);
+}
+
+.board-shortcuts-title {
+    font-size: 15px;
+    font-weight: 700;
+    color: #ffffff;
+}
+
+.board-shortcuts-columns {
+    spacing: 14px;
+}
+
+.board-shortcuts-sections {
+    spacing: 12px;
+}
+
+.board-shortcuts-group {
+    spacing: 6px;
+}
+
+.board-shortcuts-section-title {
+    font-size: 11px;
+    font-weight: 700;
+    color: rgba(250, 250, 251, 0.56);
+    padding-left: 4px;
+}
+
+.board-shortcuts-list {
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.07);
+    border-radius: 12px;
+}
+
+.board-shortcuts-row {
+    padding: 8px 12px;
+    spacing: 12px;
+}
+
+.board-shortcuts-row-divider {
+    height: 1px;
+    background-color: rgba(255, 255, 255, 0.06);
+}
+
+.board-shortcuts-label {
+    font-size: 12px;
+    color: rgba(250, 250, 251, 0.90);
+}
+
+.board-keycaps {
+    spacing: 4px;
+}
+
+.board-keycap {
+    font-family: monospace;
+    font-size: 11px;
+    font-weight: 600;
+    color: #fafafb;
+    background-color: rgba(255, 255, 255, 0.11);
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    border-radius: 6px;
+    padding: 2px 7px;
+}
+
+.board-keycap-disabled {
+    font-size: 11px;
+    color: rgba(250, 250, 251, 0.42);
+}
+
+/* =========================================================================
+ * Libadwaita Light Theme (follows color-scheme)
+ * ========================================================================= */
+
+.board-drawer.board-theme-light {
+    background-color: #fafafb;
+    border-color: rgba(0, 0, 0, 0.11);
+    box-shadow: 0 6px 24px rgba(0, 0, 0, 0.16);
+    color: #222226;
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred {
+    background-color: rgba(250, 250, 251, 0.74);
+    border-color: rgba(0, 0, 0, 0.12);
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+}
+
+.board-theme-light .board-tooltip {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    color: #222226;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.14);
+}
+
+.board-theme-light .board-tab-divider {
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+.board-theme-light .board-mode-tab {
+    color: rgba(34, 34, 38, 0.66);
+}
+
+.board-theme-light .board-mode-tab:hover {
+    color: #222226;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.board-theme-light .board-mode-tab:active {
+    background-color: rgba(0, 0, 0, 0.10);
+}
+
+.board-theme-light .board-mode-tab:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+}
+
+.board-theme-light .board-mode-tab-active {
+    color: #222226;
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.board-theme-light .board-mode-tab-active:hover {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+.board-theme-light .board-circle-btn {
+    color: rgba(34, 34, 38, 0.84);
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.board-theme-light .board-circle-btn:hover {
+    background-color: rgba(0, 0, 0, 0.11);
+    color: #000000;
+}
+
+.board-theme-light .board-circle-btn:active {
+    background-color: rgba(0, 0, 0, 0.16);
+}
+
+.board-theme-light .board-circle-btn:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+    color: #000000;
+}
+
+.board-theme-light .board-circle-btn-incognito:hover,
+.board-theme-light .board-circle-btn-active {
+    background-color: rgba(229, 165, 10, 0.20);
+    color: #9c6500;
+}
+
+.board-theme-light .board-circle-btn-active:hover {
+    background-color: rgba(229, 165, 10, 0.30);
+    color: #7a4f00;
+}
+
+.board-theme-light .board-circle-btn-danger:hover,
+.board-theme-light .board-circle-btn-danger-armed {
+    background-color: rgba(224, 27, 36, 0.15);
+    color: #c01c28;
+}
+
+.board-theme-light .board-circle-btn-danger-armed:hover {
+    background-color: rgba(224, 27, 36, 0.23);
+    color: #a51d2d;
+}
+
+.board-theme-light .board-search-entry {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #222226;
+    caret-color: -st-accent-color;
+    selected-color: #ffffff;
+    selection-background-color: st-transparentize(-st-accent-color, 0.65);
+}
+
+.board-theme-light .board-search-entry:hover {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.board-theme-light .board-search-entry:focus {
+    background-color: #ffffff;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22) !important;
+}
+
+.board-theme-light .board-search-icon,
+.board-theme-light .board-search-clear-icon {
+    color: rgba(34, 34, 38, 0.54);
+}
+
+.board-theme-light .board-search-clear-icon:hover {
+    color: #000000;
+}
+
+.board-theme-light .board-dropdown-btn {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #222226;
+}
+
+.board-theme-light .board-dropdown-btn:hover {
+    background-color: rgba(0, 0, 0, 0.10);
+    color: #000000;
+}
+
+.board-theme-light .board-dropdown-btn:active {
+    background-color: rgba(0, 0, 0, 0.14);
+}
+
+.board-theme-light .board-dropdown-btn-open {
+    background-color: rgba(0, 0, 0, 0.12);
+    color: #000000;
+}
+
+.board-theme-light .board-dropdown-btn:focus {
+    background-color: rgba(0, 0, 0, 0.10);
+    color: #000000;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+}
+
+.board-theme-light .board-dropdown-chevron {
+    color: rgba(34, 34, 38, 0.58);
+}
+
+.board-theme-light .board-dropdown-popover {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.12);
+    box-shadow: 0 6px 22px rgba(0, 0, 0, 0.16);
+}
+
+.board-theme-light .board-dropdown-item {
+    color: rgba(34, 34, 38, 0.84);
+}
+
+.board-theme-light .board-dropdown-item:hover,
+.board-theme-light .board-dropdown-item:focus {
+    background-color: rgba(0, 0, 0, 0.08);
+    color: #000000;
+}
+
+.board-theme-light .board-dropdown-item-selected {
+    color: #000000;
+}
+
+.board-theme-light .board-dropdown-check {
+    color: -st-accent-color;
+}
+
+.board-theme-light .board-menu-separator {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.board-theme-light .board-menu-shortcut {
+    color: rgba(34, 34, 38, 0.46);
+}
+
+.board-theme-light .board-dropdown-item-danger:hover,
+.board-theme-light .board-dropdown-item-danger:focus {
+    background-color: rgba(224, 27, 36, 0.14);
+    color: #c01c28;
+}
+
+.board-resize-handle.board-theme-light .board-resize-grip-h,
+.board-resize-handle.board-theme-light .board-resize-grip-v {
+    background-color: rgba(0, 0, 0, 0.22);
+}
+
+.board-resize-handle.board-theme-light:hover .board-resize-grip-h,
+.board-resize-handle.board-theme-light:hover .board-resize-grip-v,
+.board-resize-handle.board-theme-light.board-resize-handle-active .board-resize-grip-h,
+.board-resize-handle.board-theme-light.board-resize-handle-active .board-resize-grip-v {
+    background-color: rgba(0, 0, 0, 0.54);
+}
+
+.board-theme-light .board-card {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+.board-theme-light .board-card:hover {
+    background-color: #f6f5f4;
+    border-color: rgba(0, 0, 0, 0.14);
+}
+
+.board-theme-light .board-card:active {
+    background-color: #eeedec;
+}
+
+.board-theme-light .board-card:focus,
+.board-theme-light .board-card:focus:hover,
+.board-theme-light .board-card.board-card-selected,
+.board-theme-light .board-card.board-card-selected:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.18);
+}
+
+.board-theme-light .board-card.board-card-pinned {
+    background-color: st-mix(-st-accent-color, #ffffff, 7%);
+}
+
+.board-theme-light .board-card.board-card-pinned:hover {
+    background-color: st-mix(-st-accent-color, #f6f5f4, 15%);
+}
+
+.board-theme-light .board-card.board-card-pinned:active {
+    background-color: st-mix(-st-accent-color, #eeedec, 20%);
+}
+
+.board-theme-light .board-type-badge {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: rgba(34, 34, 38, 0.72);
+}
+
+.board-theme-light .board-badge-link {
+    color: #26a269;
+}
+
+.board-theme-light .board-badge-image {
+    color: #813d9c;
+}
+
+.board-theme-light .board-badge-file {
+    color: #1c71d8;
+}
+
+.board-theme-light .board-badge-emoji {
+    color: #9c6500;
+}
+
+.board-theme-light .board-badge-color {
+    color: #c64600;
+}
+
+.board-theme-light .board-badge-email {
+    color: #1a7f64;
+}
+
+.board-theme-light .board-badge-phone {
+    color: #6b46c1;
+}
+
+.board-theme-light .board-card-time {
+    color: rgba(34, 34, 38, 0.50);
+}
+
+.board-theme-light .board-card-index {
+    color: rgba(34, 34, 38, 0.52);
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.board-theme-light .board-card-action-btn {
+    color: rgba(34, 34, 38, 0.58);
+}
+
+.board-theme-light .board-card-action-btn:hover {
+    background-color: rgba(0, 0, 0, 0.07);
+    color: #000000;
+}
+
+.board-theme-light .board-card-action-btn:active {
+    background-color: rgba(0, 0, 0, 0.12);
+}
+
+.board-theme-light .board-card-action-btn:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+}
+
+.board-theme-light .board-card-action-unpinned {
+    color: rgba(34, 34, 38, 0.44);
+}
+
+.board-theme-light .board-card-action-pinned {
+    color: -st-accent-color;
+    background-color: st-transparentize(-st-accent-color, 0.85);
+}
+
+.board-theme-light .board-card-action-delete:hover {
+    background-color: rgba(224, 27, 36, 0.14);
+    color: #c01c28;
+}
+
+.board-theme-light .board-card-text {
+    color: #222226;
+}
+
+.board-theme-light .board-card-code {
+    color: #241f31;
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.board-theme-light .board-card-link-domain {
+    color: -st-accent-color;
+}
+
+.board-theme-light .board-card-link-url {
+    color: rgba(34, 34, 38, 0.60);
+}
+
+.board-theme-light .board-contact-primary,
+.board-theme-light .board-phone-number {
+    color: #222226;
+}
+
+.board-theme-light .board-contact-email-domain {
+    color: #1a7f64;
+}
+
+.board-theme-light .board-color-chip {
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.board-theme-light .board-image-frame {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.board-theme-light .board-icon-tile {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #222226;
+}
+
+.board-theme-light .board-file-name {
+    color: #222226;
+}
+
+.board-theme-light .board-file-path {
+    color: rgba(34, 34, 38, 0.56);
+}
+
+.board-theme-light .board-file-missing {
+    color: #c01c28;
+}
+
+.board-theme-light .board-card-meta {
+    color: rgba(34, 34, 38, 0.52);
+}
+
+.board-theme-light .board-card-mini-pill {
+    background-color: rgba(0, 0, 0, 0.06);
+    color: #222226;
+}
+
+.board-theme-light .board-card-mini-pill:hover {
+    background-color: rgba(0, 0, 0, 0.12);
+    color: #000000;
+}
+
+.board-theme-light .board-card-mini-pill:active {
+    background-color: rgba(0, 0, 0, 0.16);
+}
+
+.board-theme-light .board-card-mini-pill:focus {
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+}
+
+.board-theme-light .board-emoji-btn:hover {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.board-theme-light .board-emoji-btn:active {
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+.board-theme-light .board-emoji-btn:focus,
+.board-theme-light .board-emoji-btn:focus:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+    border-color: st-transparentize(-st-accent-color, 0.20);
+}
+
+.board-theme-light .board-emoticon-btn,
+.board-theme-light .board-symbol-btn {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.board-theme-light .board-emoticon-btn:hover,
+.board-theme-light .board-symbol-btn:hover {
+    background-color: #f6f5f4;
+    border-color: rgba(0, 0, 0, 0.14);
+}
+
+.board-theme-light .board-emoticon-btn:focus,
+.board-theme-light .board-emoticon-btn:focus:hover,
+.board-theme-light .board-symbol-btn:focus,
+.board-theme-light .board-symbol-btn:focus:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.20);
+}
+
+.board-theme-light .board-emoticon-text,
+.board-theme-light .board-symbol-char {
+    color: #222226;
+}
+
+.board-theme-light .board-skin-tone-btn:hover {
+    background-color: rgba(0, 0, 0, 0.08);
+}
+
+.board-theme-light .board-skin-tone-btn:focus,
+.board-theme-light .board-skin-tone-btn-active {
+    border-color: -st-accent-color;
+    background-color: rgba(0, 0, 0, 0.10);
+}
+
+.board-theme-light .board-picker-status {
+    color: rgba(34, 34, 38, 0.58);
+}
+
+.board-theme-light .board-empty-icon {
+    color: rgba(34, 34, 38, 0.28);
+}
+
+.board-theme-light .board-empty-title {
+    color: rgba(34, 34, 38, 0.78);
+}
+
+.board-theme-light .board-empty-subtitle {
+    color: rgba(34, 34, 38, 0.52);
+}
+
+.board-theme-light .board-toast {
+    background-color: rgba(34, 34, 38, 0.86);
+    color: #ffffff;
+}
+
+.board-theme-light .board-shortcuts-catcher {
+    background-color: rgba(0, 0, 0, 0.22);
+}
+
+.board-theme-light .board-shortcuts-dialog {
+    background-color: #fafafb;
+    border-color: rgba(0, 0, 0, 0.12);
+    color: #222226;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.20);
+}
+
+.board-theme-light .board-shortcuts-header-icon {
+    color: rgba(34, 34, 38, 0.78);
+}
+
+.board-theme-light .board-shortcuts-title {
+    color: #222226;
+}
+
+.board-theme-light .board-shortcuts-section-title {
+    color: rgba(34, 34, 38, 0.56);
+}
+
+.board-theme-light .board-shortcuts-list {
+    background-color: #ffffff;
+    border-color: rgba(0, 0, 0, 0.08);
+}
+
+.board-theme-light .board-shortcuts-row-divider {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.board-theme-light .board-shortcuts-label {
+    color: #222226;
+}
+
+.board-theme-light .board-keycap {
+    color: #222226;
+    background-color: rgba(0, 0, 0, 0.06);
+    border-color: rgba(0, 0, 0, 0.12);
+}
+
+.board-theme-light .board-keycap-disabled {
+    color: rgba(34, 34, 38, 0.44);
+}
+
+/* Light Theme + Frosted Blur overrides */
+.board-drawer.board-theme-light.board-drawer-blurred .board-card,
+.board-drawer.board-theme-light.board-drawer-blurred .board-emoticon-btn,
+.board-drawer.board-theme-light.board-drawer-blurred .board-symbol-btn {
+    background-color: rgba(255, 255, 255, 0.64);
+    border-color: rgba(0, 0, 0, 0.08);
+    box-shadow: none;
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-card:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-emoticon-btn:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-symbol-btn:hover {
+    background-color: rgba(255, 255, 255, 0.84);
+    border-color: rgba(0, 0, 0, 0.14);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-card:focus,
+.board-drawer.board-theme-light.board-drawer-blurred .board-card:focus:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-card.board-card-selected,
+.board-drawer.board-theme-light.board-drawer-blurred .board-card.board-card-selected:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-emoticon-btn:focus,
+.board-drawer.board-theme-light.board-drawer-blurred .board-emoticon-btn:focus:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-symbol-btn:focus,
+.board-drawer.board-theme-light.board-drawer-blurred .board-symbol-btn:focus:hover {
+    border-color: transparent;
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.18);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-card.board-card-pinned {
+    background-color: st-transparentize(-st-accent-color, 0.86);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-card.board-card-pinned:hover {
+    background-color: st-transparentize(-st-accent-color, 0.76);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-card.board-card-pinned:active {
+    background-color: st-transparentize(-st-accent-color, 0.70);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-image-frame,
+.board-drawer.board-theme-light.board-drawer-blurred .board-card-code {
+    background-color: rgba(0, 0, 0, 0.05);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn,
+.board-drawer.board-theme-light.board-drawer-blurred .board-search-entry,
+.board-drawer.board-theme-light.board-drawer-blurred .board-dropdown-btn {
+    background-color: rgba(0, 0, 0, 0.06);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-search-entry:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-dropdown-btn:hover {
+    background-color: rgba(0, 0, 0, 0.11);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-search-entry:focus {
+    background-color: rgba(255, 255, 255, 0.92);
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22) !important;
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-dropdown-btn-open {
+    background-color: rgba(255, 255, 255, 0.86);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-dropdown-btn:focus {
+    background-color: rgba(255, 255, 255, 0.82);
+    box-shadow: inset 0 0 0 1.5px st-transparentize(-st-accent-color, 0.22);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn-incognito:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn-active {
+    background-color: rgba(229, 165, 10, 0.22);
+    color: #9c6500;
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn-danger:hover,
+.board-drawer.board-theme-light.board-drawer-blurred .board-circle-btn-danger-armed {
+    background-color: rgba(224, 27, 36, 0.18);
+    color: #c01c28;
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-mode-tab-active {
+    background-color: rgba(0, 0, 0, 0.09);
+}
+
+.board-drawer.board-theme-light.board-drawer-blurred .board-mode-tab-active:hover {
+    background-color: rgba(0, 0, 0, 0.13);
+}

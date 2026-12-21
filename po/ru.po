@@ -1,0 +1,982 @@
+# Russian translations for Motherboard GNOME Shell extension.
+# Copyright (C) 2026 Motherboard Contributors
+# This file is distributed under the same license as the Motherboard package.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: Motherboard 1.0\n"
+"Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-extension/issues\n"
+"POT-Creation-Date: 2026-12-21 22:02+0300\n"
+"PO-Revision-Date: 2026-12-20 23:00+0300\n"
+"Last-Translator: Motherboard Team\n"
+"Language-Team: Russian\n"
+"Language: ru\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
+
+#: extension.js:113 lib/ui/boardDrawer.js:472
+msgid "Incognito On"
+msgstr "Инкогнито вкл."
+
+#: extension.js:113 lib/ui/boardDrawer.js:472
+msgid "Incognito Off"
+msgstr "Инкогнито выкл."
+
+#: extension.js:115
+msgid "Incognito mode enabled — clipboard paused"
+msgstr "Режим инкогнито включён — запись приостановлена"
+
+#: extension.js:115
+msgid "Incognito mode disabled — clipboard active"
+msgstr "Режим инкогнито отключён — запись активна"
+
+#: extension.js:165
+#, javascript-format
+msgid "Copied %s"
+msgstr "Скопировано: %s"
+
+#: prefs.js:88
+msgid "General"
+msgstr "Основные"
+
+#: prefs.js:93
+msgid "Layout"
+msgstr "Расположение"
+
+#: prefs.js:97
+msgid "Position"
+msgstr "Расположение"
+
+#: prefs.js:98
+msgid "Drag an edge to resize"
+msgstr "Потяните за край, чтобы изменить размер"
+
+#: prefs.js:100
+msgid "Bottom"
+msgstr "Снизу"
+
+#: prefs.js:101
+msgid "Top"
+msgstr "Сверху"
+
+#: prefs.js:102
+msgid "Left"
+msgstr "Слева"
+
+#: prefs.js:103
+msgid "Right"
+msgstr "Справа"
+
+#: prefs.js:104
+msgid "Floating"
+msgstr "Плавающее"
+
+#: prefs.js:109
+msgid "Edge Margin"
+msgstr "Отступ от краёв"
+
+#: prefs.js:110
+msgid "Space around the window in pixels (0 sticks to edges)"
+msgstr "Отступ вокруг окна в пикселях (0 — вплотную к краям)"
+
+#: prefs.js:126
+msgid "Show Top Bar Icon"
+msgstr "Значок на верхней панели"
+
+#: prefs.js:133
+msgid "Remember State"
+msgstr "Запоминать состояние"
+
+#: prefs.js:134
+msgid "Keep tab, search, and filters when reopening"
+msgstr "Сохранять вкладку, поиск и фильтры при повторном открытии"
+
+#: prefs.js:138
+msgid "Background Blur"
+msgstr "Размытие фона"
+
+#: prefs.js:140
+msgid "Follow Blur my Shell"
+msgstr "Как в Blur my Shell"
+
+#: prefs.js:141
+msgid "Always On"
+msgstr "Всегда включено"
+
+#: prefs.js:142
+msgid "Off"
+msgstr "Отключено"
+
+#: prefs.js:148 prefs.js:211 lib/shortcutsData.js:30 lib/ui/boardDrawer.js:377
+msgid "Clipboard"
+msgstr "Буфер обмена"
+
+#: prefs.js:154
+msgid "Paste on Selection"
+msgstr "Вставлять при выборе"
+
+#: prefs.js:155
+msgid "Paste into the active window on click or Enter"
+msgstr "Вставлять в активное окно по клику или Enter"
+
+#: prefs.js:159
+msgid "File Paste Action"
+msgstr "Действие для файлов"
+
+#: prefs.js:160
+msgid "Default action on click or Enter"
+msgstr "Действие по умолчанию при клике или Enter"
+
+#: prefs.js:162 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
+#: lib/ui/clipboardView.js:1351
+msgid "Paste as Path"
+msgstr "Вставить путь"
+
+#: prefs.js:163 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
+#: lib/ui/clipboardView.js:1351
+msgid "Paste as File"
+msgstr "Вставить файл"
+
+#: prefs.js:168
+msgid "Alternate Text Action"
+msgstr "Дополнительное действие для текста"
+
+#: prefs.js:169
+msgid "Action on Shift+Click or Shift+Enter"
+msgstr "Действие при Shift+клике или Shift+Enter"
+
+#: prefs.js:171 lib/ui/clipboardView.js:1416
+msgid "Paste Without Formatting"
+msgstr "Вставить без форматирования"
+
+#: prefs.js:172 lib/ui/clipboardView.js:1422
+msgid "Paste Trimmed"
+msgstr "Вставить без лишних пробелов"
+
+#: prefs.js:178 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:454
+#: lib/ui/boardDrawer.js:455
+msgid "Copy Color"
+msgstr "Скопировать цвет"
+
+#: prefs.js:184 prefs.js:319
+msgid "Enable"
+msgstr "Включить"
+
+#: prefs.js:185
+msgid "Pick any color from the screen"
+msgstr "Выбрать любой цвет на экране"
+
+#: prefs.js:189
+msgid "Format"
+msgstr "Формат"
+
+#: prefs.js:204
+msgid "History"
+msgstr "История"
+
+#: prefs.js:208
+msgid "Limits"
+msgstr "Ограничения"
+
+#: prefs.js:212
+msgid "Max unpinned items"
+msgstr "Макс. незакреплённых элементов"
+
+#: prefs.js:217 lib/ui/boardDrawer.js:378 lib/ui/clipboardView.js:1139
+msgid "Emoji"
+msgstr "Эмодзи"
+
+#: prefs.js:222 lib/ui/boardDrawer.js:379
+msgid "Emoticons"
+msgstr "Эмотиконы"
+
+#: prefs.js:227 lib/emojiData.js:18 lib/ui/boardDrawer.js:380
+msgid "Symbols"
+msgstr "Символы"
+
+#: prefs.js:232
+msgid "Max Image Size (MB)"
+msgstr "Макс. размер изображения (МБ)"
+
+#: prefs.js:238
+msgid "Storage"
+msgstr "Хранилище"
+
+#: prefs.js:244
+msgid "Save History"
+msgstr "Сохранять историю"
+
+#: prefs.js:245
+msgid "Store in ~/.local/share/motherboard across restarts"
+msgstr "Хранить в ~/.local/share/motherboard между перезапусками"
+
+#: prefs.js:254
+msgid "Privacy"
+msgstr "Конфиденциальность"
+
+#: prefs.js:258
+msgid "Recording"
+msgstr "Запись"
+
+#: prefs.js:264
+msgid "Incognito Mode"
+msgstr "Режим инкогнито"
+
+#: prefs.js:265
+msgid "Pause clipboard recording"
+msgstr "Приостановить запись буфера обмена"
+
+#: prefs.js:269
+msgid "Incognito Timer"
+msgstr "Таймер инкогнито"
+
+#: prefs.js:272
+msgid "Off (Manual)"
+msgstr "Выкл. (вручную)"
+
+#: prefs.js:273
+msgid "5 minutes"
+msgstr "5 минут"
+
+#: prefs.js:274
+msgid "15 minutes"
+msgstr "15 минут"
+
+#: prefs.js:275
+msgid "30 minutes"
+msgstr "30 минут"
+
+#: prefs.js:276 prefs.js:285
+msgid "1 hour"
+msgstr "1 час"
+
+#: prefs.js:281
+msgid "Auto-Expire Items"
+msgstr "Автоудаление элементов"
+
+#: prefs.js:284
+msgid "Never"
+msgstr "Никогда"
+
+#: prefs.js:286
+msgid "6 hours"
+msgstr "6 часов"
+
+#: prefs.js:287
+msgid "24 hours"
+msgstr "24 часа"
+
+#: prefs.js:288
+msgid "7 days"
+msgstr "7 дней"
+
+#: prefs.js:296
+msgid "Track Source App"
+msgstr "Определять источник"
+
+#: prefs.js:297
+msgid "Show which app each item was copied from"
+msgstr "Показывать приложение, из которого скопирован элемент"
+
+#: prefs.js:303
+msgid "Excluded Apps"
+msgstr "Исключённые приложения"
+
+#: prefs.js:304
+msgid "Match by app name or window class."
+msgstr "Совпадение по имени приложения или классу окна."
+
+#: prefs.js:307
+msgid "Restore Defaults"
+msgstr "Сбросить настройки"
+
+#: prefs.js:311
+msgid "Default exclusions restored"
+msgstr "Исключения по умолчанию восстановлены"
+
+#: prefs.js:323
+msgid "Add app name or class…"
+msgstr "Добавить имя или класс приложения…"
+
+#: prefs.js:351
+msgid "No excluded apps"
+msgstr "Нет исключённых приложений"
+
+#: prefs.js:368
+msgid "Remove"
+msgstr "Удалить"
+
+#: prefs.js:394 lib/ui/boardDrawer.js:495 lib/ui/boardDrawer.js:496
+#: lib/ui/shortcutsOverlay.js:60
+msgid "Shortcuts"
+msgstr "Комбинации"
+
+#: prefs.js:399 lib/ui/shortcutsOverlay.js:189
+msgid "Global"
+msgstr "Глобальные"
+
+#: prefs.js:400
+msgid "Click a shortcut to change it, or press Backspace to disable."
+msgstr "Нажмите на сочетание для изменения или Backspace для отключения."
+
+#: prefs.js:411 lib/ui/shortcutsOverlay.js:159
+msgid "Disabled"
+msgstr "Отключено"
+
+#: prefs.js:428
+msgid "Reset to default"
+msgstr "Сбросить по умолчанию"
+
+#: prefs.js:495
+msgid "Press a new key combination…"
+msgstr "Нажмите новую комбинацию клавиш…"
+
+#: prefs.js:496
+msgid "Press Escape to cancel, or Backspace to disable."
+msgstr "Нажмите Escape для отмены или Backspace для отключения."
+
+#: lib/emojiData.js:9 lib/emoticonData.js:8 lib/symbolData.js:8
+#: lib/ui/clipboardView.js:37
+msgid "All"
+msgstr "Все"
+
+#: lib/emojiData.js:10 lib/emoticonData.js:9 lib/symbolData.js:9
+msgid "Recent"
+msgstr "Недавние"
+
+#: lib/emojiData.js:11
+msgid "Smileys"
+msgstr "Смайлики"
+
+#: lib/emojiData.js:12
+msgid "People"
+msgstr "Люди"
+
+#: lib/emojiData.js:13
+msgid "Nature"
+msgstr "Природа"
+
+#: lib/emojiData.js:14
+msgid "Food"
+msgstr "Еда"
+
+#: lib/emojiData.js:15
+msgid "Travel"
+msgstr "Путешествия"
+
+#: lib/emojiData.js:16
+msgid "Activities"
+msgstr "Занятия"
+
+#: lib/emojiData.js:17
+msgid "Objects"
+msgstr "Предметы"
+
+#: lib/emojiData.js:19
+msgid "Flags"
+msgstr "Флаги"
+
+#: lib/emojiData.js:593
+msgid "Default"
+msgstr "По умолчанию"
+
+#: lib/emojiData.js:594
+msgid "Light"
+msgstr "Светлый"
+
+#: lib/emojiData.js:595
+msgid "Medium-Light"
+msgstr "Светло-средний"
+
+#: lib/emojiData.js:596
+msgid "Medium"
+msgstr "Средний"
+
+#: lib/emojiData.js:597
+msgid "Medium-Dark"
+msgstr "Тёмно-средний"
+
+#: lib/emojiData.js:598
+msgid "Dark"
+msgstr "Тёмный"
+
+#: lib/emoticonData.js:10
+msgid "Classic"
+msgstr "Классика"
+
+#: lib/emoticonData.js:11
+msgid "Happy"
+msgstr "Радость"
+
+#: lib/emoticonData.js:12
+msgid "Love"
+msgstr "Любовь"
+
+#: lib/emoticonData.js:13
+msgid "Shrug & Chill"
+msgstr "Спокойствие"
+
+#: lib/emoticonData.js:14
+msgid "Sad & Sorry"
+msgstr "Грусть"
+
+#: lib/emoticonData.js:15
+msgid "Angry & Flip"
+msgstr "Злость"
+
+#: lib/emoticonData.js:16
+msgid "Surprised"
+msgstr "Удивление"
+
+#: lib/emoticonData.js:17
+msgid "Animals"
+msgstr "Животные"
+
+#: lib/emoticonData.js:18
+msgid "Actions & Cool"
+msgstr "Действия и круто"
+
+#: lib/shortcutsData.js:6
+msgid "Toggle Motherboard (Clipboard)"
+msgstr "Открыть/скрыть Motherboard (буфер обмена)"
+
+#: lib/shortcutsData.js:7
+msgid "Open Emoji Picker"
+msgstr "Открыть выбор эмодзи"
+
+#: lib/shortcutsData.js:8
+msgid "Open Emoticon Picker"
+msgstr "Открыть выбор эмотиконов"
+
+#: lib/shortcutsData.js:9
+msgid "Open Symbol Picker"
+msgstr "Открыть выбор символов"
+
+#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:466
+msgid "Toggle Incognito Mode"
+msgstr "Переключить режим инкогнито"
+
+#: lib/shortcutsData.js:16
+msgid "Navigation"
+msgstr "Навигация"
+
+#: lib/shortcutsData.js:18
+msgid "Focus search"
+msgstr "Перейти к поиску"
+
+#: lib/shortcutsData.js:19
+msgid "Switch tabs"
+msgstr "Переключить вкладки"
+
+#: lib/shortcutsData.js:20
+msgid "Next tab"
+msgstr "Следующая вкладка"
+
+#: lib/shortcutsData.js:21
+msgid "Previous tab"
+msgstr "Предыдущая вкладка"
+
+#: lib/shortcutsData.js:22
+msgid "Next section"
+msgstr "Следующий раздел"
+
+#: lib/shortcutsData.js:23
+msgid "Previous section"
+msgstr "Предыдущий раздел"
+
+#: lib/shortcutsData.js:24
+msgid "Navigate items"
+msgstr "Переход по элементам"
+
+#: lib/shortcutsData.js:25
+msgid "Show keyboard shortcuts"
+msgstr "Показать горячие клавиши"
+
+#: lib/shortcutsData.js:26
+msgid "Clear search or close"
+msgstr "Очистить поиск или закрыть"
+
+#: lib/shortcutsData.js:32 lib/shortcutsData.js:44
+msgid "Copy or paste selected item"
+msgstr "Скопировать или вставить выбранный элемент"
+
+#: lib/shortcutsData.js:33
+msgid "Alternate action (plain/trimmed, open, file/path)"
+msgstr ""
+"Дополнительное действие (без форматирования/без лишних пробелов, открыть, "
+"файл/путь)"
+
+#: lib/shortcutsData.js:34
+msgid "Quick-paste slots 1–9"
+msgstr "Быстрая вставка слотов 1–9"
+
+#: lib/shortcutsData.js:35
+msgid "Open card context menu"
+msgstr "Открыть контекстное меню карточки"
+
+#: lib/shortcutsData.js:36
+msgid "Pin or unpin item"
+msgstr "Закрепить или открепить элемент"
+
+#: lib/shortcutsData.js:37
+msgid "Jump to first or last item"
+msgstr "Перейти к первому или последнему элементу"
+
+#: lib/shortcutsData.js:38
+msgid "Delete item"
+msgstr "Удалить элемент"
+
+#: lib/shortcutsData.js:42
+msgid "Pickers"
+msgstr "Панели выбора"
+
+#: lib/shortcutsData.js:45
+msgid "Remove item from Recent"
+msgstr "Убрать элемент из недавних"
+
+#: lib/symbolData.js:10
+msgid "Math"
+msgstr "Математика"
+
+#: lib/symbolData.js:11
+msgid "Arrows & Keys"
+msgstr "Стрелки и клавиши"
+
+#: lib/symbolData.js:12
+msgid "Currency"
+msgstr "Валюты"
+
+#: lib/symbolData.js:13
+msgid "Punctuation"
+msgstr "Пунктуация"
+
+#: lib/symbolData.js:14
+msgid "Greek"
+msgstr "Греческие"
+
+#: lib/symbolData.js:15
+msgid "Fractions & Powers"
+msgstr "Дроби и степени"
+
+#: lib/symbolData.js:16
+msgid "Misc & Legal"
+msgstr "Разное и право"
+
+#: lib/ui/boardDrawer.js:265
+msgid "Search emojis…"
+msgstr "Поиск эмодзи…"
+
+#: lib/ui/boardDrawer.js:266
+msgid "Emoji category"
+msgstr "Категория эмодзи"
+
+#: lib/ui/boardDrawer.js:267
+msgid "Click an emoji to paste"
+msgstr "Нажмите на эмодзи, чтобы вставить"
+
+#: lib/ui/boardDrawer.js:268
+msgid "Right-click an emoji to remove from history"
+msgstr "ПКМ по эмодзи — удалить из истории"
+
+#: lib/ui/boardDrawer.js:269
+msgid "No recent emojis yet"
+msgstr "Недавних эмодзи пока нет"
+
+#: lib/ui/boardDrawer.js:270
+msgid "Emojis you pick will appear here for quick access."
+msgstr "Выбранные вами эмодзи появятся здесь для быстрого доступа."
+
+#: lib/ui/boardDrawer.js:271
+msgid "No matching emojis"
+msgstr "Подходящие эмодзи не найдены"
+
+#: lib/ui/boardDrawer.js:294
+msgid "Search emoticons…"
+msgstr "Поиск эмотиконов…"
+
+#: lib/ui/boardDrawer.js:295
+msgid "Emoticon category"
+msgstr "Категория эмотиконов"
+
+#: lib/ui/boardDrawer.js:296
+msgid "Click an emoticon to paste"
+msgstr "Нажмите на эмотикон, чтобы вставить"
+
+#: lib/ui/boardDrawer.js:297
+msgid "Right-click an emoticon to remove from history"
+msgstr "ПКМ по эмотикону — удалить из истории"
+
+#: lib/ui/boardDrawer.js:298
+msgid "No recent emoticons yet"
+msgstr "Недавних эмотиконов пока нет"
+
+#: lib/ui/boardDrawer.js:299
+msgid "Emoticons you pick will appear here for quick access."
+msgstr "Выбранные вами эмотиконы появятся здесь для быстрого доступа."
+
+#: lib/ui/boardDrawer.js:300
+msgid "No matching emoticons"
+msgstr "Подходящие эмотиконы не найдены"
+
+#: lib/ui/boardDrawer.js:325
+msgid "Search symbols…"
+msgstr "Поиск символов…"
+
+#: lib/ui/boardDrawer.js:326
+msgid "Symbol category"
+msgstr "Категория символов"
+
+#: lib/ui/boardDrawer.js:327
+msgid "Click a symbol to paste"
+msgstr "Нажмите на символ, чтобы вставить"
+
+#: lib/ui/boardDrawer.js:328
+msgid "Right-click a symbol to remove from history"
+msgstr "ПКМ по символу — удалить из истории"
+
+#: lib/ui/boardDrawer.js:329
+msgid "No recent symbols yet"
+msgstr "Недавних символов пока нет"
+
+#: lib/ui/boardDrawer.js:330
+msgid "Symbols you pick will appear here for quick access."
+msgstr "Выбранные вами символы появятся здесь для быстрого доступа."
+
+#: lib/ui/boardDrawer.js:331
+msgid "No matching symbols"
+msgstr "Подходящие символы не найдены"
+
+#: lib/ui/boardDrawer.js:468
+msgid "Disable Incognito Mode"
+msgstr "Отключить режим инкогнито"
+
+#: lib/ui/boardDrawer.js:468
+msgid "Enable Incognito Mode"
+msgstr "Включить режим инкогнито"
+
+#: lib/ui/boardDrawer.js:479 lib/ui/boardDrawer.js:567
+msgid "Clear Clipboard History"
+msgstr "Очистить историю буфера обмена"
+
+#: lib/ui/boardDrawer.js:480 lib/ui/boardDrawer.js:576
+#: lib/ui/boardDrawer.js:598
+msgid "Click again to confirm"
+msgstr "Нажмите ещё раз для подтверждения"
+
+#: lib/ui/boardDrawer.js:502 lib/ui/boardDrawer.js:503
+#: lib/ui/panelIndicator.js:80
+msgid "Preferences"
+msgstr "Параметры"
+
+#: lib/ui/boardDrawer.js:551
+msgid "Clear Emoji History"
+msgstr "Очистить историю эмодзи"
+
+#: lib/ui/boardDrawer.js:552
+msgid "Cleared emoji history"
+msgstr "История эмодзи очищена"
+
+#: lib/ui/boardDrawer.js:556
+msgid "Clear Emoticon History"
+msgstr "Очистить историю эмотиконов"
+
+#: lib/ui/boardDrawer.js:557
+msgid "Cleared emoticon history"
+msgstr "История эмотиконов очищена"
+
+#: lib/ui/boardDrawer.js:561
+msgid "Clear Symbol History"
+msgstr "Очистить историю символов"
+
+#: lib/ui/boardDrawer.js:562
+msgid "Cleared symbol history"
+msgstr "История символов очищена"
+
+#: lib/ui/boardDrawer.js:568
+msgid "Cleared unpinned items"
+msgstr "Незакреплённые записи удалены"
+
+#: lib/ui/catalogPickerView.js:234
+msgid "Skin tone"
+msgstr "Тон кожи"
+
+#: lib/ui/catalogPickerView.js:333
+msgid "Right-click to remove"
+msgstr "ПКМ для удаления"
+
+#: lib/ui/catalogPickerView.js:395
+msgid "Try another keyword."
+msgstr "Попробуйте другой запрос."
+
+#: lib/ui/catalogPickerView.js:399 lib/ui/catalogPickerView.js:439
+#, javascript-format
+msgid "%d results across all categories"
+msgstr "Найдено во всех категориях: %d"
+
+#: lib/ui/clipboardView.js:38 lib/ui/clipboardView.js:1216
+msgid "Pinned"
+msgstr "Закреплено"
+
+#: lib/ui/clipboardView.js:39
+msgid "Text"
+msgstr "Текст"
+
+#: lib/ui/clipboardView.js:40
+msgid "Images"
+msgstr "Изображения"
+
+#: lib/ui/clipboardView.js:41
+msgid "Files"
+msgstr "Файлы"
+
+#: lib/ui/clipboardView.js:42
+msgid "Links"
+msgstr "Ссылки"
+
+#: lib/ui/clipboardView.js:48
+msgid "Your clipboard is empty"
+msgstr "Буфер обмена пуст"
+
+#: lib/ui/clipboardView.js:49
+msgid "Copy text, images, files, or file paths to see them here."
+msgstr "Скопируйте текст, изображения, файлы или пути — они появятся здесь."
+
+#: lib/ui/clipboardView.js:53
+msgid "No pinned items"
+msgstr "Нет закреплённых записей"
+
+#: lib/ui/clipboardView.js:54
+msgid "Pin important items to keep them here."
+msgstr "Закрепляйте важные записи, чтобы сохранить их здесь."
+
+#: lib/ui/clipboardView.js:58
+msgid "No text items"
+msgstr "Нет текстовых записей"
+
+#: lib/ui/clipboardView.js:59
+msgid "Copied text, code, colors, and emojis will appear here."
+msgstr "Скопированный текст, код, цвета и эмодзи появятся здесь."
+
+#: lib/ui/clipboardView.js:63
+msgid "No images"
+msgstr "Нет изображений"
+
+#: lib/ui/clipboardView.js:64
+msgid "Copied screenshots and images will appear here."
+msgstr "Скопированные снимки экрана и изображения появятся здесь."
+
+#: lib/ui/clipboardView.js:68
+msgid "No files"
+msgstr "Нет файлов"
+
+#: lib/ui/clipboardView.js:69
+msgid "Copied files and file paths will appear here."
+msgstr "Скопированные файлы и пути к ним появятся здесь."
+
+#: lib/ui/clipboardView.js:73
+msgid "No links"
+msgstr "Нет ссылок"
+
+#: lib/ui/clipboardView.js:74
+msgid "Copied web links will appear here."
+msgstr "Скопированные веб-ссылки появятся здесь."
+
+#: lib/ui/clipboardView.js:152
+msgid "Search clipboard history…"
+msgstr "Поиск в истории буфера…"
+
+#: lib/ui/clipboardView.js:183
+msgid "Filter clipboard items"
+msgstr "Фильтр записей буфера обмена"
+
+#: lib/ui/clipboardView.js:585
+msgid "No matching clipboard items"
+msgstr "Ничего не найдено"
+
+#: lib/ui/clipboardView.js:586
+msgid "Try a different search term or filter."
+msgstr "Попробуйте другой запрос или фильтр."
+
+#: lib/ui/clipboardView.js:744 lib/ui/clipboardView.js:1367
+msgid "Open in browser"
+msgstr "Открыть в браузере"
+
+#: lib/ui/clipboardView.js:745 lib/ui/clipboardView.js:1237
+#: lib/ui/clipboardView.js:1249 lib/ui/clipboardView.js:1369
+msgid "Could not open link"
+msgstr "Не удалось открыть ссылку"
+
+#: lib/ui/clipboardView.js:750 lib/ui/clipboardView.js:1376
+msgid "Compose email"
+msgstr "Написать письмо"
+
+#: lib/ui/clipboardView.js:751 lib/ui/clipboardView.js:1255
+#: lib/ui/clipboardView.js:1378
+msgid "Could not open mail app"
+msgstr "Не удалось открыть почтовый клиент"
+
+#: lib/ui/clipboardView.js:756 lib/ui/clipboardView.js:1386
+msgid "Call number"
+msgstr "Позвонить по номеру"
+
+#: lib/ui/clipboardView.js:757 lib/ui/clipboardView.js:1262
+#: lib/ui/clipboardView.js:1388
+msgid "Could not open phone app"
+msgstr "Не удалось открыть приложение телефона"
+
+#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+msgid "Unpin"
+msgstr "Открепить"
+
+#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+msgid "Pin"
+msgstr "Закрепить"
+
+#: lib/ui/clipboardView.js:770 lib/ui/clipboardView.js:1439
+msgid "Delete"
+msgstr "Удалить"
+
+#: lib/ui/clipboardView.js:810
+msgid "IMAGE"
+msgstr "ИЗОБРАЖЕНИЕ"
+
+#: lib/ui/clipboardView.js:814
+#, javascript-format
+msgid "%d FILES"
+msgstr "ФАЙЛОВ: %d"
+
+#: lib/ui/clipboardView.js:815
+msgid "FOLDER"
+msgstr "ПАПКА"
+
+#: lib/ui/clipboardView.js:815
+msgid "FILE"
+msgstr "ФАЙЛ"
+
+#: lib/ui/clipboardView.js:819
+msgid "EMOJI"
+msgstr "ЭМОДЗИ"
+
+#: lib/ui/clipboardView.js:821
+msgid "COLOR"
+msgstr "ЦВЕТ"
+
+#: lib/ui/clipboardView.js:823
+msgid "LINK"
+msgstr "ССЫЛКА"
+
+#: lib/ui/clipboardView.js:825
+msgid "EMAIL"
+msgstr "ПОЧТА"
+
+#: lib/ui/clipboardView.js:827
+msgid "PHONE"
+msgstr "ТЕЛЕФОН"
+
+#: lib/ui/clipboardView.js:831
+msgid "CODE"
+msgstr "КОД"
+
+#: lib/ui/clipboardView.js:832
+msgid "TEXT"
+msgstr "ТЕКСТ"
+
+#: lib/ui/clipboardView.js:907
+msgid "File moved or deleted"
+msgstr "Файл перемещён или удалён"
+
+#: lib/ui/clipboardView.js:1041
+msgid "Web Link"
+msgstr "Веб-ссылка"
+
+#: lib/ui/clipboardView.js:1125
+msgid "Directory"
+msgstr "Каталог"
+
+#: lib/ui/clipboardView.js:1132
+msgid "Email"
+msgstr "Эл. почта"
+
+#: lib/ui/clipboardView.js:1134
+#, javascript-format
+msgid "%d digits"
+msgstr "Цифр: %d"
+
+#: lib/ui/clipboardView.js:1139
+#, javascript-format
+msgid "%d emojis"
+msgstr "Эмодзи: %d"
+
+#: lib/ui/clipboardView.js:1142
+#, javascript-format
+msgid "%d lines · %d chars"
+msgstr "Строк: %d · Симв.: %d"
+
+#: lib/ui/clipboardView.js:1145
+#, javascript-format
+msgid "%d chars"
+msgstr "Симв.: %d"
+
+#: lib/ui/clipboardView.js:1161 lib/ui/clipboardView.js:1187
+#: lib/ui/clipboardView.js:1338 lib/ui/clipboardView.js:1407
+msgid "Copy"
+msgstr "Копировать"
+
+#: lib/ui/clipboardView.js:1180
+msgid "Paste the file itself (default click pastes path)"
+msgstr "Вставить сам файл (обычный клик вставляет путь)"
+
+#: lib/ui/clipboardView.js:1181
+msgid "Paste the file path as text (default click pastes file)"
+msgstr "Вставить путь к файлу как текст (обычный клик вставляет файл)"
+
+#: lib/ui/clipboardView.js:1186 lib/ui/clipboardView.js:1393
+msgid "Copy Digits"
+msgstr "Копировать цифры"
+
+#: lib/ui/clipboardView.js:1216
+msgid "Unpinned"
+msgstr "Откреплено"
+
+#: lib/ui/clipboardView.js:1338
+msgid "Paste"
+msgstr "Вставить"
+
+#: lib/ui/clipboardView.js:1416
+msgid "Copy Without Formatting"
+msgstr "Копировать без форматирования"
+
+#: lib/ui/clipboardView.js:1422
+msgid "Copy Trimmed"
+msgstr "Копировать без лишних пробелов"
+
+#: lib/ui/shortcutsOverlay.js:69
+msgid "Close"
+msgstr "Закрыть"
+
+#: lib/ui/viewUtils.js:145
+msgid "Just now"
+msgstr "Только что"
+
+#: lib/ui/viewUtils.js:147
+#, javascript-format
+msgid "%ds ago"
+msgstr "%d с назад"
+
+#: lib/ui/viewUtils.js:150
+#, javascript-format
+msgid "%dm ago"
+msgstr "%d мин назад"
+
+#: lib/ui/viewUtils.js:153
+#, javascript-format
+msgid "%dh ago"
+msgstr "%d ч назад"
+
+#: lib/ui/viewUtils.js:155
+#, javascript-format
+msgid "%dd ago"
+msgstr "%d дн назад"

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Identical Board clipboard silhouette with clean cutout for bottom-right incognito badge -->
+  <path fill="#bebebe" d="M6.4 0.8A1.4 1.4 0 0 0 5.05 2H4A1.5 1.5 0 0 0 2.5 3.5v9.5A1.5 1.5 0 0 0 4 14.5h3.1a4.6 4.6 0 0 1-.2-1.5H4V3.5h1.2v.9h5.6v-.9H12v3.3c.53.05 1.04.19 1.5.41V3.5A1.5 1.5 0 0 0 12 2h-1.05A1.4 1.4 0 0 0 9.6 0.8H6.4zm0 1.2h3.2v1.2H6.4V2zM5.2 6.2v1.2h5.2V6.2H5.2zm0 2.5v1.2h2.4c.22-.45.52-.85.88-1.2H5.2z"/>
+  <!-- Miniature incognito hat + brim + glasses in bottom-right corner -->
+  <path fill="#bebebe" d="M10.1 7.8c-.32 0-.6.22-.68.53L8.9 10.2h5.6l-.52-1.87a.7.7 0 0 0-.68-.53c-.28 0-.52.12-.75.28-.26.18-.58.28-.85.28s-.59-.1-.85-.28a1.25 1.25 0 0 0-.75-.28zM7.7 10.9c0 .3.24.55.55.55h6.9c.3 0 .55-.25.55-.55s-.25-.55-.55-.55h-6.9c-.31 0-.55.25-.55.55z"/>
+  <path fill="#bebebe" d="M9.8 12.1a1.75 1.75 0 1 0 1.66 2.25h.48a1.75 1.75 0 1 0 .01-.8h-.5A1.75 1.75 0 0 0 9.8 12.1zm0 .85a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zm3.8 0a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8z"/>
+</svg>
