@@ -49,3 +49,7 @@ Log out and back in on Wayland (`gnome-session-quit --logout`), then enable:
 gnome-extensions enable motherboard@oguzhanygi.github.io
 gnome-extensions prefs motherboard@oguzhanygi.github.io
 ```
+
+---
+
+Full disclosure: it was built with AI assistance.
