@@ -706,7 +706,10 @@ msgstr "Ten rengi"
 msgid "Right-click to remove"
 msgstr "Kaldırmak için sağ tıklayın"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
 msgid "Try another keyword."
 msgstr "Başka bir anahtar kelime deneyin."
 

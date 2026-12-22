@@ -704,7 +704,10 @@ msgstr "肌の色"
 msgid "Right-click to remove"
 msgstr "右クリックで削除"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "読み込み中…"
+
 msgid "Try another keyword."
 msgstr "別のキーワードをお試しください。"
 

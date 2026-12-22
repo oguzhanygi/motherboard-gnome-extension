@@ -704,7 +704,10 @@ msgstr "피부색"
 msgid "Right-click to remove"
 msgstr "오른쪽 클릭으로 제거"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "불러오는 중…"
+
 msgid "Try another keyword."
 msgstr "다른 검색어를 입력해 보세요."
 

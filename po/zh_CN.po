@@ -704,7 +704,10 @@ msgstr "肤色"
 msgid "Right-click to remove"
 msgstr "右键点击以移除"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "正在加载…"
+
 msgid "Try another keyword."
 msgstr "请尝试其他关键词。"
 

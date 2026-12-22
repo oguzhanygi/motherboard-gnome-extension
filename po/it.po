@@ -705,7 +705,10 @@ msgstr "Tonalità della pelle"
 msgid "Right-click to remove"
 msgstr "Clic destro per rimuovere"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Caricamento…"
+
 msgid "Try another keyword."
 msgstr "Prova un'altra parola chiave."
 

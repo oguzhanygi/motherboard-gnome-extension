@@ -707,7 +707,10 @@ msgstr "Тон кожи"
 msgid "Right-click to remove"
 msgstr "ПКМ для удаления"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Загрузка…"
+
 msgid "Try another keyword."
 msgstr "Попробуйте другой запрос."
 

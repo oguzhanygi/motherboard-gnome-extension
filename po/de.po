@@ -705,7 +705,10 @@ msgstr "Hautton"
 msgid "Right-click to remove"
 msgstr "Rechtsklick zum Entfernen"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Wird geladen…"
+
 msgid "Try another keyword."
 msgstr "Versuchen Sie ein anderes Suchwort."
 

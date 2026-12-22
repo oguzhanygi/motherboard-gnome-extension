@@ -705,7 +705,10 @@ msgstr "Відтінок шкіри"
 msgid "Right-click to remove"
 msgstr "Правий клік для видалення"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Завантаження…"
+
 msgid "Try another keyword."
 msgstr "Спробуйте інше ключове слово."
 

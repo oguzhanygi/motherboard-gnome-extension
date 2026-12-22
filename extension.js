@@ -87,7 +87,7 @@ export default class BoardExtension extends Extension {
             this._pickDelayId = 0;
         }
         if (this._activePickPixel) {
-            this._activePickPixel.destroy();
+            this._activePickPixel._grabHelper.ungrab();
             this._activePickPixel = null;
         }
         this._pickingColor = false;

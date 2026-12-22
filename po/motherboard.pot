@@ -706,6 +706,10 @@ msgstr ""
 msgid "Right-click to remove"
 msgstr ""
 
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr ""
+
 #: lib/ui/catalogPickerView.js:395
 msgid "Try another keyword."
 msgstr ""

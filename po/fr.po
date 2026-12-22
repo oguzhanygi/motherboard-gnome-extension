@@ -706,7 +706,10 @@ msgstr "Teinte de peau"
 msgid "Right-click to remove"
 msgstr "Clic droit pour supprimer"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Chargement…"
+
 msgid "Try another keyword."
 msgstr "Essayez un autre mot-clé."
 

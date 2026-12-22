@@ -705,7 +705,10 @@ msgstr "Tom de pele"
 msgid "Right-click to remove"
 msgstr "Clique com o botão direito para remover"
 
-#: lib/ui/catalogPickerView.js:395
+#: lib/ui/catalogPickerView.js:388
+msgid "Loading…"
+msgstr "Carregando…"
+
 msgid "Try another keyword."
 msgstr "Tente outra palavra-chave."
 

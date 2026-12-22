@@ -19,7 +19,7 @@ import tempfile
 import urllib.request
 from pathlib import Path
 
-EMOJI_TEST_URL = 'https://www.unicode.org/Public/emoji/latest/emoji-test.txt'
+EMOJI_TEST_URL = 'https://www.unicode.org/Public/18.0.0/emoji/emoji-test.txt'
 CLDR_FULL_URL = 'https://registry.npmjs.org/cldr-annotations-full/-/cldr-annotations-full-49.0.0.tgz'
 CLDR_DERIVED_URL = (
     'https://registry.npmjs.org/cldr-annotations-derived-full/-/cldr-annotations-derived-full-49.0.0.tgz'
