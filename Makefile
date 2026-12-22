@@ -38,7 +38,7 @@ pack: translations
 	rm -f "$(UUID).shell-extension.zip"
 	zip -r "$(UUID).shell-extension.zip" \
 		metadata.json LICENSE extension.js prefs.js stylesheet.css \
-		lib icons schemas/org.gnome.shell.extensions.motherboard.gschema.xml \
+		lib data icons schemas/org.gnome.shell.extensions.motherboard.gschema.xml \
 		locale
 	@echo "Created $(UUID).shell-extension.zip"
 
