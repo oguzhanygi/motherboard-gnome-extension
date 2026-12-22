@@ -981,3 +981,11 @@ msgstr "منذ %d س"
 #, javascript-format
 msgid "%dd ago"
 msgstr "منذ %d ي"
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "تحريك أيقونة الشريط العلوي"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "هز أيقونة الشريط العلوي عند النسخ"

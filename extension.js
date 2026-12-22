@@ -147,6 +147,7 @@ export default class BoardExtension extends Extension {
         if (shouldShow && !this._indicator) {
             this._indicator = new BoardPanelIndicator({
                 extensionPath: this.path,
+                settings: this._settings,
                 clipboardManager: this._clipboard,
                 drawer: this._drawer,
                 gettext: this._,

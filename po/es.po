@@ -981,3 +981,11 @@ msgstr "hace %dh"
 #, javascript-format
 msgid "%dd ago"
 msgstr "hace %dd"
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "Animar icono de la barra superior"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "Agitar el icono de la barra superior al copiar"

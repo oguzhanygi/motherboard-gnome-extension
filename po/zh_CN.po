@@ -980,3 +980,11 @@ msgstr "%d 小时前"
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d 天前"
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "顶栏图标动画"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "复制时晃动顶栏图标"

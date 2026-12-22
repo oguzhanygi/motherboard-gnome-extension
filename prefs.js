@@ -126,6 +126,15 @@ export default class BoardPreferences extends ExtensionPreferences {
             _('Show Top Bar Icon')
         );
 
+        const animateIndicatorRow = this._addSwitchRow(
+            layoutGroup,
+            settings,
+            'animate-panel-indicator',
+            _('Animate Top Bar Icon'),
+            _('Shake the top bar icon when copying')
+        );
+        settings.bind('show-panel-indicator', animateIndicatorRow, 'sensitive', Gio.SettingsBindFlags.GET);
+
         this._addSwitchRow(
             layoutGroup,
             settings,

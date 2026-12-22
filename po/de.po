@@ -982,3 +982,11 @@ msgstr "vor %d Std."
 #, javascript-format
 msgid "%dd ago"
 msgstr "vor %d Tg."
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "Symbol in der oberen Leiste animieren"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "Symbol in der oberen Leiste beim Kopieren kurz wackeln lassen"

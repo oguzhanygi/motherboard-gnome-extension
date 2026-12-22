@@ -980,3 +980,11 @@ msgstr "%d시간 전"
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d일 전"
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "상단 표시줄 아이콘 애니메이션"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "복사할 때 상단 표시줄 아이콘 흔들기"

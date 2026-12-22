@@ -983,3 +983,11 @@ msgstr "%d u geleden"
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d d geleden"
+
+#: prefs.js:133
+msgid "Animate Top Bar Icon"
+msgstr "Pictogram in bovenbalk animeren"
+
+#: prefs.js:134
+msgid "Shake the top bar icon when copying"
+msgstr "Pictogram in bovenbalk laten schudden bij kopiëren"

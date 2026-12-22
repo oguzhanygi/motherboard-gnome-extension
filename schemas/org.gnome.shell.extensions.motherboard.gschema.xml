@@ -44,6 +44,12 @@
       <description>Display the Motherboard icon in the GNOME top bar.</description>
     </key>
 
+    <key name="animate-panel-indicator" type="b">
+      <default>true</default>
+      <summary>Animate top bar icon on copy</summary>
+      <description>Shake the top bar icon briefly when a new item is copied to the clipboard.</description>
+    </key>
+
     <key name="drawer-size" type="i">
       <default>420</default>
       <range min="320" max="1000"/>
