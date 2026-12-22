@@ -81,113 +81,13 @@ export default class BoardExtension extends Extension {
         this._registerShortcuts();
     }
 
-    _syncPanelIndicator() {
-        const shouldShow = this._settings.get_boolean('show-panel-indicator');
-        if (shouldShow && !this._indicator) {
-            this._indicator = new BoardPanelIndicator({
-                extensionPath: this.path,
-                clipboardManager: this._clipboard,
-                drawer: this._drawer,
-                gettext: this._,
-                onOpenPrefs: () => this.openPreferences(),
-            });
-            Main.panel.addToStatusArea(this.uuid, this._indicator, 1, 'right');
-        } else if (!shouldShow && this._indicator) {
-            this._indicator.destroy();
-            this._indicator = null;
-        }
-    }
-
-    _registerShortcuts() {
-        const mode = Shell.ActionMode.NORMAL | Shell.ActionMode.OVERVIEW;
-        const bindings = [
-            ['shortcut-toggle-board', () => this._drawer?.toggle('clipboard')],
-            ['shortcut-open-emoji', () => this._drawer?.toggle('emoji')],
-            ['shortcut-open-emoticon', () => this._drawer?.toggle('emoticon')],
-            ['shortcut-open-symbol', () => this._drawer?.toggle('symbol')],
-            ['shortcut-toggle-incognito', () => {
-                if (!this._clipboard)
-                    return;
-                const active = this._clipboard.toggleIncognito();
-                if (this._drawer?.isOpen)
-                    this._drawer.showToast(active ? this._('Incognito On') : this._('Incognito Off'));
-                else
-                    Main.notify('Motherboard', active ? this._('Incognito mode enabled — clipboard paused') : this._('Incognito mode disabled — clipboard active'));
-            }],
-            ['shortcut-copy-color', () => {
-                if (this._settings?.get_boolean('enable-copy-color'))
-                    this._pickScreenColor();
-            }],
-        ];
-
-        this._registeredShortcuts = [];
-        for (const [key, handler] of bindings) {
-            Main.wm.addKeybinding(key, this._settings, Meta.KeyBindingFlags.IGNORE_AUTOREPEAT, mode, handler);
-            this._registeredShortcuts.push(key);
-        }
-    }
-
-    _unregisterShortcuts() {
-        for (const key of (this._registeredShortcuts || []))
-            Main.wm.removeKeybinding(key);
-        this._registeredShortcuts = [];
-    }
-
-    _pickScreenColor() {
-        if (this._pickingColor || this._pickDelayId)
-            return;
-
-        if (this._drawer?.isOpen)
-            this._drawer.close({ immediate: true });
-
-        // Wait briefly so the drawer unmaps before PickPixel samples under the pointer
-        this._pickDelayId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 40, () => {
-            this._pickDelayId = 0;
-            if (!this._settings || !this._clipboard)
-                return GLib.SOURCE_REMOVE;
-
-            this._pickingColor = true;
-            try {
-                const screenshot = new Shell.Screenshot();
-                const pickPixel = new Screenshot.PickPixel(screenshot);
-                this._activePickPixel = pickPixel;
-
-                pickPixel.pickAsync().then(color => {
-                    this._pickingColor = false;
-                    this._activePickPixel = null;
-                    if (!color || !this._clipboard || !this._settings)
-                        return;
-                    const fmt = this._settings.get_string('color-copy-format') || 'hex';
-                    const formatted = formatColorAs({ r: color.red, g: color.green, b: color.blue, a: 1 }, fmt);
-                    if (!formatted)
-                        return;
-                    this._clipboard.copyCapturedText(formatted);
-                    Main.notify('Motherboard', this._('Copied %s').replace('%s', formatted));
-                }).catch(e => {
-                    this._pickingColor = false;
-                    this._activePickPixel = null;
-                    console.debug(`[Motherboard] Copy Color cancelled or failed: ${e.message}`);
-                });
-            } catch (e) {
-                this._pickingColor = false;
-                this._activePickPixel = null;
-                console.warn(`[Motherboard] Copy Color failed: ${e.message}`);
-            }
-            return GLib.SOURCE_REMOVE;
-        });
-    }
-
     disable() {
         if (this._pickDelayId) {
-            GLib.source_remove(this._pickDelayId);
+            GLib.Source.remove(this._pickDelayId);
             this._pickDelayId = 0;
         }
         if (this._activePickPixel) {
-            try {
-                this._activePickPixel._grabHelper?.ungrab();
-                this._activePickPixel.destroy?.();
-            } catch {
-            }
+            this._activePickPixel.destroy();
             this._activePickPixel = null;
         }
         this._pickingColor = false;
@@ -240,5 +140,103 @@ export default class BoardExtension extends Extension {
 
         this._settings = null;
         this._ = null;
+    }
+
+    _syncPanelIndicator() {
+        const shouldShow = this._settings.get_boolean('show-panel-indicator');
+        if (shouldShow && !this._indicator) {
+            this._indicator = new BoardPanelIndicator({
+                extensionPath: this.path,
+                clipboardManager: this._clipboard,
+                drawer: this._drawer,
+                gettext: this._,
+                onOpenPrefs: () => this.openPreferences(),
+            });
+            Main.panel.addToStatusArea(this.uuid, this._indicator, 1, 'right');
+        } else if (!shouldShow && this._indicator) {
+            this._indicator.destroy();
+            this._indicator = null;
+        }
+    }
+
+    _registerShortcuts() {
+        const mode = Shell.ActionMode.NORMAL | Shell.ActionMode.OVERVIEW;
+        const bindings = [
+            ['shortcut-toggle-board', () => this._drawer.toggle('clipboard')],
+            ['shortcut-open-emoji', () => this._drawer.toggle('emoji')],
+            ['shortcut-open-emoticon', () => this._drawer.toggle('emoticon')],
+            ['shortcut-open-symbol', () => this._drawer.toggle('symbol')],
+            ['shortcut-toggle-incognito', () => {
+                const active = this._clipboard.toggleIncognito();
+                if (this._drawer.isOpen)
+                    this._drawer.showToast(active ? this._('Incognito On') : this._('Incognito Off'));
+                else
+                    Main.notify('Motherboard', active ? this._('Incognito mode enabled — clipboard paused') : this._('Incognito mode disabled — clipboard active'));
+            }],
+            ['shortcut-copy-color', () => {
+                if (this._settings.get_boolean('enable-copy-color'))
+                    this._pickScreenColor();
+            }],
+        ];
+
+        this._registeredShortcuts = [];
+        for (const [key, handler] of bindings) {
+            Main.wm.addKeybinding(key, this._settings, Meta.KeyBindingFlags.IGNORE_AUTOREPEAT, mode, handler);
+            this._registeredShortcuts.push(key);
+        }
+    }
+
+    _unregisterShortcuts() {
+        for (const key of (this._registeredShortcuts || []))
+            Main.wm.removeKeybinding(key);
+        this._registeredShortcuts = [];
+    }
+
+    _pickScreenColor() {
+        if (this._pickingColor)
+            return;
+
+        if (this._drawer.isOpen)
+            this._drawer.close({ immediate: true });
+
+        // Wait briefly so the drawer unmaps before PickPixel samples under the pointer
+        if (this._pickDelayId) {
+            GLib.Source.remove(this._pickDelayId);
+            this._pickDelayId = 0;
+        }
+        this._pickDelayId = GLib.timeout_add(GLib.PRIORITY_DEFAULT, 40, () => {
+            this._pickDelayId = 0;
+            if (!this._settings || !this._clipboard)
+                return GLib.SOURCE_REMOVE;
+
+            this._pickingColor = true;
+            try {
+                const screenshot = new Shell.Screenshot();
+                const pickPixel = new Screenshot.PickPixel(screenshot);
+                this._activePickPixel = pickPixel;
+
+                pickPixel.pickAsync().then(color => {
+                    this._pickingColor = false;
+                    this._activePickPixel = null;
+                    if (!color || !this._clipboard || !this._settings)
+                        return;
+                    const fmt = this._settings.get_string('color-copy-format') || 'hex';
+                    const formatted = formatColorAs({ r: color.red, g: color.green, b: color.blue, a: 1 }, fmt);
+                    if (!formatted)
+                        return;
+                    this._clipboard.copyCapturedText(formatted);
+                    Main.notify('Motherboard', this._('Copied %s').replace('%s', formatted));
+                }).catch(e => {
+                    this._pickingColor = false;
+                    this._activePickPixel = null;
+                    console.debug(`[Motherboard] Copy Color cancelled or failed: ${e.message}`);
+                });
+            } catch (e) {
+                this._pickingColor = false;
+                this._activePickPixel = null;
+                console.warn(`[Motherboard] Copy Color failed: ${e.message}`);
+            }
+            return GLib.SOURCE_REMOVE;
+        });
     }
 }

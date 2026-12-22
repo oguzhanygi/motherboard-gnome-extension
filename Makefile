@@ -25,6 +25,7 @@ pot:
 
 install: pack
 	gnome-extensions install --force "$(UUID).shell-extension.zip"
+	glib-compile-schemas "$(INSTALL_DIR)/schemas"
 	@echo "Installed $(UUID). If Wayland hasn't registered it yet, log out and back in, then run:"
 	@echo "  gnome-extensions enable $(UUID)"
 
@@ -32,12 +33,13 @@ uninstall:
 	rm -rf "$(INSTALL_DIR)"
 	@echo "Removed $(INSTALL_DIR)"
 
-pack: all
+pack: translations
+	glib-compile-schemas --strict --dry-run schemas/
 	rm -f "$(UUID).shell-extension.zip"
 	zip -r "$(UUID).shell-extension.zip" \
 		metadata.json LICENSE extension.js prefs.js stylesheet.css \
 		lib icons schemas/org.gnome.shell.extensions.motherboard.gschema.xml \
-		schemas/gschemas.compiled locale
+		locale
 	@echo "Created $(UUID).shell-extension.zip"
 
 clean:
