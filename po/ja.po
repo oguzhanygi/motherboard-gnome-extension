@@ -990,3 +990,15 @@ msgstr "トップバーアイコンをアニメーション"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "コピー時にトップバーアイコンを揺らす"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "QRコードを表示"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "QRコード"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "スマートフォンでスキャン"

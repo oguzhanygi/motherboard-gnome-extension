@@ -990,3 +990,15 @@ msgstr "Üst Çubuk Simgesini Canlandır"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "Kopyalama yapıldığında üst çubuk simgesini salla"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "QR Kodunu Göster"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "QR Kodu"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "Telefonunuzla tarayın"

@@ -988,3 +988,15 @@ msgstr "상단 표시줄 아이콘 애니메이션"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "복사할 때 상단 표시줄 아이콘 흔들기"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "QR 코드 표시"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "QR 코드"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "휴대폰으로 스캔하세요"

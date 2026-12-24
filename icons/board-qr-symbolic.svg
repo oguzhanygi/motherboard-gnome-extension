@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" viewBox="0 0 16 16">
+  <!-- Top-left finder -->
+  <path fill="#bebebe" d="M1 1h6v6H1V1zm1.5 1.5v3h3v-3h-3zM3.25 3.25h1.5v1.5h-1.5v-1.5z"/>
+  <!-- Top-right finder -->
+  <path fill="#bebebe" d="M9 1h6v6H9V1zm1.5 1.5v3h3v-3h-3zM11.25 3.25h1.5v1.5h-1.5v-1.5z"/>
+  <!-- Bottom-left finder -->
+  <path fill="#bebebe" d="M1 9h6v6H1V9zm1.5 1.5v3h3v-3h-3zM3.25 11.25h1.5v1.5h-1.5v-1.5z"/>
+  <!-- Bottom-right data modules -->
+  <path fill="#bebebe" d="M9 9h2v2H9V9zm4 0h2v2h-2V9zm-2 2h2v2h-2v-2zm-2 2h2v2H9v-2zm4 0h2v2h-2v-2z"/>
+</svg>

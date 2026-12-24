@@ -990,3 +990,15 @@ msgstr "Animar ícone na barra superior"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "Agitar o ícone na barra superior ao copiar"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "Mostrar código QR"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "Código QR"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "Escaneie com seu celular"

@@ -990,3 +990,15 @@ msgstr "Symbol in der oberen Leiste animieren"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "Symbol in der oberen Leiste beim Kopieren kurz wackeln lassen"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "QR-Code anzeigen"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "QR-Code"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "Mit dem Smartphone scannen"

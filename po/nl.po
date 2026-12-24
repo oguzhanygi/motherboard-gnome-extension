@@ -991,3 +991,15 @@ msgstr "Pictogram in bovenbalk animeren"
 #: prefs.js:134
 msgid "Shake the top bar icon when copying"
 msgstr "Pictogram in bovenbalk laten schudden bij kopiëren"
+
+#: lib/ui/clipboardView.js
+msgid "Show QR Code"
+msgstr "QR-code tonen"
+
+#: lib/ui/qrOverlay.js
+msgid "QR Code"
+msgstr "QR-code"
+
+#: lib/ui/qrOverlay.js
+msgid "Scan with your phone"
+msgstr "Scan met je telefoon"
