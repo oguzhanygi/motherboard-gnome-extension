@@ -5,8 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Motherboard 1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-extension/issues\n"
-"POT-Creation-Date: 2026-12-21 22:02+0300\n"
+"Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-"
+"extension/issues\n"
+"POT-Creation-Date: 2026-12-25 22:42+0300\n"
 "PO-Revision-Date: 2026-12-20 17:30+0300\n"
 "Last-Translator: Motherboard Team\n"
 "Language-Team: German\n"
@@ -16,426 +17,431 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: extension.js:113 lib/ui/boardDrawer.js:472
+#: extension.js:122 lib/ui/boardDrawer.js:300
 msgid "Incognito On"
 msgstr "Inkognito Ein"
 
-#: extension.js:113 lib/ui/boardDrawer.js:472
+#: extension.js:122 lib/ui/boardDrawer.js:300
 msgid "Incognito Off"
 msgstr "Inkognito Aus"
 
-#: extension.js:115
+#: extension.js:125
 msgid "Incognito mode enabled — clipboard paused"
 msgstr "Inkognito-Modus aktiv — Zwischenablage pausiert"
 
-#: extension.js:115
+#: extension.js:126
 msgid "Incognito mode disabled — clipboard active"
 msgstr "Inkognito-Modus deaktiviert — Zwischenablage aktiv"
 
-#: extension.js:165
+#: extension.js:156
 #, javascript-format
 msgid "Copied %s"
 msgstr "%s kopiert"
 
-#: prefs.js:88
+#: prefs.js:62
 msgid "General"
 msgstr "Allgemein"
 
-#: prefs.js:93
+#: prefs.js:67
 msgid "Layout"
 msgstr "Layout"
 
-#: prefs.js:97
+#: prefs.js:71
 msgid "Position"
 msgstr "Position"
 
-#: prefs.js:98
+#: prefs.js:72
 msgid "Drag an edge to resize"
 msgstr "Zum Ändern der Größe an einer Kante ziehen"
 
-#: prefs.js:100
+#: prefs.js:74
 msgid "Bottom"
 msgstr "Unten"
 
-#: prefs.js:101
+#: prefs.js:75
 msgid "Top"
 msgstr "Oben"
 
-#: prefs.js:102
+#: prefs.js:76
 msgid "Left"
 msgstr "Links"
 
-#: prefs.js:103
+#: prefs.js:77
 msgid "Right"
 msgstr "Rechts"
 
-#: prefs.js:104
+#: prefs.js:78
 msgid "Floating"
 msgstr "Schwebend"
 
-#: prefs.js:109
+#: prefs.js:83
 msgid "Edge Margin"
 msgstr "Randabstand"
 
-#: prefs.js:110
+#: prefs.js:84
 msgid "Space around the window in pixels (0 sticks to edges)"
 msgstr "Abstand um das Fenster in Pixeln (0 haftet an den Rändern)"
 
-#: prefs.js:126
+#: prefs.js:100
 msgid "Show Top Bar Icon"
 msgstr "Symbol in der oberen Leiste anzeigen"
 
-#: prefs.js:133
+#: prefs.js:107
+msgid "Animate Top Bar Icon"
+msgstr "Symbol in der oberen Leiste animieren"
+
+#: prefs.js:108
+msgid "Shake the top bar icon when copying"
+msgstr "Symbol in der oberen Leiste beim Kopieren kurz wackeln lassen"
+
+#: prefs.js:116
 msgid "Remember State"
 msgstr "Zustand merken"
 
-#: prefs.js:134
+#: prefs.js:117
 msgid "Keep tab, search, and filters when reopening"
 msgstr "Tab, Suche und Filter beim erneuten Öffnen behalten"
 
-#: prefs.js:138
+#: prefs.js:121
 msgid "Background Blur"
 msgstr "Hintergrundunschärfe"
 
-#: prefs.js:140
+#: prefs.js:123
 msgid "Follow Blur my Shell"
 msgstr "Blur my Shell folgen"
 
-#: prefs.js:141
+#: prefs.js:124
 msgid "Always On"
 msgstr "Immer an"
 
-#: prefs.js:142
+#: prefs.js:125
 msgid "Off"
 msgstr "Aus"
 
-#: prefs.js:148 prefs.js:211 lib/shortcutsData.js:30 lib/ui/boardDrawer.js:377
+#: prefs.js:131 prefs.js:194 lib/shortcutsData.js:30 lib/ui/boardDrawer.js:28
 msgid "Clipboard"
 msgstr "Zwischenablage"
 
-#: prefs.js:154
+#: prefs.js:137
 msgid "Paste on Selection"
 msgstr "Bei Auswahl einfügen"
 
-#: prefs.js:155
+#: prefs.js:138
 msgid "Paste into the active window on click or Enter"
 msgstr "Per Klick oder Eingabe im aktiven Fenster einfügen"
 
-#: prefs.js:159
+#: prefs.js:142
 msgid "File Paste Action"
 msgstr "Datei-Aktion"
 
-#: prefs.js:160
+#: prefs.js:143
 msgid "Default action on click or Enter"
 msgstr "Standardaktion bei Klick oder Eingabe"
 
-#: prefs.js:162 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
-#: lib/ui/clipboardView.js:1351
+#: prefs.js:145 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:878
 msgid "Paste as Path"
 msgstr "Als Pfad einfügen"
 
-#: prefs.js:163 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
-#: lib/ui/clipboardView.js:1351
+#: prefs.js:146 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:883
 msgid "Paste as File"
 msgstr "Als Datei einfügen"
 
-#: prefs.js:168
+#: prefs.js:151
 msgid "Alternate Text Action"
 msgstr "Alternative Textaktion"
 
-#: prefs.js:169
+#: prefs.js:152
 msgid "Action on Shift+Click or Shift+Enter"
 msgstr "Aktion bei Umschalttaste+Klick oder Umschalttaste+Eingabe"
 
-#: prefs.js:171 lib/ui/clipboardView.js:1416
+#: prefs.js:154 lib/ui/clipboardView.js:921
 msgid "Paste Without Formatting"
 msgstr "Ohne Formatierung einfügen"
 
-#: prefs.js:172 lib/ui/clipboardView.js:1422
+#: prefs.js:155 lib/ui/clipboardView.js:926
 msgid "Paste Trimmed"
 msgstr "Bereinigt einfügen"
 
-#: prefs.js:178 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:454
-#: lib/ui/boardDrawer.js:455
+#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:292
 msgid "Copy Color"
 msgstr "Farbe kopieren"
 
-#: prefs.js:184 prefs.js:319
+#: prefs.js:167 prefs.js:300
 msgid "Enable"
 msgstr "Aktivieren"
 
-#: prefs.js:185
+#: prefs.js:168
 msgid "Pick any color from the screen"
 msgstr "Beliebige Farbe vom Bildschirm aufnehmen"
 
-#: prefs.js:189
+#: prefs.js:172
 msgid "Format"
 msgstr "Format"
 
-#: prefs.js:204
+#: prefs.js:187
 msgid "History"
 msgstr "Verlauf"
 
-#: prefs.js:208
+#: prefs.js:191
 msgid "Limits"
 msgstr "Begrenzungen"
 
-#: prefs.js:212
+#: prefs.js:195
 msgid "Max unpinned items"
 msgstr "Max. nicht angeheftete Einträge"
 
-#: prefs.js:217 lib/ui/boardDrawer.js:378 lib/ui/clipboardView.js:1139
+#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/clipboardView.js:620
 msgid "Emoji"
 msgstr "Emoji"
 
-#: prefs.js:222 lib/ui/boardDrawer.js:379
+#: prefs.js:205 lib/ui/boardDrawer.js:42
 msgid "Emoticons"
 msgstr "Emoticons"
 
-#: prefs.js:227 lib/emojiData.js:18 lib/ui/boardDrawer.js:380
+#: prefs.js:210 lib/emojiData.js:13 lib/ui/boardDrawer.js:49
 msgid "Symbols"
 msgstr "Symbole"
 
-#: prefs.js:232
+#: prefs.js:215
 msgid "Max Image Size (MB)"
 msgstr "Max. Bildgröße (MB)"
 
-#: prefs.js:238
+#: prefs.js:221
 msgid "Storage"
 msgstr "Speicher"
 
-#: prefs.js:244
+#: prefs.js:227
 msgid "Save History"
 msgstr "Verlauf speichern"
 
-#: prefs.js:245
+#: prefs.js:228
 msgid "Store in ~/.local/share/motherboard across restarts"
 msgstr "Über Neustarts hinweg in ~/.local/share/motherboard speichern"
 
-#: prefs.js:254
+#: prefs.js:237
 msgid "Privacy"
 msgstr "Datenschutz"
 
-#: prefs.js:258
+#: prefs.js:241
 msgid "Recording"
 msgstr "Aufzeichnung"
 
-#: prefs.js:264
+#: prefs.js:247
 msgid "Incognito Mode"
 msgstr "Inkognito-Modus"
 
-#: prefs.js:265
+#: prefs.js:248
 msgid "Pause clipboard recording"
 msgstr "Aufzeichnung der Zwischenablage pausieren"
 
-#: prefs.js:269
+#: prefs.js:252
 msgid "Incognito Timer"
 msgstr "Inkognito-Timer"
 
-#: prefs.js:272
+#: prefs.js:254
 msgid "Off (Manual)"
 msgstr "Aus (Manuell)"
 
-#: prefs.js:273
+#: prefs.js:255
 msgid "5 minutes"
 msgstr "5 Minuten"
 
-#: prefs.js:274
+#: prefs.js:256
 msgid "15 minutes"
 msgstr "15 Minuten"
 
-#: prefs.js:275
+#: prefs.js:257
 msgid "30 minutes"
 msgstr "30 Minuten"
 
-#: prefs.js:276 prefs.js:285
+#: prefs.js:258 prefs.js:266
 msgid "1 hour"
 msgstr "1 Stunde"
 
-#: prefs.js:281
+#: prefs.js:263
 msgid "Auto-Expire Items"
 msgstr "Einträge automatisch ablaufen lassen"
 
-#: prefs.js:284
+#: prefs.js:265
 msgid "Never"
 msgstr "Nie"
 
-#: prefs.js:286
+#: prefs.js:267
 msgid "6 hours"
 msgstr "6 Stunden"
 
-#: prefs.js:287
+#: prefs.js:268
 msgid "24 hours"
 msgstr "24 Stunden"
 
-#: prefs.js:288
+#: prefs.js:269
 msgid "7 days"
 msgstr "7 Tage"
 
-#: prefs.js:296
+#: prefs.js:277
 msgid "Track Source App"
 msgstr "Quell-App erfassen"
 
-#: prefs.js:297
+#: prefs.js:278
 msgid "Show which app each item was copied from"
 msgstr "Anzeigen, aus welcher App jeder Eintrag kopiert wurde"
 
-#: prefs.js:303
+#: prefs.js:284
 msgid "Excluded Apps"
 msgstr "Ausgeschlossene Apps"
 
-#: prefs.js:304
+#: prefs.js:285
 msgid "Match by app name or window class."
 msgstr "Abgleich nach App-Name oder Fensterklasse."
 
-#: prefs.js:307
+#: prefs.js:288
 msgid "Restore Defaults"
 msgstr "Standard wiederherstellen"
 
-#: prefs.js:311
+#: prefs.js:292
 msgid "Default exclusions restored"
 msgstr "Standard-Ausschlüsse wiederhergestellt"
 
-#: prefs.js:323
+#: prefs.js:304
 msgid "Add app name or class…"
 msgstr "App-Name oder Fensterklasse hinzufügen…"
 
-#: prefs.js:351
+#: prefs.js:332
 msgid "No excluded apps"
 msgstr "Keine ausgeschlossenen Apps"
 
-#: prefs.js:368
+#: prefs.js:349
 msgid "Remove"
 msgstr "Entfernen"
 
-#: prefs.js:394 lib/ui/boardDrawer.js:495 lib/ui/boardDrawer.js:496
-#: lib/ui/shortcutsOverlay.js:60
+#: prefs.js:373 lib/ui/boardDrawer.js:307 lib/ui/boardDrawer.js:308
+#: lib/ui/shortcutsDialog.js:15
 msgid "Shortcuts"
 msgstr "Tastenkürzel"
 
-#: prefs.js:399 lib/ui/shortcutsOverlay.js:189
+#: prefs.js:378 lib/ui/shortcutsDialog.js:39
 msgid "Global"
 msgstr "Global"
 
-#: prefs.js:400
+#: prefs.js:379
 msgid "Click a shortcut to change it, or press Backspace to disable."
 msgstr ""
 "Auf ein Tastenkürzel klicken zum Ändern oder Rücktaste zum Deaktivieren."
 
-#: prefs.js:411 lib/ui/shortcutsOverlay.js:159
+#: prefs.js:390 lib/ui/shortcutsDialog.js:66
 msgid "Disabled"
 msgstr "Deaktiviert"
 
-#: prefs.js:428
+#: prefs.js:406
 msgid "Reset to default"
 msgstr "Auf Standard zurücksetzen"
 
-#: prefs.js:495
+#: prefs.js:473
 msgid "Press a new key combination…"
 msgstr "Neue Tastenkombination drücken…"
 
-#: prefs.js:496
+#: prefs.js:474
 msgid "Press Escape to cancel, or Backspace to disable."
 msgstr "Escape zum Abbrechen oder Rücktaste zum Deaktivieren."
 
-#: lib/emojiData.js:9 lib/emoticonData.js:8 lib/symbolData.js:8
-#: lib/ui/clipboardView.js:37
+#: lib/emojiData.js:4 lib/emoticonData.js:6 lib/symbolData.js:6
+#: lib/ui/clipboardView.js:36
 msgid "All"
 msgstr "Alle"
 
-#: lib/emojiData.js:10 lib/emoticonData.js:9 lib/symbolData.js:9
+#: lib/emojiData.js:5 lib/emoticonData.js:7 lib/symbolData.js:7
 msgid "Recent"
 msgstr "Zuletzt"
 
-#: lib/emojiData.js:11
+#: lib/emojiData.js:6
 msgid "Smileys"
 msgstr "Smileys"
 
-#: lib/emojiData.js:12
+#: lib/emojiData.js:7
 msgid "People"
 msgstr "Personen"
 
-#: lib/emojiData.js:13
+#: lib/emojiData.js:8
 msgid "Nature"
 msgstr "Natur"
 
-#: lib/emojiData.js:14
+#: lib/emojiData.js:9
 msgid "Food"
 msgstr "Essen"
 
-#: lib/emojiData.js:15
+#: lib/emojiData.js:10
 msgid "Travel"
 msgstr "Reisen"
 
-#: lib/emojiData.js:16
+#: lib/emojiData.js:11
 msgid "Activities"
 msgstr "Aktivitäten"
 
-#: lib/emojiData.js:17
+#: lib/emojiData.js:12
 msgid "Objects"
 msgstr "Objekte"
 
-#: lib/emojiData.js:19
+#: lib/emojiData.js:14
 msgid "Flags"
 msgstr "Flaggen"
 
-#: lib/emojiData.js:593
+#: lib/emojiData.js:23
 msgid "Default"
 msgstr "Standard"
 
-#: lib/emojiData.js:594
+#: lib/emojiData.js:24
 msgid "Light"
 msgstr "Hell"
 
-#: lib/emojiData.js:595
+#: lib/emojiData.js:25
 msgid "Medium-Light"
 msgstr "Mittelhell"
 
-#: lib/emojiData.js:596
+#: lib/emojiData.js:26
 msgid "Medium"
 msgstr "Mittel"
 
-#: lib/emojiData.js:597
+#: lib/emojiData.js:27
 msgid "Medium-Dark"
 msgstr "Mitteldunkel"
 
-#: lib/emojiData.js:598
+#: lib/emojiData.js:28
 msgid "Dark"
 msgstr "Dunkel"
 
-#: lib/emoticonData.js:10
+#: lib/emoticonData.js:8
 msgid "Classic"
 msgstr "Klassisch"
 
-#: lib/emoticonData.js:11
+#: lib/emoticonData.js:9
 msgid "Happy"
 msgstr "Fröhlich"
 
-#: lib/emoticonData.js:12
+#: lib/emoticonData.js:10
 msgid "Love"
 msgstr "Liebe"
 
-#: lib/emoticonData.js:13
+#: lib/emoticonData.js:11
 msgid "Shrug & Chill"
 msgstr "Entspannt & Achselzucken"
 
-#: lib/emoticonData.js:14
+#: lib/emoticonData.js:12
 msgid "Sad & Sorry"
 msgstr "Traurig & Entschuldigung"
 
-#: lib/emoticonData.js:15
+#: lib/emoticonData.js:13
 msgid "Angry & Flip"
 msgstr "Wütend & Tischwurf"
 
-#: lib/emoticonData.js:16
+#: lib/emoticonData.js:14
 msgid "Surprised"
 msgstr "Überrascht"
 
-#: lib/emoticonData.js:17
+#: lib/emoticonData.js:15
 msgid "Animals"
 msgstr "Tiere"
 
-#: lib/emoticonData.js:18
+#: lib/emoticonData.js:16
 msgid "Actions & Cool"
 msgstr "Aktionen & Cool"
 
@@ -455,7 +461,7 @@ msgstr "Emoticon-Auswahl öffnen"
 msgid "Open Symbol Picker"
 msgstr "Symbol-Auswahl öffnen"
 
-#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:466
+#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:297
 msgid "Toggle Incognito Mode"
 msgstr "Inkognito-Modus umschalten"
 
@@ -535,232 +541,223 @@ msgstr "Auswahl"
 msgid "Remove item from Recent"
 msgstr "Eintrag aus Zuletzt entfernen"
 
-#: lib/symbolData.js:10
+#: lib/symbolData.js:8
 msgid "Math"
 msgstr "Mathematik"
 
-#: lib/symbolData.js:11
+#: lib/symbolData.js:9
 msgid "Arrows & Keys"
 msgstr "Pfeile & Tasten"
 
-#: lib/symbolData.js:12
+#: lib/symbolData.js:10
 msgid "Currency"
 msgstr "Währungen"
 
-#: lib/symbolData.js:13
+#: lib/symbolData.js:11
 msgid "Punctuation"
 msgstr "Zeichensetzung"
 
-#: lib/symbolData.js:14
+#: lib/symbolData.js:12
 msgid "Greek"
 msgstr "Griechisch"
 
-#: lib/symbolData.js:15
+#: lib/symbolData.js:13
 msgid "Fractions & Powers"
 msgstr "Brüche & Potenzen"
 
-#: lib/symbolData.js:16
+#: lib/symbolData.js:14
 msgid "Misc & Legal"
 msgstr "Sonstiges & Rechtliches"
 
-#: lib/ui/boardDrawer.js:265
-msgid "Search emojis…"
-msgstr "Emojis suchen…"
-
-#: lib/ui/boardDrawer.js:266
-msgid "Emoji category"
-msgstr "Emoji-Kategorie"
-
-#: lib/ui/boardDrawer.js:267
-msgid "Click an emoji to paste"
-msgstr "Emoji anklicken zum Einfügen"
-
-#: lib/ui/boardDrawer.js:268
-msgid "Right-click an emoji to remove from history"
-msgstr "Rechtsklick auf ein Emoji zum Entfernen aus dem Verlauf"
-
-#: lib/ui/boardDrawer.js:269
-msgid "No recent emojis yet"
-msgstr "Noch keine kürzlich verwendeten Emojis"
-
-#: lib/ui/boardDrawer.js:270
-msgid "Emojis you pick will appear here for quick access."
-msgstr "Gewählte Emojis erscheinen hier für schnellen Zugriff."
-
-#: lib/ui/boardDrawer.js:271
-msgid "No matching emojis"
-msgstr "Keine passenden Emojis"
-
-#: lib/ui/boardDrawer.js:294
-msgid "Search emoticons…"
-msgstr "Emoticons durchsuchen…"
-
-#: lib/ui/boardDrawer.js:295
-msgid "Emoticon category"
-msgstr "Emoticon-Kategorie"
-
-#: lib/ui/boardDrawer.js:296
-msgid "Click an emoticon to paste"
-msgstr "Emoticon zum Einfügen anklicken"
-
-#: lib/ui/boardDrawer.js:297
-msgid "Right-click an emoticon to remove from history"
-msgstr "Rechtsklick zum Entfernen aus dem Verlauf"
-
-#: lib/ui/boardDrawer.js:298
-msgid "No recent emoticons yet"
-msgstr "Noch keine kürzlichen Emoticons"
-
-#: lib/ui/boardDrawer.js:299
-msgid "Emoticons you pick will appear here for quick access."
-msgstr "Ausgewählte Emoticons erscheinen hier für schnellen Zugriff."
-
-#: lib/ui/boardDrawer.js:300
-msgid "No matching emoticons"
-msgstr "Keine passenden Emoticons"
-
-#: lib/ui/boardDrawer.js:325
-msgid "Search symbols…"
-msgstr "Symbole durchsuchen…"
-
-#: lib/ui/boardDrawer.js:326
-msgid "Symbol category"
-msgstr "Symbol-Kategorie"
-
-#: lib/ui/boardDrawer.js:327
-msgid "Click a symbol to paste"
-msgstr "Symbol zum Einfügen anklicken"
-
-#: lib/ui/boardDrawer.js:328
-msgid "Right-click a symbol to remove from history"
-msgstr "Rechtsklick zum Entfernen aus dem Verlauf"
-
-#: lib/ui/boardDrawer.js:329
-msgid "No recent symbols yet"
-msgstr "Noch keine kürzlichen Symbole"
-
-#: lib/ui/boardDrawer.js:330
-msgid "Symbols you pick will appear here for quick access."
-msgstr "Ausgewählte Symbole erscheinen hier für schnellen Zugriff."
-
-#: lib/ui/boardDrawer.js:331
-msgid "No matching symbols"
-msgstr "Keine passenden Symbole"
-
-#: lib/ui/boardDrawer.js:468
-msgid "Disable Incognito Mode"
-msgstr "Inkognito-Modus deaktivieren"
-
-#: lib/ui/boardDrawer.js:468
-msgid "Enable Incognito Mode"
-msgstr "Inkognito-Modus aktivieren"
-
-#: lib/ui/boardDrawer.js:479 lib/ui/boardDrawer.js:567
+#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:302
 msgid "Clear Clipboard History"
 msgstr "Zwischenablageverlauf leeren"
 
-#: lib/ui/boardDrawer.js:480 lib/ui/boardDrawer.js:576
-#: lib/ui/boardDrawer.js:598
-msgid "Click again to confirm"
-msgstr "Zum Bestätigen erneut klicken"
-
-#: lib/ui/boardDrawer.js:502 lib/ui/boardDrawer.js:503
-#: lib/ui/panelIndicator.js:80
-msgid "Preferences"
-msgstr "Einstellungen"
-
-#: lib/ui/boardDrawer.js:551
-msgid "Clear Emoji History"
-msgstr "Emoji-Verlauf leeren"
-
-#: lib/ui/boardDrawer.js:552
-msgid "Cleared emoji history"
-msgstr "Emoji-Verlauf geleert"
-
-#: lib/ui/boardDrawer.js:556
-msgid "Clear Emoticon History"
-msgstr "Emoticon-Verlauf leeren"
-
-#: lib/ui/boardDrawer.js:557
-msgid "Cleared emoticon history"
-msgstr "Emoticon-Verlauf geleert"
-
-#: lib/ui/boardDrawer.js:561
-msgid "Clear Symbol History"
-msgstr "Symbol-Verlauf leeren"
-
-#: lib/ui/boardDrawer.js:562
-msgid "Cleared symbol history"
-msgstr "Symbol-Verlauf geleert"
-
-#: lib/ui/boardDrawer.js:568
+#: lib/ui/boardDrawer.js:30
 msgid "Cleared unpinned items"
 msgstr "Nicht angeheftete Einträge gelöscht"
 
-#: lib/ui/catalogPickerView.js:234
+#: lib/ui/boardDrawer.js:36
+msgid "Clear Emoji History"
+msgstr "Emoji-Verlauf leeren"
+
+#: lib/ui/boardDrawer.js:37
+msgid "Cleared emoji history"
+msgstr "Emoji-Verlauf geleert"
+
+#: lib/ui/boardDrawer.js:43
+msgid "Clear Emoticon History"
+msgstr "Emoticon-Verlauf leeren"
+
+#: lib/ui/boardDrawer.js:44
+msgid "Cleared emoticon history"
+msgstr "Emoticon-Verlauf geleert"
+
+#: lib/ui/boardDrawer.js:50
+msgid "Clear Symbol History"
+msgstr "Symbol-Verlauf leeren"
+
+#: lib/ui/boardDrawer.js:51
+msgid "Cleared symbol history"
+msgstr "Symbol-Verlauf geleert"
+
+#: lib/ui/boardDrawer.js:299
+msgid "Disable Incognito Mode"
+msgstr "Inkognito-Modus deaktivieren"
+
+#: lib/ui/boardDrawer.js:299
+msgid "Enable Incognito Mode"
+msgstr "Inkognito-Modus aktivieren"
+
+#: lib/ui/boardDrawer.js:304 lib/ui/boardDrawer.js:496
+msgid "Click again to confirm"
+msgstr "Zum Bestätigen erneut klicken"
+
+#: lib/ui/boardDrawer.js:311 lib/ui/panelIndicator.js:42
+msgid "Preferences"
+msgstr "Einstellungen"
+
+#: lib/ui/boardDrawer.js:387
+msgid "Search emojis…"
+msgstr "Emojis suchen…"
+
+#: lib/ui/boardDrawer.js:388
+msgid "Emoji category"
+msgstr "Emoji-Kategorie"
+
+#: lib/ui/boardDrawer.js:390
+msgid "Click an emoji to paste"
+msgstr "Emoji anklicken zum Einfügen"
+
+#: lib/ui/boardDrawer.js:391
+msgid "Right-click an emoji to remove from history"
+msgstr "Rechtsklick auf ein Emoji zum Entfernen aus dem Verlauf"
+
+#: lib/ui/boardDrawer.js:392
+msgid "No recent emojis yet"
+msgstr "Noch keine kürzlich verwendeten Emojis"
+
+#: lib/ui/boardDrawer.js:393
+msgid "Emojis you pick will appear here for quick access."
+msgstr "Gewählte Emojis erscheinen hier für schnellen Zugriff."
+
+#: lib/ui/boardDrawer.js:394
+msgid "No matching emojis"
+msgstr "Keine passenden Emojis"
+
+#: lib/ui/boardDrawer.js:406
+msgid "Search emoticons…"
+msgstr "Emoticons durchsuchen…"
+
+#: lib/ui/boardDrawer.js:407
+msgid "Emoticon category"
+msgstr "Emoticon-Kategorie"
+
+#: lib/ui/boardDrawer.js:409
+msgid "Click an emoticon to paste"
+msgstr "Emoticon zum Einfügen anklicken"
+
+#: lib/ui/boardDrawer.js:410
+msgid "Right-click an emoticon to remove from history"
+msgstr "Rechtsklick zum Entfernen aus dem Verlauf"
+
+#: lib/ui/boardDrawer.js:411
+msgid "No recent emoticons yet"
+msgstr "Noch keine kürzlichen Emoticons"
+
+#: lib/ui/boardDrawer.js:412
+msgid "Emoticons you pick will appear here for quick access."
+msgstr "Ausgewählte Emoticons erscheinen hier für schnellen Zugriff."
+
+#: lib/ui/boardDrawer.js:413
+msgid "No matching emoticons"
+msgstr "Keine passenden Emoticons"
+
+#: lib/ui/boardDrawer.js:424
+msgid "Search symbols…"
+msgstr "Symbole durchsuchen…"
+
+#: lib/ui/boardDrawer.js:425
+msgid "Symbol category"
+msgstr "Symbol-Kategorie"
+
+#: lib/ui/boardDrawer.js:427
+msgid "Click a symbol to paste"
+msgstr "Symbol zum Einfügen anklicken"
+
+#: lib/ui/boardDrawer.js:428
+msgid "Right-click a symbol to remove from history"
+msgstr "Rechtsklick zum Entfernen aus dem Verlauf"
+
+#: lib/ui/boardDrawer.js:429
+msgid "No recent symbols yet"
+msgstr "Noch keine kürzlichen Symbole"
+
+#: lib/ui/boardDrawer.js:430
+msgid "Symbols you pick will appear here for quick access."
+msgstr "Ausgewählte Symbole erscheinen hier für schnellen Zugriff."
+
+#: lib/ui/boardDrawer.js:431
+msgid "No matching symbols"
+msgstr "Keine passenden Symbole"
+
+#: lib/ui/catalogPickerView.js:92
 msgid "Skin tone"
 msgstr "Hautton"
 
-#: lib/ui/catalogPickerView.js:333
-msgid "Right-click to remove"
-msgstr "Rechtsklick zum Entfernen"
-
-#: lib/ui/catalogPickerView.js:388
+#: lib/ui/catalogPickerView.js:154
 msgid "Loading…"
 msgstr "Wird geladen…"
 
+#: lib/ui/catalogPickerView.js:167
 msgid "Try another keyword."
 msgstr "Versuchen Sie ein anderes Suchwort."
 
-#: lib/ui/catalogPickerView.js:399 lib/ui/catalogPickerView.js:439
+#: lib/ui/catalogPickerView.js:180
 #, javascript-format
 msgid "%d results across all categories"
 msgstr "%d Ergebnisse in allen Kategorien"
 
-#: lib/ui/clipboardView.js:38 lib/ui/clipboardView.js:1216
-msgid "Pinned"
-msgstr "Angeheftet"
+#: lib/ui/catalogPickerView.js:238
+msgid "Right-click to remove"
+msgstr "Rechtsklick zum Entfernen"
 
 #: lib/ui/clipboardView.js:39
-msgid "Text"
-msgstr "Text"
-
-#: lib/ui/clipboardView.js:40
-msgid "Images"
-msgstr "Bilder"
-
-#: lib/ui/clipboardView.js:41
-msgid "Files"
-msgstr "Dateien"
-
-#: lib/ui/clipboardView.js:42
-msgid "Links"
-msgstr "Links"
-
-#: lib/ui/clipboardView.js:48
 msgid "Your clipboard is empty"
 msgstr "Ihre Zwischenablage ist leer"
 
-#: lib/ui/clipboardView.js:49
+#: lib/ui/clipboardView.js:40
 msgid "Copy text, images, files, or file paths to see them here."
 msgstr ""
 "Kopieren Sie Text, Bilder, Dateien oder Dateipfade, um sie hier zu sehen."
 
-#: lib/ui/clipboardView.js:53
+#: lib/ui/clipboardView.js:45 lib/ui/clipboardView.js:815
+msgid "Pinned"
+msgstr "Angeheftet"
+
+#: lib/ui/clipboardView.js:47
 msgid "No pinned items"
 msgstr "Keine angehefteten Einträge"
 
-#: lib/ui/clipboardView.js:54
+#: lib/ui/clipboardView.js:48
 msgid "Pin important items to keep them here."
 msgstr "Heften Sie wichtige Einträge an, um sie hier zu behalten."
 
-#: lib/ui/clipboardView.js:58
+#: lib/ui/clipboardView.js:53
+msgid "Text"
+msgstr "Text"
+
+#: lib/ui/clipboardView.js:55
 msgid "No text items"
 msgstr "Keine Texteinträge"
 
-#: lib/ui/clipboardView.js:59
+#: lib/ui/clipboardView.js:56
 msgid "Copied text, code, colors, and emojis will appear here."
 msgstr "Kopierter Text, Code, Farben und Emojis erscheinen hier."
+
+#: lib/ui/clipboardView.js:61
+msgid "Images"
+msgstr "Bilder"
 
 #: lib/ui/clipboardView.js:63
 msgid "No images"
@@ -770,235 +767,230 @@ msgstr "Keine Bilder"
 msgid "Copied screenshots and images will appear here."
 msgstr "Kopierte Bildschirmfotos und Bilder erscheinen hier."
 
-#: lib/ui/clipboardView.js:68
+#: lib/ui/clipboardView.js:69
+msgid "Files"
+msgstr "Dateien"
+
+#: lib/ui/clipboardView.js:71
 msgid "No files"
 msgstr "Keine Dateien"
 
-#: lib/ui/clipboardView.js:69
+#: lib/ui/clipboardView.js:72
 msgid "Copied files and file paths will appear here."
 msgstr "Kopierte Dateien und Dateipfade erscheinen hier."
 
-#: lib/ui/clipboardView.js:73
+#: lib/ui/clipboardView.js:77
+msgid "Links"
+msgstr "Links"
+
+#: lib/ui/clipboardView.js:79
 msgid "No links"
 msgstr "Keine Links"
 
-#: lib/ui/clipboardView.js:74
+#: lib/ui/clipboardView.js:80
 msgid "Copied web links will appear here."
 msgstr "Kopierte Weblinks erscheinen hier."
 
-#: lib/ui/clipboardView.js:152
+#: lib/ui/clipboardView.js:158
 msgid "Search clipboard history…"
 msgstr "Zwischenablage durchsuchen…"
 
-#: lib/ui/clipboardView.js:183
+#: lib/ui/clipboardView.js:159
 msgid "Filter clipboard items"
 msgstr "Zwischenablage filtern"
 
-#: lib/ui/clipboardView.js:585
+#: lib/ui/clipboardView.js:293
 msgid "No matching clipboard items"
 msgstr "Keine passenden Einträge"
 
-#: lib/ui/clipboardView.js:586
+#: lib/ui/clipboardView.js:294
 msgid "Try a different search term or filter."
 msgstr "Versuchen Sie einen anderen Suchbegriff oder Filter."
 
-#: lib/ui/clipboardView.js:744 lib/ui/clipboardView.js:1367
-msgid "Open in browser"
-msgstr "Im Browser öffnen"
-
-#: lib/ui/clipboardView.js:745 lib/ui/clipboardView.js:1237
-#: lib/ui/clipboardView.js:1249 lib/ui/clipboardView.js:1369
-msgid "Could not open link"
-msgstr "Link konnte nicht geöffnet werden"
-
-#: lib/ui/clipboardView.js:750 lib/ui/clipboardView.js:1376
-msgid "Compose email"
-msgstr "E-Mail verfassen"
-
-#: lib/ui/clipboardView.js:751 lib/ui/clipboardView.js:1255
-#: lib/ui/clipboardView.js:1378
-msgid "Could not open mail app"
-msgstr "E-Mail-App konnte nicht geöffnet werden"
-
-#: lib/ui/clipboardView.js:756 lib/ui/clipboardView.js:1386
-msgid "Call number"
-msgstr "Nummer anrufen"
-
-#: lib/ui/clipboardView.js:757 lib/ui/clipboardView.js:1262
-#: lib/ui/clipboardView.js:1388
-msgid "Could not open phone app"
-msgstr "Telefon-App konnte nicht geöffnet werden"
-
-#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
 msgid "Unpin"
 msgstr "Lösen"
 
-#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
 msgid "Pin"
 msgstr "Anheften"
 
-#: lib/ui/clipboardView.js:770 lib/ui/clipboardView.js:1439
+#: lib/ui/clipboardView.js:450 lib/ui/clipboardView.js:962
 msgid "Delete"
 msgstr "Löschen"
 
-#: lib/ui/clipboardView.js:810
-msgid "IMAGE"
-msgstr "BILD"
+#: lib/ui/clipboardView.js:577
+msgid "File moved or deleted"
+msgstr "Datei verschoben oder gelöscht"
 
-#: lib/ui/clipboardView.js:814
+#: lib/ui/clipboardView.js:580
+msgid "FOLDER"
+msgstr "ORDNER"
+
+#: lib/ui/clipboardView.js:580
+msgid "FILE"
+msgstr "DATEI"
+
+#: lib/ui/clipboardView.js:582
 #, javascript-format
 msgid "%d FILES"
 msgstr "%d DATEIEN"
 
-#: lib/ui/clipboardView.js:815
-msgid "FOLDER"
-msgstr "ORDNER"
-
-#: lib/ui/clipboardView.js:815
-msgid "FILE"
-msgstr "DATEI"
-
-#: lib/ui/clipboardView.js:819
-msgid "EMOJI"
-msgstr "EMOJI"
-
-#: lib/ui/clipboardView.js:821
-msgid "COLOR"
-msgstr "FARBE"
-
-#: lib/ui/clipboardView.js:823
-msgid "LINK"
-msgstr "LINK"
-
-#: lib/ui/clipboardView.js:825
-msgid "EMAIL"
-msgstr "E-MAIL"
-
-#: lib/ui/clipboardView.js:827
-msgid "PHONE"
-msgstr "TELEFON"
-
-#: lib/ui/clipboardView.js:831
-msgid "CODE"
-msgstr "CODE"
-
-#: lib/ui/clipboardView.js:832
-msgid "TEXT"
-msgstr "TEXT"
-
-#: lib/ui/clipboardView.js:907
-msgid "File moved or deleted"
-msgstr "Datei verschoben oder gelöscht"
-
-#: lib/ui/clipboardView.js:1041
-msgid "Web Link"
-msgstr "Weblink"
-
-#: lib/ui/clipboardView.js:1125
+#: lib/ui/clipboardView.js:590
 msgid "Directory"
 msgstr "Verzeichnis"
 
-#: lib/ui/clipboardView.js:1132
-msgid "Email"
-msgstr "E-Mail"
+#: lib/ui/clipboardView.js:594
+msgid "Paste the file itself (default click pastes path)"
+msgstr "Die Datei selbst einfügen (Standardklick fügt den Pfad ein)"
 
-#: lib/ui/clipboardView.js:1134
-#, javascript-format
-msgid "%d digits"
-msgstr "%d Ziffern"
+#: lib/ui/clipboardView.js:595
+msgid "Paste the file path as text (default click pastes file)"
+msgstr "Dateipfad als Text einfügen (Standardklick fügt Datei ein)"
 
-#: lib/ui/clipboardView.js:1139
+#: lib/ui/clipboardView.js:612
+msgid "EMOJI"
+msgstr "EMOJI"
+
+#: lib/ui/clipboardView.js:620
 #, javascript-format
 msgid "%d emojis"
 msgstr "%d Emojis"
 
-#: lib/ui/clipboardView.js:1142
+#: lib/ui/clipboardView.js:637 lib/ui/clipboardView.js:715
+#: lib/ui/clipboardView.js:892 lib/ui/clipboardView.js:914
+msgid "Copy"
+msgstr "Kopieren"
+
+#: lib/ui/clipboardView.js:644
+msgid "COLOR"
+msgstr "FARBE"
+
+#: lib/ui/clipboardView.js:693
+msgid "EMAIL"
+msgstr "E-MAIL"
+
+#: lib/ui/clipboardView.js:699
+msgid "Email"
+msgstr "E-Mail"
+
+#: lib/ui/clipboardView.js:706
+#, javascript-format
+msgid "%d digits"
+msgstr "%d Ziffern"
+
+#: lib/ui/clipboardView.js:708
+msgid "PHONE"
+msgstr "TELEFON"
+
+#: lib/ui/clipboardView.js:715 lib/ui/clipboardView.js:905
+msgid "Copy Digits"
+msgstr "Ziffern kopieren"
+
+#: lib/ui/clipboardView.js:735
+msgid "LINK"
+msgstr "LINK"
+
+#: lib/ui/clipboardView.js:745
+msgid "CODE"
+msgstr "CODE"
+
+#: lib/ui/clipboardView.js:745
+msgid "TEXT"
+msgstr "TEXT"
+
+#: lib/ui/clipboardView.js:754
 #, javascript-format
 msgid "%d lines · %d chars"
 msgstr "%d Zeilen · %d Zeichen"
 
-#: lib/ui/clipboardView.js:1145
+#: lib/ui/clipboardView.js:755
 #, javascript-format
 msgid "%d chars"
 msgstr "%d Zeichen"
 
-#: lib/ui/clipboardView.js:1161 lib/ui/clipboardView.js:1187
-#: lib/ui/clipboardView.js:1338 lib/ui/clipboardView.js:1407
-msgid "Copy"
-msgstr "Kopieren"
-
-#: lib/ui/clipboardView.js:1180
-msgid "Paste the file itself (default click pastes path)"
-msgstr "Die Datei selbst einfügen (Standardklick fügt den Pfad ein)"
-
-#: lib/ui/clipboardView.js:1181
-msgid "Paste the file path as text (default click pastes file)"
-msgstr "Dateipfad als Text einfügen (Standardklick fügt Datei ein)"
-
-#: lib/ui/clipboardView.js:1186 lib/ui/clipboardView.js:1393
-msgid "Copy Digits"
-msgstr "Ziffern kopieren"
-
-#: lib/ui/clipboardView.js:1216
+#: lib/ui/clipboardView.js:815
 msgid "Unpinned"
 msgstr "Gelöst"
 
-#: lib/ui/clipboardView.js:1338
+#: lib/ui/clipboardView.js:836
+msgid "Open in browser"
+msgstr "Im Browser öffnen"
+
+#: lib/ui/clipboardView.js:836
+msgid "Could not open link"
+msgstr "Link konnte nicht geöffnet werden"
+
+#: lib/ui/clipboardView.js:838
+msgid "Compose email"
+msgstr "E-Mail verfassen"
+
+#: lib/ui/clipboardView.js:838
+msgid "Could not open mail app"
+msgstr "E-Mail-App konnte nicht geöffnet werden"
+
+#: lib/ui/clipboardView.js:840
+msgid "Call number"
+msgstr "Nummer anrufen"
+
+#: lib/ui/clipboardView.js:840
+msgid "Could not open phone app"
+msgstr "Telefon-App konnte nicht geöffnet werden"
+
+#: lib/ui/clipboardView.js:892
 msgid "Paste"
 msgstr "Einfügen"
 
-#: lib/ui/clipboardView.js:1416
+#: lib/ui/clipboardView.js:921
 msgid "Copy Without Formatting"
 msgstr "Ohne Formatierung kopieren"
 
-#: lib/ui/clipboardView.js:1422
+#: lib/ui/clipboardView.js:926
 msgid "Copy Trimmed"
 msgstr "Bereinigt kopieren"
 
-#: lib/ui/shortcutsOverlay.js:69
+#: lib/ui/clipboardView.js:947
+msgid "Show QR Code"
+msgstr "QR-Code anzeigen"
+
+#: lib/ui/qrDialog.js:19
+msgid "QR Code"
+msgstr "QR-Code"
+
+#: lib/ui/qrDialog.js:20 lib/ui/shortcutsDialog.js:16
 msgid "Close"
 msgstr "Schließen"
 
-#: lib/ui/viewUtils.js:145
+#: lib/ui/qrDialog.js:36
+msgid "Scan with your phone"
+msgstr "Mit dem Smartphone scannen"
+
+#: lib/ui/viewUtils.js:42
 msgid "Just now"
 msgstr "Gerade eben"
 
-#: lib/ui/viewUtils.js:147
+#: lib/ui/viewUtils.js:44
 #, javascript-format
 msgid "%ds ago"
 msgstr "vor %d Sek."
 
-#: lib/ui/viewUtils.js:150
+#: lib/ui/viewUtils.js:47
 #, javascript-format
 msgid "%dm ago"
 msgstr "vor %d Min."
 
-#: lib/ui/viewUtils.js:153
+#: lib/ui/viewUtils.js:50
 #, javascript-format
 msgid "%dh ago"
 msgstr "vor %d Std."
 
-#: lib/ui/viewUtils.js:155
+#: lib/ui/viewUtils.js:51
 #, javascript-format
 msgid "%dd ago"
 msgstr "vor %d Tg."
 
-#: prefs.js:133
-msgid "Animate Top Bar Icon"
-msgstr "Symbol in der oberen Leiste animieren"
+#~ msgid "IMAGE"
+#~ msgstr "BILD"
 
-#: prefs.js:134
-msgid "Shake the top bar icon when copying"
-msgstr "Symbol in der oberen Leiste beim Kopieren kurz wackeln lassen"
-
-#: lib/ui/clipboardView.js
-msgid "Show QR Code"
-msgstr "QR-Code anzeigen"
-
-#: lib/ui/qrOverlay.js
-msgid "QR Code"
-msgstr "QR-Code"
-
-#: lib/ui/qrOverlay.js
-msgid "Scan with your phone"
-msgstr "Mit dem Smartphone scannen"
+#~ msgid "Web Link"
+#~ msgstr "Weblink"

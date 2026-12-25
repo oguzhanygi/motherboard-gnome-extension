@@ -1,6 +1,7 @@
 import Adw from 'gi://Adw?version=1';
 import Gdk from 'gi://Gdk?version=4.0';
 import Gio from 'gi://Gio';
+import GLib from 'gi://GLib';
 import Gtk from 'gi://Gtk?version=4.0';
 import { ExtensionPreferences } from 'resource:///org/gnome/Shell/Extensions/js/extensions/prefs.js';
 
@@ -10,80 +11,53 @@ export default class BoardPreferences extends ExtensionPreferences {
     fillPreferencesWindow(window) {
         const settings = this.getSettings();
         const _ = text => this.gettext(text);
-        const signalIds = [];
 
         window.set_default_size(660, 640);
         window.set_search_enabled(true);
 
-        window.add(this._buildGeneralPage(settings, signalIds, _));
+        window.add(this._buildGeneralPage(settings, _));
         window.add(this._buildHistoryPage(settings, _));
-        window.add(this._buildPrivacyPage(settings, window, signalIds, _));
-        window.add(this._buildShortcutsPage(settings, window, signalIds, _));
-
-        window.connect('close-request', () => {
-            for (const id of signalIds)
-                settings.disconnect(id);
-            signalIds.length = 0;
-            return false;
-        });
+        window.add(this._buildPrivacyPage(settings, window, _));
+        window.add(this._buildShortcutsPage(settings, window, _));
     }
 
     _addSwitchRow(group, settings, key, title, subtitle = '') {
-        const props = { title, use_markup: false };
-        if (subtitle)
-            props.subtitle = subtitle;
-        const row = new Adw.SwitchRow(props);
+        const row = new Adw.SwitchRow({ title, subtitle, use_markup: false });
         settings.bind(key, row, 'active', Gio.SettingsBindFlags.DEFAULT);
         group.add(row);
         return row;
     }
 
     _addSpinRow(group, settings, key, { title, subtitle = '', lower, upper, step, page }) {
-        const props = {
+        const row = new Adw.SpinRow({
             title,
+            subtitle,
             use_markup: false,
-            adjustment: new Gtk.Adjustment({
-                lower,
-                upper,
-                step_increment: step,
-                page_increment: page,
-                value: settings.get_int(key),
-            }),
-        };
-        if (subtitle)
-            props.subtitle = subtitle;
-        const row = new Adw.SpinRow(props);
+            adjustment: new Gtk.Adjustment({ lower, upper, step_increment: step, page_increment: page }),
+        });
         settings.bind(key, row, 'value', Gio.SettingsBindFlags.DEFAULT);
         group.add(row);
         return row;
     }
 
-    _addComboRow(group, settings, key, { title, subtitle = '', options, isInt = false }) {
-        const props = {
+    _addComboRow(group, settings, key, { title, subtitle = '', options }) {
+        const row = new Adw.ComboRow({
             title,
+            subtitle,
             use_markup: false,
             model: Gtk.StringList.new(options.map(o => o.label)),
-        };
-        if (subtitle)
-            props.subtitle = subtitle;
-
-        const row = new Adw.ComboRow(props);
-        const current = isInt ? settings.get_int(key) : settings.get_string(key);
+        });
+        const current = settings.get_value(key).unpack();
         row.selected = Math.max(0, options.findIndex(o => o.value === current));
         row.connect('notify::selected', () => {
-            const opt = options[row.selected];
-            if (!opt)
-                return;
-            if (isInt)
-                settings.set_int(key, opt.value);
-            else
-                settings.set_string(key, opt.value);
+            const type = settings.get_value(key).get_type_string();
+            settings.set_value(key, new GLib.Variant(type, options[row.selected].value));
         });
         group.add(row);
         return row;
     }
 
-    _buildGeneralPage(settings, signalIds, _) {
+    _buildGeneralPage(settings, _) {
         const page = new Adw.PreferencesPage({
             title: _('General'),
             icon_name: 'preferences-system-symbolic',
@@ -117,7 +91,7 @@ export default class BoardPreferences extends ExtensionPreferences {
             edgeMarginRow.sensitive = settings.get_string('dock-position') !== 'floating';
         };
         syncEdgeMarginSensitivity();
-        signalIds.push(settings.connect('changed::dock-position', syncEdgeMarginSensitivity));
+        settings.connect('changed::dock-position', syncEdgeMarginSensitivity);
 
         this._addSwitchRow(
             layoutGroup,
@@ -258,7 +232,7 @@ export default class BoardPreferences extends ExtensionPreferences {
         return page;
     }
 
-    _buildPrivacyPage(settings, window, signalIds, _) {
+    _buildPrivacyPage(settings, window, _) {
         const page = new Adw.PreferencesPage({
             title: _('Privacy'),
             icon_name: 'security-high-symbolic',
@@ -276,7 +250,6 @@ export default class BoardPreferences extends ExtensionPreferences {
 
         this._addComboRow(recordingGroup, settings, 'incognito-timeout-minutes', {
             title: _('Incognito Timer'),
-            isInt: true,
             options: [
                 { value: 0, label: _('Off (Manual)') },
                 { value: 5, label: _('5 minutes') },
@@ -288,7 +261,6 @@ export default class BoardPreferences extends ExtensionPreferences {
 
         this._addComboRow(recordingGroup, settings, 'auto-clear-hours', {
             title: _('Auto-Expire Items'),
-            isInt: true,
             options: [
                 { value: 0, label: _('Never') },
                 { value: 1, label: _('1 hour') },
@@ -389,16 +361,14 @@ export default class BoardPreferences extends ExtensionPreferences {
         };
 
         rebuildExcludedRows();
-        signalIds.push(
-            settings.connect('changed::excluded-apps', rebuildExcludedRows),
-            settings.connect('changed::enable-app-exclusions', rebuildExcludedRows)
-        );
+        settings.connect('changed::excluded-apps', rebuildExcludedRows);
+        settings.connect('changed::enable-app-exclusions', rebuildExcludedRows);
 
         page.add(exclGroup);
         return page;
     }
 
-    _buildShortcutsPage(settings, window, signalIds, _) {
+    _buildShortcutsPage(settings, window, _) {
         const page = new Adw.PreferencesPage({
             title: _('Shortcuts'),
             icon_name: 'preferences-desktop-keyboard-shortcuts-symbolic',
@@ -422,11 +392,10 @@ export default class BoardPreferences extends ExtensionPreferences {
             });
 
             const syncLabel = () => {
-                const arr = settings.get_strv(sc.key);
-                shortcutLabel.set_accelerator(arr.length > 0 ? arr[0] : '');
+                shortcutLabel.set_accelerator(settings.get_strv(sc.key)[0] ?? '');
             };
             syncLabel();
-            signalIds.push(settings.connect(`changed::${sc.key}`, syncLabel));
+            settings.connect(`changed::${sc.key}`, syncLabel);
 
             const editBtn = new Gtk.Button({ child: shortcutLabel, valign: Gtk.Align.CENTER });
             editBtn.add_css_class('flat');
@@ -520,22 +489,9 @@ export default class BoardPreferences extends ExtensionPreferences {
                 return Gdk.EVENT_STOP;
             }
 
-            if (
-                keyval === Gdk.KEY_Shift_L || keyval === Gdk.KEY_Shift_R ||
-                keyval === Gdk.KEY_Control_L || keyval === Gdk.KEY_Control_R ||
-                keyval === Gdk.KEY_Alt_L || keyval === Gdk.KEY_Alt_R ||
-                keyval === Gdk.KEY_Super_L || keyval === Gdk.KEY_Super_R ||
-                keyval === Gdk.KEY_Meta_L || keyval === Gdk.KEY_Meta_R
-            ) {
-                return Gdk.EVENT_PROPAGATE;
-            }
-
-            if (!Gtk.accelerator_valid(keyval, mask) || mask === 0)
-                return Gdk.EVENT_STOP;
-
-            const accel = Gtk.accelerator_name(keyval, mask);
-            if (accel) {
-                settings.set_strv(key, [accel]);
+            // Also rejects modifiers pressed on their own
+            if (mask !== 0 && Gtk.accelerator_valid(keyval, mask)) {
+                settings.set_strv(key, [Gtk.accelerator_name(keyval, mask)]);
                 dialog.close();
             }
             return Gdk.EVENT_STOP;

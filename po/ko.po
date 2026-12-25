@@ -5,8 +5,9 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: Motherboard 1.0\n"
-"Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-extension/issues\n"
-"POT-Creation-Date: 2026-12-21 22:02+0300\n"
+"Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-"
+"extension/issues\n"
+"POT-Creation-Date: 2026-12-25 22:42+0300\n"
 "PO-Revision-Date: 2026-12-20 23:00+0300\n"
 "Last-Translator: Motherboard Team\n"
 "Language-Team: Korean\n"
@@ -16,425 +17,430 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: extension.js:113 lib/ui/boardDrawer.js:472
+#: extension.js:122 lib/ui/boardDrawer.js:300
 msgid "Incognito On"
 msgstr "시크릿 켜짐"
 
-#: extension.js:113 lib/ui/boardDrawer.js:472
+#: extension.js:122 lib/ui/boardDrawer.js:300
 msgid "Incognito Off"
 msgstr "시크릿 꺼짐"
 
-#: extension.js:115
+#: extension.js:125
 msgid "Incognito mode enabled — clipboard paused"
 msgstr "시크릿 모드 활성화됨 — 클립보드 일시 중지됨"
 
-#: extension.js:115
+#: extension.js:126
 msgid "Incognito mode disabled — clipboard active"
 msgstr "시크릿 모드 비활성화됨 — 클립보드 활성화됨"
 
-#: extension.js:165
+#: extension.js:156
 #, javascript-format
 msgid "Copied %s"
 msgstr "%s 복사됨"
 
-#: prefs.js:88
+#: prefs.js:62
 msgid "General"
 msgstr "일반"
 
-#: prefs.js:93
+#: prefs.js:67
 msgid "Layout"
 msgstr "레이아웃"
 
-#: prefs.js:97
+#: prefs.js:71
 msgid "Position"
 msgstr "위치"
 
-#: prefs.js:98
+#: prefs.js:72
 msgid "Drag an edge to resize"
 msgstr "가장자리를 드래그하여 크기 조절"
 
-#: prefs.js:100
+#: prefs.js:74
 msgid "Bottom"
 msgstr "아래쪽"
 
-#: prefs.js:101
+#: prefs.js:75
 msgid "Top"
 msgstr "위쪽"
 
-#: prefs.js:102
+#: prefs.js:76
 msgid "Left"
 msgstr "왼쪽"
 
-#: prefs.js:103
+#: prefs.js:77
 msgid "Right"
 msgstr "오른쪽"
 
-#: prefs.js:104
+#: prefs.js:78
 msgid "Floating"
 msgstr "플로팅"
 
-#: prefs.js:109
+#: prefs.js:83
 msgid "Edge Margin"
 msgstr "가장자리 여백"
 
-#: prefs.js:110
+#: prefs.js:84
 msgid "Space around the window in pixels (0 sticks to edges)"
 msgstr "창 주변 여백(픽셀, 0이면 가장자리에 밀착)"
 
-#: prefs.js:126
+#: prefs.js:100
 msgid "Show Top Bar Icon"
 msgstr "상단 표시줄 아이콘 표시"
 
-#: prefs.js:133
+#: prefs.js:107
+msgid "Animate Top Bar Icon"
+msgstr "상단 표시줄 아이콘 애니메이션"
+
+#: prefs.js:108
+msgid "Shake the top bar icon when copying"
+msgstr "복사할 때 상단 표시줄 아이콘 흔들기"
+
+#: prefs.js:116
 msgid "Remember State"
 msgstr "상태 기억"
 
-#: prefs.js:134
+#: prefs.js:117
 msgid "Keep tab, search, and filters when reopening"
 msgstr "다시 열 때 탭, 검색, 필터 유지"
 
-#: prefs.js:138
+#: prefs.js:121
 msgid "Background Blur"
 msgstr "배경 흐림"
 
-#: prefs.js:140
+#: prefs.js:123
 msgid "Follow Blur my Shell"
 msgstr "Blur my Shell 설정 따르기"
 
-#: prefs.js:141
+#: prefs.js:124
 msgid "Always On"
 msgstr "항상 켜기"
 
-#: prefs.js:142
+#: prefs.js:125
 msgid "Off"
 msgstr "끄기"
 
-#: prefs.js:148 prefs.js:211 lib/shortcutsData.js:30 lib/ui/boardDrawer.js:377
+#: prefs.js:131 prefs.js:194 lib/shortcutsData.js:30 lib/ui/boardDrawer.js:28
 msgid "Clipboard"
 msgstr "클립보드"
 
-#: prefs.js:154
+#: prefs.js:137
 msgid "Paste on Selection"
 msgstr "선택 시 붙여넣기"
 
-#: prefs.js:155
+#: prefs.js:138
 msgid "Paste into the active window on click or Enter"
 msgstr "클릭 또는 Enter로 활성 창에 붙여넣기"
 
-#: prefs.js:159
+#: prefs.js:142
 msgid "File Paste Action"
 msgstr "파일 붙여넣기 동작"
 
-#: prefs.js:160
+#: prefs.js:143
 msgid "Default action on click or Enter"
 msgstr "클릭 또는 Enter 시 기본 동작"
 
-#: prefs.js:162 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
-#: lib/ui/clipboardView.js:1351
+#: prefs.js:145 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:878
 msgid "Paste as Path"
 msgstr "경로로 붙여넣기"
 
-#: prefs.js:163 lib/ui/clipboardView.js:1178 lib/ui/clipboardView.js:1345
-#: lib/ui/clipboardView.js:1351
+#: prefs.js:146 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:883
 msgid "Paste as File"
 msgstr "파일로 붙여넣기"
 
-#: prefs.js:168
+#: prefs.js:151
 msgid "Alternate Text Action"
 msgstr "대체 텍스트 동작"
 
-#: prefs.js:169
+#: prefs.js:152
 msgid "Action on Shift+Click or Shift+Enter"
 msgstr "Shift+클릭 또는 Shift+Enter 시 동작"
 
-#: prefs.js:171 lib/ui/clipboardView.js:1416
+#: prefs.js:154 lib/ui/clipboardView.js:921
 msgid "Paste Without Formatting"
 msgstr "서식 없이 붙여넣기"
 
-#: prefs.js:172 lib/ui/clipboardView.js:1422
+#: prefs.js:155 lib/ui/clipboardView.js:926
 msgid "Paste Trimmed"
 msgstr "공백 정리 후 붙여넣기"
 
-#: prefs.js:178 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:454
-#: lib/ui/boardDrawer.js:455
+#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:292
 msgid "Copy Color"
 msgstr "색상 복사"
 
-#: prefs.js:184 prefs.js:319
+#: prefs.js:167 prefs.js:300
 msgid "Enable"
 msgstr "사용"
 
-#: prefs.js:185
+#: prefs.js:168
 msgid "Pick any color from the screen"
 msgstr "화면에서 원하는 색상 추출"
 
-#: prefs.js:189
+#: prefs.js:172
 msgid "Format"
 msgstr "형식"
 
-#: prefs.js:204
+#: prefs.js:187
 msgid "History"
 msgstr "기록"
 
-#: prefs.js:208
+#: prefs.js:191
 msgid "Limits"
 msgstr "제한"
 
-#: prefs.js:212
+#: prefs.js:195
 msgid "Max unpinned items"
 msgstr "고정되지 않은 최대 항목 수"
 
-#: prefs.js:217 lib/ui/boardDrawer.js:378 lib/ui/clipboardView.js:1139
+#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/clipboardView.js:620
 msgid "Emoji"
 msgstr "이모지"
 
-#: prefs.js:222 lib/ui/boardDrawer.js:379
+#: prefs.js:205 lib/ui/boardDrawer.js:42
 msgid "Emoticons"
 msgstr "이모티콘"
 
-#: prefs.js:227 lib/emojiData.js:18 lib/ui/boardDrawer.js:380
+#: prefs.js:210 lib/emojiData.js:13 lib/ui/boardDrawer.js:49
 msgid "Symbols"
 msgstr "기호"
 
-#: prefs.js:232
+#: prefs.js:215
 msgid "Max Image Size (MB)"
 msgstr "최대 이미지 크기 (MB)"
 
-#: prefs.js:238
+#: prefs.js:221
 msgid "Storage"
 msgstr "저장소"
 
-#: prefs.js:244
+#: prefs.js:227
 msgid "Save History"
 msgstr "기록 저장"
 
-#: prefs.js:245
+#: prefs.js:228
 msgid "Store in ~/.local/share/motherboard across restarts"
 msgstr "재시작 후에도 ~/.local/share/motherboard에 보관"
 
-#: prefs.js:254
+#: prefs.js:237
 msgid "Privacy"
 msgstr "개인 정보 보호"
 
-#: prefs.js:258
+#: prefs.js:241
 msgid "Recording"
 msgstr "기록"
 
-#: prefs.js:264
+#: prefs.js:247
 msgid "Incognito Mode"
 msgstr "시크릿 모드"
 
-#: prefs.js:265
+#: prefs.js:248
 msgid "Pause clipboard recording"
 msgstr "클립보드 기록 일시 중지"
 
-#: prefs.js:269
+#: prefs.js:252
 msgid "Incognito Timer"
 msgstr "시크릿 타이머"
 
-#: prefs.js:272
+#: prefs.js:254
 msgid "Off (Manual)"
 msgstr "끄기 (수동)"
 
-#: prefs.js:273
+#: prefs.js:255
 msgid "5 minutes"
 msgstr "5분"
 
-#: prefs.js:274
+#: prefs.js:256
 msgid "15 minutes"
 msgstr "15분"
 
-#: prefs.js:275
+#: prefs.js:257
 msgid "30 minutes"
 msgstr "30분"
 
-#: prefs.js:276 prefs.js:285
+#: prefs.js:258 prefs.js:266
 msgid "1 hour"
 msgstr "1시간"
 
-#: prefs.js:281
+#: prefs.js:263
 msgid "Auto-Expire Items"
 msgstr "항목 자동 만료"
 
-#: prefs.js:284
+#: prefs.js:265
 msgid "Never"
 msgstr "안 함"
 
-#: prefs.js:286
+#: prefs.js:267
 msgid "6 hours"
 msgstr "6시간"
 
-#: prefs.js:287
+#: prefs.js:268
 msgid "24 hours"
 msgstr "24시간"
 
-#: prefs.js:288
+#: prefs.js:269
 msgid "7 days"
 msgstr "7일"
 
-#: prefs.js:296
+#: prefs.js:277
 msgid "Track Source App"
 msgstr "원본 앱 추적"
 
-#: prefs.js:297
+#: prefs.js:278
 msgid "Show which app each item was copied from"
 msgstr "각 항목을 복사한 앱 표시"
 
-#: prefs.js:303
+#: prefs.js:284
 msgid "Excluded Apps"
 msgstr "제외 앱"
 
-#: prefs.js:304
+#: prefs.js:285
 msgid "Match by app name or window class."
 msgstr "앱 이름 또는 창 클래스로 일치합니다."
 
-#: prefs.js:307
+#: prefs.js:288
 msgid "Restore Defaults"
 msgstr "기본값 복원"
 
-#: prefs.js:311
+#: prefs.js:292
 msgid "Default exclusions restored"
 msgstr "기본 제외 목록이 복원되었습니다"
 
-#: prefs.js:323
+#: prefs.js:304
 msgid "Add app name or class…"
 msgstr "앱 이름 또는 클래스 추가…"
 
-#: prefs.js:351
+#: prefs.js:332
 msgid "No excluded apps"
 msgstr "제외된 앱 없음"
 
-#: prefs.js:368
+#: prefs.js:349
 msgid "Remove"
 msgstr "제거"
 
-#: prefs.js:394 lib/ui/boardDrawer.js:495 lib/ui/boardDrawer.js:496
-#: lib/ui/shortcutsOverlay.js:60
+#: prefs.js:373 lib/ui/boardDrawer.js:307 lib/ui/boardDrawer.js:308
+#: lib/ui/shortcutsDialog.js:15
 msgid "Shortcuts"
 msgstr "바로 가기"
 
-#: prefs.js:399 lib/ui/shortcutsOverlay.js:189
+#: prefs.js:378 lib/ui/shortcutsDialog.js:39
 msgid "Global"
 msgstr "전역"
 
-#: prefs.js:400
+#: prefs.js:379
 msgid "Click a shortcut to change it, or press Backspace to disable."
 msgstr "단축키를 클릭하여 변경하거나 Backspace를 눌러 비활성화하세요."
 
-#: prefs.js:411 lib/ui/shortcutsOverlay.js:159
+#: prefs.js:390 lib/ui/shortcutsDialog.js:66
 msgid "Disabled"
 msgstr "비활성화됨"
 
-#: prefs.js:428
+#: prefs.js:406
 msgid "Reset to default"
 msgstr "기본값으로 재설정"
 
-#: prefs.js:495
+#: prefs.js:473
 msgid "Press a new key combination…"
 msgstr "새 키 조합을 누르세요…"
 
-#: prefs.js:496
+#: prefs.js:474
 msgid "Press Escape to cancel, or Backspace to disable."
 msgstr "취소하려면 Esc 키, 비활성화하려면 Backspace 키를 누르세요."
 
-#: lib/emojiData.js:9 lib/emoticonData.js:8 lib/symbolData.js:8
-#: lib/ui/clipboardView.js:37
+#: lib/emojiData.js:4 lib/emoticonData.js:6 lib/symbolData.js:6
+#: lib/ui/clipboardView.js:36
 msgid "All"
 msgstr "전체"
 
-#: lib/emojiData.js:10 lib/emoticonData.js:9 lib/symbolData.js:9
+#: lib/emojiData.js:5 lib/emoticonData.js:7 lib/symbolData.js:7
 msgid "Recent"
 msgstr "최근"
 
-#: lib/emojiData.js:11
+#: lib/emojiData.js:6
 msgid "Smileys"
 msgstr "표정"
 
-#: lib/emojiData.js:12
+#: lib/emojiData.js:7
 msgid "People"
 msgstr "사람"
 
-#: lib/emojiData.js:13
+#: lib/emojiData.js:8
 msgid "Nature"
 msgstr "자연"
 
-#: lib/emojiData.js:14
+#: lib/emojiData.js:9
 msgid "Food"
 msgstr "음식"
 
-#: lib/emojiData.js:15
+#: lib/emojiData.js:10
 msgid "Travel"
 msgstr "여행"
 
-#: lib/emojiData.js:16
+#: lib/emojiData.js:11
 msgid "Activities"
 msgstr "활동"
 
-#: lib/emojiData.js:17
+#: lib/emojiData.js:12
 msgid "Objects"
 msgstr "사물"
 
-#: lib/emojiData.js:19
+#: lib/emojiData.js:14
 msgid "Flags"
 msgstr "깃발"
 
-#: lib/emojiData.js:593
+#: lib/emojiData.js:23
 msgid "Default"
 msgstr "기본값"
 
-#: lib/emojiData.js:594
+#: lib/emojiData.js:24
 msgid "Light"
 msgstr "밝은 색"
 
-#: lib/emojiData.js:595
+#: lib/emojiData.js:25
 msgid "Medium-Light"
 msgstr "약간 밝은 색"
 
-#: lib/emojiData.js:596
+#: lib/emojiData.js:26
 msgid "Medium"
 msgstr "중간 색"
 
-#: lib/emojiData.js:597
+#: lib/emojiData.js:27
 msgid "Medium-Dark"
 msgstr "약간 어두운 색"
 
-#: lib/emojiData.js:598
+#: lib/emojiData.js:28
 msgid "Dark"
 msgstr "어두운 색"
 
-#: lib/emoticonData.js:10
+#: lib/emoticonData.js:8
 msgid "Classic"
 msgstr "클래식"
 
-#: lib/emoticonData.js:11
+#: lib/emoticonData.js:9
 msgid "Happy"
 msgstr "기쁨"
 
-#: lib/emoticonData.js:12
+#: lib/emoticonData.js:10
 msgid "Love"
 msgstr "사랑"
 
-#: lib/emoticonData.js:13
+#: lib/emoticonData.js:11
 msgid "Shrug & Chill"
 msgstr "으쓱 · 여유"
 
-#: lib/emoticonData.js:14
+#: lib/emoticonData.js:12
 msgid "Sad & Sorry"
 msgstr "슬픔 · 미안"
 
-#: lib/emoticonData.js:15
+#: lib/emoticonData.js:13
 msgid "Angry & Flip"
 msgstr "화남 · 뒤집기"
 
-#: lib/emoticonData.js:16
+#: lib/emoticonData.js:14
 msgid "Surprised"
 msgstr "놀람"
 
-#: lib/emoticonData.js:17
+#: lib/emoticonData.js:15
 msgid "Animals"
 msgstr "동물"
 
-#: lib/emoticonData.js:18
+#: lib/emoticonData.js:16
 msgid "Actions & Cool"
 msgstr "동작 · 멋짐"
 
@@ -454,7 +460,7 @@ msgstr "이모티콘 선택기 열기"
 msgid "Open Symbol Picker"
 msgstr "기호 선택기 열기"
 
-#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:466
+#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:297
 msgid "Toggle Incognito Mode"
 msgstr "시크릿 모드 전환"
 
@@ -534,231 +540,222 @@ msgstr "선택기"
 msgid "Remove item from Recent"
 msgstr "최근 항목에서 제거"
 
-#: lib/symbolData.js:10
+#: lib/symbolData.js:8
 msgid "Math"
 msgstr "수학"
 
-#: lib/symbolData.js:11
+#: lib/symbolData.js:9
 msgid "Arrows & Keys"
 msgstr "화살표 및 키"
 
-#: lib/symbolData.js:12
+#: lib/symbolData.js:10
 msgid "Currency"
 msgstr "통화"
 
-#: lib/symbolData.js:13
+#: lib/symbolData.js:11
 msgid "Punctuation"
 msgstr "문장 부호"
 
-#: lib/symbolData.js:14
+#: lib/symbolData.js:12
 msgid "Greek"
 msgstr "그리스 문자"
 
-#: lib/symbolData.js:15
+#: lib/symbolData.js:13
 msgid "Fractions & Powers"
 msgstr "분수 및 거듭제곱"
 
-#: lib/symbolData.js:16
+#: lib/symbolData.js:14
 msgid "Misc & Legal"
 msgstr "기타 및 법률"
 
-#: lib/ui/boardDrawer.js:265
-msgid "Search emojis…"
-msgstr "이모지 검색…"
-
-#: lib/ui/boardDrawer.js:266
-msgid "Emoji category"
-msgstr "이모지 카테고리"
-
-#: lib/ui/boardDrawer.js:267
-msgid "Click an emoji to paste"
-msgstr "이모지를 클릭하여 붙여넣기"
-
-#: lib/ui/boardDrawer.js:268
-msgid "Right-click an emoji to remove from history"
-msgstr "이모지를 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
-
-#: lib/ui/boardDrawer.js:269
-msgid "No recent emojis yet"
-msgstr "최근 사용한 이모지가 없습니다"
-
-#: lib/ui/boardDrawer.js:270
-msgid "Emojis you pick will appear here for quick access."
-msgstr "선택한 이모지가 빠르게 접근할 수 있도록 여기에 표시됩니다."
-
-#: lib/ui/boardDrawer.js:271
-msgid "No matching emojis"
-msgstr "일치하는 이모지 없음"
-
-#: lib/ui/boardDrawer.js:294
-msgid "Search emoticons…"
-msgstr "이모티콘 검색…"
-
-#: lib/ui/boardDrawer.js:295
-msgid "Emoticon category"
-msgstr "이모티콘 카테고리"
-
-#: lib/ui/boardDrawer.js:296
-msgid "Click an emoticon to paste"
-msgstr "이모티콘을 클릭하여 붙여넣기"
-
-#: lib/ui/boardDrawer.js:297
-msgid "Right-click an emoticon to remove from history"
-msgstr "이모티콘을 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
-
-#: lib/ui/boardDrawer.js:298
-msgid "No recent emoticons yet"
-msgstr "최근 사용한 이모티콘이 없습니다"
-
-#: lib/ui/boardDrawer.js:299
-msgid "Emoticons you pick will appear here for quick access."
-msgstr "선택한 이모티콘이 빠르게 접근할 수 있도록 여기에 표시됩니다."
-
-#: lib/ui/boardDrawer.js:300
-msgid "No matching emoticons"
-msgstr "일치하는 이모티콘 없음"
-
-#: lib/ui/boardDrawer.js:325
-msgid "Search symbols…"
-msgstr "기호 검색…"
-
-#: lib/ui/boardDrawer.js:326
-msgid "Symbol category"
-msgstr "기호 카테고리"
-
-#: lib/ui/boardDrawer.js:327
-msgid "Click a symbol to paste"
-msgstr "기호를 클릭하여 붙여넣기"
-
-#: lib/ui/boardDrawer.js:328
-msgid "Right-click a symbol to remove from history"
-msgstr "기호를 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
-
-#: lib/ui/boardDrawer.js:329
-msgid "No recent symbols yet"
-msgstr "최근 사용한 기호가 없습니다"
-
-#: lib/ui/boardDrawer.js:330
-msgid "Symbols you pick will appear here for quick access."
-msgstr "선택한 기호가 빠르게 접근할 수 있도록 여기에 표시됩니다."
-
-#: lib/ui/boardDrawer.js:331
-msgid "No matching symbols"
-msgstr "일치하는 기호 없음"
-
-#: lib/ui/boardDrawer.js:468
-msgid "Disable Incognito Mode"
-msgstr "시크릿 모드 비활성화"
-
-#: lib/ui/boardDrawer.js:468
-msgid "Enable Incognito Mode"
-msgstr "시크릿 모드 활성화"
-
-#: lib/ui/boardDrawer.js:479 lib/ui/boardDrawer.js:567
+#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:302
 msgid "Clear Clipboard History"
 msgstr "클립보드 기록 비우기"
 
-#: lib/ui/boardDrawer.js:480 lib/ui/boardDrawer.js:576
-#: lib/ui/boardDrawer.js:598
-msgid "Click again to confirm"
-msgstr "확인하려면 다시 클릭하세요"
-
-#: lib/ui/boardDrawer.js:502 lib/ui/boardDrawer.js:503
-#: lib/ui/panelIndicator.js:80
-msgid "Preferences"
-msgstr "기본 설정"
-
-#: lib/ui/boardDrawer.js:551
-msgid "Clear Emoji History"
-msgstr "이모지 기록 비우기"
-
-#: lib/ui/boardDrawer.js:552
-msgid "Cleared emoji history"
-msgstr "이모지 기록을 비웠습니다"
-
-#: lib/ui/boardDrawer.js:556
-msgid "Clear Emoticon History"
-msgstr "이모티콘 기록 비우기"
-
-#: lib/ui/boardDrawer.js:557
-msgid "Cleared emoticon history"
-msgstr "이모티콘 기록을 비웠습니다"
-
-#: lib/ui/boardDrawer.js:561
-msgid "Clear Symbol History"
-msgstr "기호 기록 비우기"
-
-#: lib/ui/boardDrawer.js:562
-msgid "Cleared symbol history"
-msgstr "기호 기록을 비웠습니다"
-
-#: lib/ui/boardDrawer.js:568
+#: lib/ui/boardDrawer.js:30
 msgid "Cleared unpinned items"
 msgstr "고정되지 않은 항목을 비웠습니다"
 
-#: lib/ui/catalogPickerView.js:234
+#: lib/ui/boardDrawer.js:36
+msgid "Clear Emoji History"
+msgstr "이모지 기록 비우기"
+
+#: lib/ui/boardDrawer.js:37
+msgid "Cleared emoji history"
+msgstr "이모지 기록을 비웠습니다"
+
+#: lib/ui/boardDrawer.js:43
+msgid "Clear Emoticon History"
+msgstr "이모티콘 기록 비우기"
+
+#: lib/ui/boardDrawer.js:44
+msgid "Cleared emoticon history"
+msgstr "이모티콘 기록을 비웠습니다"
+
+#: lib/ui/boardDrawer.js:50
+msgid "Clear Symbol History"
+msgstr "기호 기록 비우기"
+
+#: lib/ui/boardDrawer.js:51
+msgid "Cleared symbol history"
+msgstr "기호 기록을 비웠습니다"
+
+#: lib/ui/boardDrawer.js:299
+msgid "Disable Incognito Mode"
+msgstr "시크릿 모드 비활성화"
+
+#: lib/ui/boardDrawer.js:299
+msgid "Enable Incognito Mode"
+msgstr "시크릿 모드 활성화"
+
+#: lib/ui/boardDrawer.js:304 lib/ui/boardDrawer.js:496
+msgid "Click again to confirm"
+msgstr "확인하려면 다시 클릭하세요"
+
+#: lib/ui/boardDrawer.js:311 lib/ui/panelIndicator.js:42
+msgid "Preferences"
+msgstr "기본 설정"
+
+#: lib/ui/boardDrawer.js:387
+msgid "Search emojis…"
+msgstr "이모지 검색…"
+
+#: lib/ui/boardDrawer.js:388
+msgid "Emoji category"
+msgstr "이모지 카테고리"
+
+#: lib/ui/boardDrawer.js:390
+msgid "Click an emoji to paste"
+msgstr "이모지를 클릭하여 붙여넣기"
+
+#: lib/ui/boardDrawer.js:391
+msgid "Right-click an emoji to remove from history"
+msgstr "이모지를 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
+
+#: lib/ui/boardDrawer.js:392
+msgid "No recent emojis yet"
+msgstr "최근 사용한 이모지가 없습니다"
+
+#: lib/ui/boardDrawer.js:393
+msgid "Emojis you pick will appear here for quick access."
+msgstr "선택한 이모지가 빠르게 접근할 수 있도록 여기에 표시됩니다."
+
+#: lib/ui/boardDrawer.js:394
+msgid "No matching emojis"
+msgstr "일치하는 이모지 없음"
+
+#: lib/ui/boardDrawer.js:406
+msgid "Search emoticons…"
+msgstr "이모티콘 검색…"
+
+#: lib/ui/boardDrawer.js:407
+msgid "Emoticon category"
+msgstr "이모티콘 카테고리"
+
+#: lib/ui/boardDrawer.js:409
+msgid "Click an emoticon to paste"
+msgstr "이모티콘을 클릭하여 붙여넣기"
+
+#: lib/ui/boardDrawer.js:410
+msgid "Right-click an emoticon to remove from history"
+msgstr "이모티콘을 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
+
+#: lib/ui/boardDrawer.js:411
+msgid "No recent emoticons yet"
+msgstr "최근 사용한 이모티콘이 없습니다"
+
+#: lib/ui/boardDrawer.js:412
+msgid "Emoticons you pick will appear here for quick access."
+msgstr "선택한 이모티콘이 빠르게 접근할 수 있도록 여기에 표시됩니다."
+
+#: lib/ui/boardDrawer.js:413
+msgid "No matching emoticons"
+msgstr "일치하는 이모티콘 없음"
+
+#: lib/ui/boardDrawer.js:424
+msgid "Search symbols…"
+msgstr "기호 검색…"
+
+#: lib/ui/boardDrawer.js:425
+msgid "Symbol category"
+msgstr "기호 카테고리"
+
+#: lib/ui/boardDrawer.js:427
+msgid "Click a symbol to paste"
+msgstr "기호를 클릭하여 붙여넣기"
+
+#: lib/ui/boardDrawer.js:428
+msgid "Right-click a symbol to remove from history"
+msgstr "기호를 마우스 오른쪽 버튼으로 클릭하여 기록에서 제거"
+
+#: lib/ui/boardDrawer.js:429
+msgid "No recent symbols yet"
+msgstr "최근 사용한 기호가 없습니다"
+
+#: lib/ui/boardDrawer.js:430
+msgid "Symbols you pick will appear here for quick access."
+msgstr "선택한 기호가 빠르게 접근할 수 있도록 여기에 표시됩니다."
+
+#: lib/ui/boardDrawer.js:431
+msgid "No matching symbols"
+msgstr "일치하는 기호 없음"
+
+#: lib/ui/catalogPickerView.js:92
 msgid "Skin tone"
 msgstr "피부색"
 
-#: lib/ui/catalogPickerView.js:333
-msgid "Right-click to remove"
-msgstr "오른쪽 클릭으로 제거"
-
-#: lib/ui/catalogPickerView.js:388
+#: lib/ui/catalogPickerView.js:154
 msgid "Loading…"
 msgstr "불러오는 중…"
 
+#: lib/ui/catalogPickerView.js:167
 msgid "Try another keyword."
 msgstr "다른 검색어를 입력해 보세요."
 
-#: lib/ui/catalogPickerView.js:399 lib/ui/catalogPickerView.js:439
+#: lib/ui/catalogPickerView.js:180
 #, javascript-format
 msgid "%d results across all categories"
 msgstr "모든 카테고리에서 %d개 결과"
 
-#: lib/ui/clipboardView.js:38 lib/ui/clipboardView.js:1216
-msgid "Pinned"
-msgstr "고정됨"
+#: lib/ui/catalogPickerView.js:238
+msgid "Right-click to remove"
+msgstr "오른쪽 클릭으로 제거"
 
 #: lib/ui/clipboardView.js:39
-msgid "Text"
-msgstr "텍스트"
-
-#: lib/ui/clipboardView.js:40
-msgid "Images"
-msgstr "이미지"
-
-#: lib/ui/clipboardView.js:41
-msgid "Files"
-msgstr "파일"
-
-#: lib/ui/clipboardView.js:42
-msgid "Links"
-msgstr "링크"
-
-#: lib/ui/clipboardView.js:48
 msgid "Your clipboard is empty"
 msgstr "클립보드가 비어 있습니다"
 
-#: lib/ui/clipboardView.js:49
+#: lib/ui/clipboardView.js:40
 msgid "Copy text, images, files, or file paths to see them here."
 msgstr "텍스트, 이미지, 파일 또는 파일 경로를 복사하면 여기에 표시됩니다."
 
-#: lib/ui/clipboardView.js:53
+#: lib/ui/clipboardView.js:45 lib/ui/clipboardView.js:815
+msgid "Pinned"
+msgstr "고정됨"
+
+#: lib/ui/clipboardView.js:47
 msgid "No pinned items"
 msgstr "고정된 항목 없음"
 
-#: lib/ui/clipboardView.js:54
+#: lib/ui/clipboardView.js:48
 msgid "Pin important items to keep them here."
 msgstr "중요한 항목을 고정하여 여기에 보관하세요."
 
-#: lib/ui/clipboardView.js:58
+#: lib/ui/clipboardView.js:53
+msgid "Text"
+msgstr "텍스트"
+
+#: lib/ui/clipboardView.js:55
 msgid "No text items"
 msgstr "텍스트 항목 없음"
 
-#: lib/ui/clipboardView.js:59
+#: lib/ui/clipboardView.js:56
 msgid "Copied text, code, colors, and emojis will appear here."
 msgstr "복사한 텍스트, 코드, 색상 및 이모지가 여기에 표시됩니다."
+
+#: lib/ui/clipboardView.js:61
+msgid "Images"
+msgstr "이미지"
 
 #: lib/ui/clipboardView.js:63
 msgid "No images"
@@ -768,235 +765,230 @@ msgstr "이미지 없음"
 msgid "Copied screenshots and images will appear here."
 msgstr "복사한 스크린샷과 이미지가 여기에 표시됩니다."
 
-#: lib/ui/clipboardView.js:68
+#: lib/ui/clipboardView.js:69
+msgid "Files"
+msgstr "파일"
+
+#: lib/ui/clipboardView.js:71
 msgid "No files"
 msgstr "파일 없음"
 
-#: lib/ui/clipboardView.js:69
+#: lib/ui/clipboardView.js:72
 msgid "Copied files and file paths will appear here."
 msgstr "복사한 파일과 파일 경로가 여기에 표시됩니다."
 
-#: lib/ui/clipboardView.js:73
+#: lib/ui/clipboardView.js:77
+msgid "Links"
+msgstr "링크"
+
+#: lib/ui/clipboardView.js:79
 msgid "No links"
 msgstr "링크 없음"
 
-#: lib/ui/clipboardView.js:74
+#: lib/ui/clipboardView.js:80
 msgid "Copied web links will appear here."
 msgstr "복사한 웹 링크가 여기에 표시됩니다."
 
-#: lib/ui/clipboardView.js:152
+#: lib/ui/clipboardView.js:158
 msgid "Search clipboard history…"
 msgstr "클립보드 기록 검색…"
 
-#: lib/ui/clipboardView.js:183
+#: lib/ui/clipboardView.js:159
 msgid "Filter clipboard items"
 msgstr "클립보드 항목 필터링"
 
-#: lib/ui/clipboardView.js:585
+#: lib/ui/clipboardView.js:293
 msgid "No matching clipboard items"
 msgstr "일치하는 클립보드 항목 없음"
 
-#: lib/ui/clipboardView.js:586
+#: lib/ui/clipboardView.js:294
 msgid "Try a different search term or filter."
 msgstr "다른 검색어나 필터를 사용해 보세요."
 
-#: lib/ui/clipboardView.js:744 lib/ui/clipboardView.js:1367
-msgid "Open in browser"
-msgstr "브라우저에서 열기"
-
-#: lib/ui/clipboardView.js:745 lib/ui/clipboardView.js:1237
-#: lib/ui/clipboardView.js:1249 lib/ui/clipboardView.js:1369
-msgid "Could not open link"
-msgstr "링크를 열 수 없습니다"
-
-#: lib/ui/clipboardView.js:750 lib/ui/clipboardView.js:1376
-msgid "Compose email"
-msgstr "이메일 작성"
-
-#: lib/ui/clipboardView.js:751 lib/ui/clipboardView.js:1255
-#: lib/ui/clipboardView.js:1378
-msgid "Could not open mail app"
-msgstr "메일 앱을 열 수 없습니다"
-
-#: lib/ui/clipboardView.js:756 lib/ui/clipboardView.js:1386
-msgid "Call number"
-msgstr "전화 걸기"
-
-#: lib/ui/clipboardView.js:757 lib/ui/clipboardView.js:1262
-#: lib/ui/clipboardView.js:1388
-msgid "Could not open phone app"
-msgstr "전화 앱을 열 수 없습니다"
-
-#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
 msgid "Unpin"
 msgstr "고정 해제"
 
-#: lib/ui/clipboardView.js:763 lib/ui/clipboardView.js:1433
+#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
 msgid "Pin"
 msgstr "고정"
 
-#: lib/ui/clipboardView.js:770 lib/ui/clipboardView.js:1439
+#: lib/ui/clipboardView.js:450 lib/ui/clipboardView.js:962
 msgid "Delete"
 msgstr "삭제"
 
-#: lib/ui/clipboardView.js:810
-msgid "IMAGE"
-msgstr "이미지"
+#: lib/ui/clipboardView.js:577
+msgid "File moved or deleted"
+msgstr "파일이 이동되었거나 삭제되었습니다"
 
-#: lib/ui/clipboardView.js:814
+#: lib/ui/clipboardView.js:580
+msgid "FOLDER"
+msgstr "폴더"
+
+#: lib/ui/clipboardView.js:580
+msgid "FILE"
+msgstr "파일"
+
+#: lib/ui/clipboardView.js:582
 #, javascript-format
 msgid "%d FILES"
 msgstr "파일 %d개"
 
-#: lib/ui/clipboardView.js:815
-msgid "FOLDER"
-msgstr "폴더"
-
-#: lib/ui/clipboardView.js:815
-msgid "FILE"
-msgstr "파일"
-
-#: lib/ui/clipboardView.js:819
-msgid "EMOJI"
-msgstr "이모지"
-
-#: lib/ui/clipboardView.js:821
-msgid "COLOR"
-msgstr "색상"
-
-#: lib/ui/clipboardView.js:823
-msgid "LINK"
-msgstr "링크"
-
-#: lib/ui/clipboardView.js:825
-msgid "EMAIL"
-msgstr "이메일"
-
-#: lib/ui/clipboardView.js:827
-msgid "PHONE"
-msgstr "전화"
-
-#: lib/ui/clipboardView.js:831
-msgid "CODE"
-msgstr "코드"
-
-#: lib/ui/clipboardView.js:832
-msgid "TEXT"
-msgstr "텍스트"
-
-#: lib/ui/clipboardView.js:907
-msgid "File moved or deleted"
-msgstr "파일이 이동되었거나 삭제되었습니다"
-
-#: lib/ui/clipboardView.js:1041
-msgid "Web Link"
-msgstr "웹 링크"
-
-#: lib/ui/clipboardView.js:1125
+#: lib/ui/clipboardView.js:590
 msgid "Directory"
 msgstr "디렉터리"
 
-#: lib/ui/clipboardView.js:1132
-msgid "Email"
-msgstr "이메일"
+#: lib/ui/clipboardView.js:594
+msgid "Paste the file itself (default click pastes path)"
+msgstr "파일 자체를 붙여넣기 (기본 클릭은 경로 붙여넣기)"
 
-#: lib/ui/clipboardView.js:1134
-#, javascript-format
-msgid "%d digits"
-msgstr "%d자리"
+#: lib/ui/clipboardView.js:595
+msgid "Paste the file path as text (default click pastes file)"
+msgstr "파일 경로를 텍스트로 붙여넣기 (기본 클릭은 파일 붙여넣기)"
 
-#: lib/ui/clipboardView.js:1139
+#: lib/ui/clipboardView.js:612
+msgid "EMOJI"
+msgstr "이모지"
+
+#: lib/ui/clipboardView.js:620
 #, javascript-format
 msgid "%d emojis"
 msgstr "이모지 %d개"
 
-#: lib/ui/clipboardView.js:1142
+#: lib/ui/clipboardView.js:637 lib/ui/clipboardView.js:715
+#: lib/ui/clipboardView.js:892 lib/ui/clipboardView.js:914
+msgid "Copy"
+msgstr "복사"
+
+#: lib/ui/clipboardView.js:644
+msgid "COLOR"
+msgstr "색상"
+
+#: lib/ui/clipboardView.js:693
+msgid "EMAIL"
+msgstr "이메일"
+
+#: lib/ui/clipboardView.js:699
+msgid "Email"
+msgstr "이메일"
+
+#: lib/ui/clipboardView.js:706
+#, javascript-format
+msgid "%d digits"
+msgstr "%d자리"
+
+#: lib/ui/clipboardView.js:708
+msgid "PHONE"
+msgstr "전화"
+
+#: lib/ui/clipboardView.js:715 lib/ui/clipboardView.js:905
+msgid "Copy Digits"
+msgstr "숫자만 복사"
+
+#: lib/ui/clipboardView.js:735
+msgid "LINK"
+msgstr "링크"
+
+#: lib/ui/clipboardView.js:745
+msgid "CODE"
+msgstr "코드"
+
+#: lib/ui/clipboardView.js:745
+msgid "TEXT"
+msgstr "텍스트"
+
+#: lib/ui/clipboardView.js:754
 #, javascript-format
 msgid "%d lines · %d chars"
 msgstr "%d줄 · %d자"
 
-#: lib/ui/clipboardView.js:1145
+#: lib/ui/clipboardView.js:755
 #, javascript-format
 msgid "%d chars"
 msgstr "%d자"
 
-#: lib/ui/clipboardView.js:1161 lib/ui/clipboardView.js:1187
-#: lib/ui/clipboardView.js:1338 lib/ui/clipboardView.js:1407
-msgid "Copy"
-msgstr "복사"
-
-#: lib/ui/clipboardView.js:1180
-msgid "Paste the file itself (default click pastes path)"
-msgstr "파일 자체를 붙여넣기 (기본 클릭은 경로 붙여넣기)"
-
-#: lib/ui/clipboardView.js:1181
-msgid "Paste the file path as text (default click pastes file)"
-msgstr "파일 경로를 텍스트로 붙여넣기 (기본 클릭은 파일 붙여넣기)"
-
-#: lib/ui/clipboardView.js:1186 lib/ui/clipboardView.js:1393
-msgid "Copy Digits"
-msgstr "숫자만 복사"
-
-#: lib/ui/clipboardView.js:1216
+#: lib/ui/clipboardView.js:815
 msgid "Unpinned"
 msgstr "고정 해제됨"
 
-#: lib/ui/clipboardView.js:1338
+#: lib/ui/clipboardView.js:836
+msgid "Open in browser"
+msgstr "브라우저에서 열기"
+
+#: lib/ui/clipboardView.js:836
+msgid "Could not open link"
+msgstr "링크를 열 수 없습니다"
+
+#: lib/ui/clipboardView.js:838
+msgid "Compose email"
+msgstr "이메일 작성"
+
+#: lib/ui/clipboardView.js:838
+msgid "Could not open mail app"
+msgstr "메일 앱을 열 수 없습니다"
+
+#: lib/ui/clipboardView.js:840
+msgid "Call number"
+msgstr "전화 걸기"
+
+#: lib/ui/clipboardView.js:840
+msgid "Could not open phone app"
+msgstr "전화 앱을 열 수 없습니다"
+
+#: lib/ui/clipboardView.js:892
 msgid "Paste"
 msgstr "붙여넣기"
 
-#: lib/ui/clipboardView.js:1416
+#: lib/ui/clipboardView.js:921
 msgid "Copy Without Formatting"
 msgstr "서식 없이 복사"
 
-#: lib/ui/clipboardView.js:1422
+#: lib/ui/clipboardView.js:926
 msgid "Copy Trimmed"
 msgstr "공백 정리 후 복사"
 
-#: lib/ui/shortcutsOverlay.js:69
+#: lib/ui/clipboardView.js:947
+msgid "Show QR Code"
+msgstr "QR 코드 표시"
+
+#: lib/ui/qrDialog.js:19
+msgid "QR Code"
+msgstr "QR 코드"
+
+#: lib/ui/qrDialog.js:20 lib/ui/shortcutsDialog.js:16
 msgid "Close"
 msgstr "닫기"
 
-#: lib/ui/viewUtils.js:145
+#: lib/ui/qrDialog.js:36
+msgid "Scan with your phone"
+msgstr "휴대폰으로 스캔하세요"
+
+#: lib/ui/viewUtils.js:42
 msgid "Just now"
 msgstr "방금 전"
 
-#: lib/ui/viewUtils.js:147
+#: lib/ui/viewUtils.js:44
 #, javascript-format
 msgid "%ds ago"
 msgstr "%d초 전"
 
-#: lib/ui/viewUtils.js:150
+#: lib/ui/viewUtils.js:47
 #, javascript-format
 msgid "%dm ago"
 msgstr "%d분 전"
 
-#: lib/ui/viewUtils.js:153
+#: lib/ui/viewUtils.js:50
 #, javascript-format
 msgid "%dh ago"
 msgstr "%d시간 전"
 
-#: lib/ui/viewUtils.js:155
+#: lib/ui/viewUtils.js:51
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d일 전"
 
-#: prefs.js:133
-msgid "Animate Top Bar Icon"
-msgstr "상단 표시줄 아이콘 애니메이션"
+#~ msgid "IMAGE"
+#~ msgstr "이미지"
 
-#: prefs.js:134
-msgid "Shake the top bar icon when copying"
-msgstr "복사할 때 상단 표시줄 아이콘 흔들기"
-
-#: lib/ui/clipboardView.js
-msgid "Show QR Code"
-msgstr "QR 코드 표시"
-
-#: lib/ui/qrOverlay.js
-msgid "QR Code"
-msgstr "QR 코드"
-
-#: lib/ui/qrOverlay.js
-msgid "Scan with your phone"
-msgstr "휴대폰으로 스캔하세요"
+#~ msgid "Web Link"
+#~ msgstr "웹 링크"

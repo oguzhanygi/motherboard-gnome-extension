@@ -964,10 +964,11 @@
     spacing: 12px;
 }
 
-.board-qr-frame {
+.board-qr-code {
+    color: #000000;
     background-color: #ffffff;
     border-radius: 12px;
-    padding: 8px;
+    padding: 24px;
 }
 
 .board-qr-preview {
@@ -1513,7 +1514,7 @@
     color: #222226;
 }
 
-.board-theme-light .board-qr-frame {
+.board-theme-light .board-qr-code {
     border: 1px solid rgba(0, 0, 0, 0.09);
 }
 
