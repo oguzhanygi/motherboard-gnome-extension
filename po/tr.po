@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Motherboard 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-"
 "extension/issues\n"
-"POT-Creation-Date: 2026-12-25 22:42+0300\n"
+"POT-Creation-Date: 2026-12-27 00:10+0300\n"
 "PO-Revision-Date: 2026-12-20 17:30+0300\n"
 "Last-Translator: Motherboard Team\n"
 "Language-Team: Turkish\n"
@@ -17,23 +17,23 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
-#: extension.js:122 lib/ui/boardDrawer.js:300
+#: extension.js:131 lib/ui/boardDrawer.js:299
 msgid "Incognito On"
 msgstr "Gizli Mod Açık"
 
-#: extension.js:122 lib/ui/boardDrawer.js:300
+#: extension.js:131 lib/ui/boardDrawer.js:299
 msgid "Incognito Off"
 msgstr "Gizli Mod Kapalı"
 
-#: extension.js:125
+#: extension.js:134
 msgid "Incognito mode enabled — clipboard paused"
 msgstr "Gizli mod etkin — pano kaydı duraklatıldı"
 
-#: extension.js:126
+#: extension.js:135
 msgid "Incognito mode disabled — clipboard active"
 msgstr "Gizli mod kapatıldı — pano kaydı etkin"
 
-#: extension.js:156
+#: extension.js:165
 #, javascript-format
 msgid "Copied %s"
 msgstr "%s kopyalandı"
@@ -138,11 +138,11 @@ msgstr "Dosya Yapıştırma Eylemi"
 msgid "Default action on click or Enter"
 msgstr "Tıklama veya Enter için varsayılan eylem"
 
-#: prefs.js:145 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:878
+#: prefs.js:145 lib/ui/cardContent.js:189 lib/ui/clipboardView.js:476
 msgid "Paste as Path"
 msgstr "Yol Olarak Yapıştır"
 
-#: prefs.js:146 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:883
+#: prefs.js:146 lib/ui/cardContent.js:189 lib/ui/clipboardView.js:481
 msgid "Paste as File"
 msgstr "Dosya Olarak Yapıştır"
 
@@ -154,15 +154,15 @@ msgstr "Alternatif Metin Eylemi"
 msgid "Action on Shift+Click or Shift+Enter"
 msgstr "Shift+Tıklama veya Shift+Enter eylemi"
 
-#: prefs.js:154 lib/ui/clipboardView.js:921
+#: prefs.js:154 lib/ui/clipboardView.js:519
 msgid "Paste Without Formatting"
 msgstr "Biçimlendirmeden Yapıştır"
 
-#: prefs.js:155 lib/ui/clipboardView.js:926
+#: prefs.js:155 lib/ui/clipboardView.js:524
 msgid "Paste Trimmed"
 msgstr "Kırparak Yapıştır"
 
-#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:292
+#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:291
 msgid "Copy Color"
 msgstr "Renk Kopyala"
 
@@ -190,7 +190,7 @@ msgstr "Sınırlar"
 msgid "Max unpinned items"
 msgstr "Sabitlenmemiş en fazla öğe"
 
-#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/clipboardView.js:620
+#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/cardContent.js:217
 msgid "Emoji"
 msgstr "Emoji"
 
@@ -198,7 +198,7 @@ msgstr "Emoji"
 msgid "Emoticons"
 msgstr "İfadeler"
 
-#: prefs.js:210 lib/emojiData.js:13 lib/ui/boardDrawer.js:49
+#: prefs.js:210 lib/emojiData.js:14 lib/ui/boardDrawer.js:49
 msgid "Symbols"
 msgstr "Semboller"
 
@@ -314,7 +314,7 @@ msgstr "Hariç tutulan uygulama yok"
 msgid "Remove"
 msgstr "Kaldır"
 
-#: prefs.js:373 lib/ui/boardDrawer.js:307 lib/ui/boardDrawer.js:308
+#: prefs.js:373 lib/ui/boardDrawer.js:306 lib/ui/boardDrawer.js:307
 #: lib/ui/shortcutsDialog.js:15
 msgid "Shortcuts"
 msgstr "Kısayollar"
@@ -346,103 +346,109 @@ msgid "Press Escape to cancel, or Backspace to disable."
 msgstr "İptal için Esc, devre dışı bırakmak için Geri Sil tuşuna basın."
 
 #: lib/emojiData.js:4 lib/emoticonData.js:6 lib/symbolData.js:6
-#: lib/ui/clipboardView.js:36
+#: lib/ui/clipboardView.js:23
 msgid "All"
 msgstr "Tümü"
 
 #: lib/emojiData.js:5 lib/emoticonData.js:7 lib/symbolData.js:7
+#: lib/ui/catalogPickerView.js:313 lib/ui/clipboardView.js:32
+#: lib/ui/clipboardView.js:414
+msgid "Pinned"
+msgstr "Sabitlenenler"
+
+#: lib/emojiData.js:6 lib/emoticonData.js:8 lib/symbolData.js:8
 msgid "Recent"
 msgstr "Son Kullanılanlar"
 
-#: lib/emojiData.js:6
+#: lib/emojiData.js:7
 msgid "Smileys"
 msgstr "İfadeler"
 
-#: lib/emojiData.js:7
+#: lib/emojiData.js:8
 msgid "People"
 msgstr "İnsanlar"
 
-#: lib/emojiData.js:8
+#: lib/emojiData.js:9
 msgid "Nature"
 msgstr "Doğa"
 
-#: lib/emojiData.js:9
+#: lib/emojiData.js:10
 msgid "Food"
 msgstr "Yiyecek"
 
-#: lib/emojiData.js:10
+#: lib/emojiData.js:11
 msgid "Travel"
 msgstr "Seyahat"
 
-#: lib/emojiData.js:11
+#: lib/emojiData.js:12
 msgid "Activities"
 msgstr "Etkinlikler"
 
-#: lib/emojiData.js:12
+#: lib/emojiData.js:13
 msgid "Objects"
 msgstr "Nesneler"
 
-#: lib/emojiData.js:14
+#: lib/emojiData.js:15
 msgid "Flags"
 msgstr "Bayraklar"
 
-#: lib/emojiData.js:23
+#: lib/emojiData.js:24
 msgid "Default"
 msgstr "Varsayılan"
 
-#: lib/emojiData.js:24
+#: lib/emojiData.js:25
 msgid "Light"
 msgstr "Açık"
 
-#: lib/emojiData.js:25
+#: lib/emojiData.js:26
 msgid "Medium-Light"
 msgstr "Orta-Açık"
 
-#: lib/emojiData.js:26
+#: lib/emojiData.js:27
 msgid "Medium"
 msgstr "Orta"
 
-#: lib/emojiData.js:27
+#: lib/emojiData.js:28
 msgid "Medium-Dark"
 msgstr "Orta-Koyu"
 
-#: lib/emojiData.js:28
+#: lib/emojiData.js:29
 msgid "Dark"
 msgstr "Koyu"
 
-#: lib/emoticonData.js:8
+#: lib/emoticonData.js:9
 msgid "Classic"
 msgstr "Klasik"
 
-#: lib/emoticonData.js:9
+#: lib/emoticonData.js:10
 msgid "Happy"
 msgstr "Mutlu"
 
-#: lib/emoticonData.js:10
+#: lib/emoticonData.js:11
 msgid "Love"
 msgstr "Sevgi"
 
-#: lib/emoticonData.js:11
+#: lib/emoticonData.js:12
 msgid "Shrug & Chill"
 msgstr "Rahat ve Omuz Silkme"
 
-#: lib/emoticonData.js:12
+#: lib/emoticonData.js:13
 msgid "Sad & Sorry"
 msgstr "Üzgün ve Özür"
 
-#: lib/emoticonData.js:13
+#: lib/emoticonData.js:14
 msgid "Angry & Flip"
 msgstr "Kızgın ve Masa Devirme"
 
-#: lib/emoticonData.js:14
+#: lib/emoticonData.js:15
 msgid "Surprised"
 msgstr "Şaşkın"
 
-#: lib/emoticonData.js:15
+#: lib/emoticonData.js:16
 msgid "Animals"
 msgstr "Hayvanlar"
 
-#: lib/emoticonData.js:16
+#: lib/emoticonData.js:17
 msgid "Actions & Cool"
 msgstr "Havalı ve Eylemler"
 
@@ -462,7 +468,7 @@ msgstr "İfade Seçiciyi Aç"
 msgid "Open Symbol Picker"
 msgstr "Sembol Seçiciyi Aç"
 
-#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:297
+#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:296
 msgid "Toggle Incognito Mode"
 msgstr "Gizli Modu Aç/Kapat"
 
@@ -522,7 +528,7 @@ msgstr "1–9 yuvalarını hızlı yapıştır"
 msgid "Open card context menu"
 msgstr "Kart bağlam menüsünü aç"
 
-#: lib/shortcutsData.js:36
+#: lib/shortcutsData.js:36 lib/shortcutsData.js:46
 msgid "Pin or unpin item"
 msgstr "Öğeyi sabitle veya sabitlemeyi kaldır"
 
@@ -539,38 +545,42 @@ msgid "Pickers"
 msgstr "Seçiciler"
 
 #: lib/shortcutsData.js:45
+msgid "Open context menu"
+msgstr "Bağlam menüsünü aç"
+
+#: lib/shortcutsData.js:47 lib/ui/catalogPickerView.js:302
 msgid "Remove item from Recent"
 msgstr "Öğeyi Son Kullanılanlar’dan kaldır"
 
-#: lib/symbolData.js:8
+#: lib/symbolData.js:9
 msgid "Math"
 msgstr "Matematik"
 
-#: lib/symbolData.js:9
+#: lib/symbolData.js:10
 msgid "Arrows & Keys"
 msgstr "Oklar ve Tuşlar"
 
-#: lib/symbolData.js:10
+#: lib/symbolData.js:11
 msgid "Currency"
 msgstr "Para Birimleri"
 
-#: lib/symbolData.js:11
+#: lib/symbolData.js:12
 msgid "Punctuation"
 msgstr "Noktalama"
 
-#: lib/symbolData.js:12
+#: lib/symbolData.js:13
 msgid "Greek"
 msgstr "Yunan Harfleri"
 
-#: lib/symbolData.js:13
+#: lib/symbolData.js:14
 msgid "Fractions & Powers"
 msgstr "Kesirler ve Üsler"
 
-#: lib/symbolData.js:14
+#: lib/symbolData.js:15
 msgid "Misc & Legal"
 msgstr "Diğer ve Yasal"
 
-#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:302
+#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:301
 msgid "Clear Clipboard History"
 msgstr "Pano Geçmişini Temizle"
 
@@ -602,19 +612,19 @@ msgstr "Sembol Geçmişini Temizle"
 msgid "Cleared symbol history"
 msgstr "Sembol geçmişi temizlendi"
 
-#: lib/ui/boardDrawer.js:299
+#: lib/ui/boardDrawer.js:298
 msgid "Disable Incognito Mode"
 msgstr "Gizli Modu Kapat"
 
-#: lib/ui/boardDrawer.js:299
+#: lib/ui/boardDrawer.js:298
 msgid "Enable Incognito Mode"
 msgstr "Gizli Modu Aç"
 
-#: lib/ui/boardDrawer.js:304 lib/ui/boardDrawer.js:496
+#: lib/ui/boardDrawer.js:303 lib/ui/boardDrawer.js:495
 msgid "Click again to confirm"
 msgstr "Onaylamak için tekrar tıklayın"
 
-#: lib/ui/boardDrawer.js:311 lib/ui/panelIndicator.js:42
+#: lib/ui/boardDrawer.js:310 lib/ui/panelIndicator.js:42
 msgid "Preferences"
 msgstr "Tercihler"
 
@@ -631,18 +641,14 @@ msgid "Click an emoji to paste"
 msgstr "Yapıştırmak için bir emojiye tıklayın"
 
 #: lib/ui/boardDrawer.js:391
-msgid "Right-click an emoji to remove from history"
-msgstr "Geçmişten kaldırmak için bir emojiye sağ tıklayın"
-
-#: lib/ui/boardDrawer.js:392
 msgid "No recent emojis yet"
 msgstr "Henüz son kullanılan emoji yok"
 
-#: lib/ui/boardDrawer.js:393
+#: lib/ui/boardDrawer.js:392
 msgid "Emojis you pick will appear here for quick access."
 msgstr "Seçtiğiniz emojiler hızlı erişim için burada görünecektir."
 
-#: lib/ui/boardDrawer.js:394
+#: lib/ui/boardDrawer.js:393
 msgid "No matching emojis"
 msgstr "Eşleşen emoji bulunamadı"
 
@@ -659,18 +665,14 @@ msgid "Click an emoticon to paste"
 msgstr "Yapıştırmak için bir ifadeye tıklayın"
 
 #: lib/ui/boardDrawer.js:410
-msgid "Right-click an emoticon to remove from history"
-msgstr "Geçmişten kaldırmak için bir ifadeye sağ tıklayın"
-
-#: lib/ui/boardDrawer.js:411
 msgid "No recent emoticons yet"
 msgstr "Henüz son kullanılan ifade yok"
 
-#: lib/ui/boardDrawer.js:412
+#: lib/ui/boardDrawer.js:411
 msgid "Emoticons you pick will appear here for quick access."
 msgstr "Seçtiğiniz ifadeler hızlı erişim için burada görünür."
 
-#: lib/ui/boardDrawer.js:413
+#: lib/ui/boardDrawer.js:412
 msgid "No matching emoticons"
 msgstr "Eşleşen ifade bulunamadı"
 
@@ -687,269 +689,259 @@ msgid "Click a symbol to paste"
 msgstr "Yapıştırmak için bir sembole tıklayın"
 
 #: lib/ui/boardDrawer.js:428
-msgid "Right-click a symbol to remove from history"
-msgstr "Geçmişten kaldırmak için bir sembole sağ tıklayın"
-
-#: lib/ui/boardDrawer.js:429
 msgid "No recent symbols yet"
 msgstr "Henüz son kullanılan sembol yok"
 
-#: lib/ui/boardDrawer.js:430
+#: lib/ui/boardDrawer.js:429
 msgid "Symbols you pick will appear here for quick access."
 msgstr "Seçtiğiniz semboller hızlı erişim için burada görünür."
 
-#: lib/ui/boardDrawer.js:431
+#: lib/ui/boardDrawer.js:430
 msgid "No matching symbols"
 msgstr "Eşleşen sembol bulunamadı"
 
-#: lib/ui/catalogPickerView.js:92
-msgid "Skin tone"
-msgstr "Ten rengi"
-
-#: lib/ui/catalogPickerView.js:154
-msgid "Loading…"
-msgstr "Yükleniyor…"
-
-#: lib/ui/catalogPickerView.js:167
-msgid "Try another keyword."
-msgstr "Başka bir anahtar kelime deneyin."
-
-#: lib/ui/catalogPickerView.js:180
-#, javascript-format
-msgid "%d results across all categories"
-msgstr "Tüm kategorilerde %d sonuç"
-
-#: lib/ui/catalogPickerView.js:238
-msgid "Right-click to remove"
-msgstr "Kaldırmak için sağ tıklayın"
-
-#: lib/ui/clipboardView.js:39
-msgid "Your clipboard is empty"
-msgstr "Panonuz boş"
-
-#: lib/ui/clipboardView.js:40
-msgid "Copy text, images, files, or file paths to see them here."
-msgstr "Burada görmek için metin, görsel, dosya veya dosya yolu kopyalayın."
-
-#: lib/ui/clipboardView.js:45 lib/ui/clipboardView.js:815
-msgid "Pinned"
-msgstr "Sabitlenenler"
-
-#: lib/ui/clipboardView.js:47
-msgid "No pinned items"
-msgstr "Sabitlenmiş öğe yok"
-
-#: lib/ui/clipboardView.js:48
-msgid "Pin important items to keep them here."
-msgstr "Önemli öğeleri burada tutmak için sabitleyin."
-
-#: lib/ui/clipboardView.js:53
-msgid "Text"
-msgstr "Metin"
-
-#: lib/ui/clipboardView.js:55
-msgid "No text items"
-msgstr "Metin öğesi yok"
-
-#: lib/ui/clipboardView.js:56
-msgid "Copied text, code, colors, and emojis will appear here."
-msgstr "Kopyalanan metinler, kodlar, renkler ve emojiler burada görünecektir."
-
-#: lib/ui/clipboardView.js:61
-msgid "Images"
-msgstr "Görseller"
-
-#: lib/ui/clipboardView.js:63
-msgid "No images"
-msgstr "Görsel yok"
-
-#: lib/ui/clipboardView.js:64
-msgid "Copied screenshots and images will appear here."
-msgstr "Kopyalanan ekran görüntüleri ve görseller burada görünecektir."
-
-#: lib/ui/clipboardView.js:69
-msgid "Files"
-msgstr "Dosyalar"
-
-#: lib/ui/clipboardView.js:71
-msgid "No files"
-msgstr "Dosya yok"
-
-#: lib/ui/clipboardView.js:72
-msgid "Copied files and file paths will appear here."
-msgstr "Kopyalanan dosyalar ve dosya yolları burada görünecektir."
-
-#: lib/ui/clipboardView.js:77
-msgid "Links"
-msgstr "Bağlantılar"
-
-#: lib/ui/clipboardView.js:79
-msgid "No links"
-msgstr "Bağlantı yok"
-
-#: lib/ui/clipboardView.js:80
-msgid "Copied web links will appear here."
-msgstr "Kopyalanan web bağlantıları burada görünecektir."
-
-#: lib/ui/clipboardView.js:158
-msgid "Search clipboard history…"
-msgstr "Pano geçmişinde ara…"
-
-#: lib/ui/clipboardView.js:159
-msgid "Filter clipboard items"
-msgstr "Pano öğelerini filtrele"
-
-#: lib/ui/clipboardView.js:293
-msgid "No matching clipboard items"
-msgstr "Eşleşen pano öğesi yok"
-
-#: lib/ui/clipboardView.js:294
-msgid "Try a different search term or filter."
-msgstr "Farklı bir arama terimi veya filtre deneyin."
-
-#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
-msgid "Unpin"
-msgstr "Sabitlemeyi Kaldır"
-
-#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
-msgid "Pin"
-msgstr "Sabitle"
-
-#: lib/ui/clipboardView.js:450 lib/ui/clipboardView.js:962
-msgid "Delete"
-msgstr "Sil"
-
-#: lib/ui/clipboardView.js:577
+#: lib/ui/cardContent.js:174
 msgid "File moved or deleted"
 msgstr "Dosya taşındı veya silindi"
 
-#: lib/ui/clipboardView.js:580
+#: lib/ui/cardContent.js:177
 msgid "FOLDER"
 msgstr "KLASÖR"
 
-#: lib/ui/clipboardView.js:580
+#: lib/ui/cardContent.js:177
 msgid "FILE"
 msgstr "DOSYA"
 
-#: lib/ui/clipboardView.js:582
+#: lib/ui/cardContent.js:179
 #, javascript-format
 msgid "%d FILES"
 msgstr "%d DOSYA"
 
-#: lib/ui/clipboardView.js:590
+#: lib/ui/cardContent.js:186
 msgid "Directory"
 msgstr "Klasör"
 
-#: lib/ui/clipboardView.js:594
+#: lib/ui/cardContent.js:191
 msgid "Paste the file itself (default click pastes path)"
 msgstr "Dosyanın kendisini yapıştır (normal tıklama yolu yapıştırır)"
 
-#: lib/ui/clipboardView.js:595
+#: lib/ui/cardContent.js:192
 msgid "Paste the file path as text (default click pastes file)"
 msgstr "Dosya yolunu metin olarak yapıştır (normal tıklama dosyayı yapıştırır)"
 
-#: lib/ui/clipboardView.js:612
+#: lib/ui/cardContent.js:209
 msgid "EMOJI"
 msgstr "EMOJİ"
 
-#: lib/ui/clipboardView.js:620
+#: lib/ui/cardContent.js:217
 #, javascript-format
 msgid "%d emojis"
 msgstr "%d emoji"
 
-#: lib/ui/clipboardView.js:637 lib/ui/clipboardView.js:715
-#: lib/ui/clipboardView.js:892 lib/ui/clipboardView.js:914
+#: lib/ui/cardContent.js:231 lib/ui/cardContent.js:310
+#: lib/ui/clipboardView.js:490 lib/ui/clipboardView.js:512
 msgid "Copy"
 msgstr "Kopyala"
 
-#: lib/ui/clipboardView.js:644
+#: lib/ui/cardContent.js:238
 msgid "COLOR"
 msgstr "RENK"
 
-#: lib/ui/clipboardView.js:693
+#: lib/ui/cardContent.js:288
 msgid "EMAIL"
 msgstr "E-POSTA"
 
-#: lib/ui/clipboardView.js:699
+#: lib/ui/cardContent.js:294
 msgid "Email"
 msgstr "E-posta"
 
-#: lib/ui/clipboardView.js:706
+#: lib/ui/cardContent.js:301
 #, javascript-format
 msgid "%d digits"
 msgstr "%d hane"
 
-#: lib/ui/clipboardView.js:708
+#: lib/ui/cardContent.js:303
 msgid "PHONE"
 msgstr "TELEFON"
 
-#: lib/ui/clipboardView.js:715 lib/ui/clipboardView.js:905
+#: lib/ui/cardContent.js:310 lib/ui/clipboardView.js:503
 msgid "Copy Digits"
 msgstr "Rakamları Kopyala"
 
-#: lib/ui/clipboardView.js:735
+#: lib/ui/cardContent.js:330
 msgid "LINK"
 msgstr "BAĞLANTI"
 
-#: lib/ui/clipboardView.js:745
+#: lib/ui/cardContent.js:340
 msgid "CODE"
 msgstr "KOD"
 
-#: lib/ui/clipboardView.js:745
+#: lib/ui/cardContent.js:340
 msgid "TEXT"
 msgstr "METİN"
 
-#: lib/ui/clipboardView.js:754
+#: lib/ui/cardContent.js:348
 #, javascript-format
 msgid "%d lines · %d chars"
 msgstr "%d satır · %d karakter"
 
-#: lib/ui/clipboardView.js:755
+#: lib/ui/cardContent.js:349
 #, javascript-format
 msgid "%d chars"
 msgstr "%d karakter"
 
-#: lib/ui/clipboardView.js:815
+#: lib/ui/catalogPickerView.js:105
+msgid "Skin tone"
+msgstr "Ten rengi"
+
+#: lib/ui/catalogPickerView.js:171
+msgid "Loading…"
+msgstr "Yükleniyor…"
+
+#: lib/ui/catalogPickerView.js:197 lib/ui/clipboardView.js:34
+msgid "No pinned items"
+msgstr "Sabitlenmiş öğe yok"
+
+#: lib/ui/catalogPickerView.js:197 lib/ui/clipboardView.js:35
+msgid "Pin important items to keep them here."
+msgstr "Önemli öğeleri burada tutmak için sabitleyin."
+
+#: lib/ui/catalogPickerView.js:198
+msgid "Try another keyword."
+msgstr "Başka bir anahtar kelime deneyin."
+
+#: lib/ui/catalogPickerView.js:204
+#, javascript-format
+msgid "%d results across all categories"
+msgstr "Tüm kategorilerde %d sonuç"
+
+#: lib/ui/catalogPickerView.js:295 lib/ui/clipboardView.js:383
+#: lib/ui/clipboardView.js:554
+msgid "Unpin"
+msgstr "Sabitlemeyi Kaldır"
+
+#: lib/ui/catalogPickerView.js:295 lib/ui/clipboardView.js:383
+#: lib/ui/clipboardView.js:554
+msgid "Pin"
+msgstr "Sabitle"
+
+#: lib/ui/catalogPickerView.js:313 lib/ui/clipboardView.js:414
 msgid "Unpinned"
 msgstr "Sabitleme kaldırıldı"
 
-#: lib/ui/clipboardView.js:836
+#: lib/ui/clipboardView.js:26
+msgid "Your clipboard is empty"
+msgstr "Panonuz boş"
+
+#: lib/ui/clipboardView.js:27
+msgid "Copy text, images, files, or file paths to see them here."
+msgstr "Burada görmek için metin, görsel, dosya veya dosya yolu kopyalayın."
+
+#: lib/ui/clipboardView.js:40
+msgid "Text"
+msgstr "Metin"
+
+#: lib/ui/clipboardView.js:42
+msgid "No text items"
+msgstr "Metin öğesi yok"
+
+#: lib/ui/clipboardView.js:43
+msgid "Copied text, code, colors, and emojis will appear here."
+msgstr "Kopyalanan metinler, kodlar, renkler ve emojiler burada görünecektir."
+
+#: lib/ui/clipboardView.js:48
+msgid "Images"
+msgstr "Görseller"
+
+#: lib/ui/clipboardView.js:50
+msgid "No images"
+msgstr "Görsel yok"
+
+#: lib/ui/clipboardView.js:51
+msgid "Copied screenshots and images will appear here."
+msgstr "Kopyalanan ekran görüntüleri ve görseller burada görünecektir."
+
+#: lib/ui/clipboardView.js:56
+msgid "Files"
+msgstr "Dosyalar"
+
+#: lib/ui/clipboardView.js:58
+msgid "No files"
+msgstr "Dosya yok"
+
+#: lib/ui/clipboardView.js:59
+msgid "Copied files and file paths will appear here."
+msgstr "Kopyalanan dosyalar ve dosya yolları burada görünecektir."
+
+#: lib/ui/clipboardView.js:64
+msgid "Links"
+msgstr "Bağlantılar"
+
+#: lib/ui/clipboardView.js:66
+msgid "No links"
+msgstr "Bağlantı yok"
+
+#: lib/ui/clipboardView.js:67
+msgid "Copied web links will appear here."
+msgstr "Kopyalanan web bağlantıları burada görünecektir."
+
+#: lib/ui/clipboardView.js:85
+msgid "Search clipboard history…"
+msgstr "Pano geçmişinde ara…"
+
+#: lib/ui/clipboardView.js:86
+msgid "Filter clipboard items"
+msgstr "Pano öğelerini filtrele"
+
+#: lib/ui/clipboardView.js:220
+msgid "No matching clipboard items"
+msgstr "Eşleşen pano öğesi yok"
+
+#: lib/ui/clipboardView.js:221
+msgid "Try a different search term or filter."
+msgstr "Farklı bir arama terimi veya filtre deneyin."
+
+#: lib/ui/clipboardView.js:387 lib/ui/clipboardView.js:560
+msgid "Delete"
+msgstr "Sil"
+
+#: lib/ui/clipboardView.js:434
 msgid "Open in browser"
 msgstr "Tarayıcıda aç"
 
-#: lib/ui/clipboardView.js:836
+#: lib/ui/clipboardView.js:434
 msgid "Could not open link"
 msgstr "Bağlantı açılamadı"
 
-#: lib/ui/clipboardView.js:838
+#: lib/ui/clipboardView.js:436
 msgid "Compose email"
 msgstr "E-posta oluştur"
 
-#: lib/ui/clipboardView.js:838
+#: lib/ui/clipboardView.js:436
 msgid "Could not open mail app"
 msgstr "E-posta uygulaması açılamadı"
 
-#: lib/ui/clipboardView.js:840
+#: lib/ui/clipboardView.js:438
 msgid "Call number"
 msgstr "Numarayı ara"
 
-#: lib/ui/clipboardView.js:840
+#: lib/ui/clipboardView.js:438
 msgid "Could not open phone app"
 msgstr "Telefon uygulaması açılamadı"
 
-#: lib/ui/clipboardView.js:892
+#: lib/ui/clipboardView.js:490
 msgid "Paste"
 msgstr "Yapıştır"
 
-#: lib/ui/clipboardView.js:921
+#: lib/ui/clipboardView.js:519
 msgid "Copy Without Formatting"
 msgstr "Biçimlendirmeden Kopyala"
 
-#: lib/ui/clipboardView.js:926
+#: lib/ui/clipboardView.js:524
 msgid "Copy Trimmed"
 msgstr "Kırparak Kopyala"
 
-#: lib/ui/clipboardView.js:947
+#: lib/ui/clipboardView.js:545
 msgid "Show QR Code"
 msgstr "QR Kodunu Göster"
 
@@ -988,6 +980,18 @@ msgstr "%d sa önce"
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d g önce"
+
+#~ msgid "Right-click an emoji to remove from history"
+#~ msgstr "Geçmişten kaldırmak için bir emojiye sağ tıklayın"
+
+#~ msgid "Right-click an emoticon to remove from history"
+#~ msgstr "Geçmişten kaldırmak için bir ifadeye sağ tıklayın"
+
+#~ msgid "Right-click a symbol to remove from history"
+#~ msgstr "Geçmişten kaldırmak için bir sembole sağ tıklayın"
+
+#~ msgid "Right-click to remove"
+#~ msgstr "Kaldırmak için sağ tıklayın"
 
 #~ msgid "IMAGE"
 #~ msgstr "GÖRSEL"

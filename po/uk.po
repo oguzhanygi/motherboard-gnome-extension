@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: Motherboard 1.0\n"
 "Report-Msgid-Bugs-To: https://github.com/oguzhanygi/motherboard-gnome-"
 "extension/issues\n"
-"POT-Creation-Date: 2026-12-25 22:42+0300\n"
+"POT-Creation-Date: 2026-12-27 00:10+0300\n"
 "PO-Revision-Date: 2026-12-20 23:00+0300\n"
 "Last-Translator: Motherboard Team\n"
 "Language-Team: Ukrainian\n"
@@ -18,23 +18,23 @@ msgstr ""
 "Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<12 || n%100>14) ? 1 : 2);\n"
 
-#: extension.js:122 lib/ui/boardDrawer.js:300
+#: extension.js:131 lib/ui/boardDrawer.js:299
 msgid "Incognito On"
 msgstr "Інкогніто увімкнено"
 
-#: extension.js:122 lib/ui/boardDrawer.js:300
+#: extension.js:131 lib/ui/boardDrawer.js:299
 msgid "Incognito Off"
 msgstr "Інкогніто вимкнено"
 
-#: extension.js:125
+#: extension.js:134
 msgid "Incognito mode enabled — clipboard paused"
 msgstr "Режим інкогніто увімкнено — буфер обміну призупинено"
 
-#: extension.js:126
+#: extension.js:135
 msgid "Incognito mode disabled — clipboard active"
 msgstr "Режим інкогніто вимкнено — буфер обміну активний"
 
-#: extension.js:156
+#: extension.js:165
 #, javascript-format
 msgid "Copied %s"
 msgstr "Скопійовано: %s"
@@ -139,11 +139,11 @@ msgstr "Дія для файлів"
 msgid "Default action on click or Enter"
 msgstr "Типова дія при кліку або Enter"
 
-#: prefs.js:145 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:878
+#: prefs.js:145 lib/ui/cardContent.js:189 lib/ui/clipboardView.js:476
 msgid "Paste as Path"
 msgstr "Вставити як шлях"
 
-#: prefs.js:146 lib/ui/clipboardView.js:592 lib/ui/clipboardView.js:883
+#: prefs.js:146 lib/ui/cardContent.js:189 lib/ui/clipboardView.js:481
 msgid "Paste as File"
 msgstr "Вставити як файл"
 
@@ -155,15 +155,15 @@ msgstr "Альтернативна дія для тексту"
 msgid "Action on Shift+Click or Shift+Enter"
 msgstr "Дія при Shift+кліку або Shift+Enter"
 
-#: prefs.js:154 lib/ui/clipboardView.js:921
+#: prefs.js:154 lib/ui/clipboardView.js:519
 msgid "Paste Without Formatting"
 msgstr "Вставити без форматування"
 
-#: prefs.js:155 lib/ui/clipboardView.js:926
+#: prefs.js:155 lib/ui/clipboardView.js:524
 msgid "Paste Trimmed"
 msgstr "Вставити очищеним"
 
-#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:292
+#: prefs.js:161 lib/shortcutsData.js:11 lib/ui/boardDrawer.js:291
 msgid "Copy Color"
 msgstr "Скопіювати колір"
 
@@ -191,7 +191,7 @@ msgstr "Обмеження"
 msgid "Max unpinned items"
 msgstr "Макс. незакріплених елементів"
 
-#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/clipboardView.js:620
+#: prefs.js:200 lib/ui/boardDrawer.js:35 lib/ui/cardContent.js:217
 msgid "Emoji"
 msgstr "Емодзі"
 
@@ -199,7 +199,7 @@ msgstr "Емодзі"
 msgid "Emoticons"
 msgstr "Емотикони"
 
-#: prefs.js:210 lib/emojiData.js:13 lib/ui/boardDrawer.js:49
+#: prefs.js:210 lib/emojiData.js:14 lib/ui/boardDrawer.js:49
 msgid "Symbols"
 msgstr "Символи"
 
@@ -315,7 +315,7 @@ msgstr "Немає виключених програм"
 msgid "Remove"
 msgstr "Вилучити"
 
-#: prefs.js:373 lib/ui/boardDrawer.js:307 lib/ui/boardDrawer.js:308
+#: prefs.js:373 lib/ui/boardDrawer.js:306 lib/ui/boardDrawer.js:307
 #: lib/ui/shortcutsDialog.js:15
 msgid "Shortcuts"
 msgstr "Скорочення"
@@ -345,103 +345,109 @@ msgid "Press Escape to cancel, or Backspace to disable."
 msgstr "Натисніть Escape для скасування або Backspace для вимкнення."
 
 #: lib/emojiData.js:4 lib/emoticonData.js:6 lib/symbolData.js:6
-#: lib/ui/clipboardView.js:36
+#: lib/ui/clipboardView.js:23
 msgid "All"
 msgstr "Усі"
 
 #: lib/emojiData.js:5 lib/emoticonData.js:7 lib/symbolData.js:7
+#: lib/ui/catalogPickerView.js:313 lib/ui/clipboardView.js:32
+#: lib/ui/clipboardView.js:414
+msgid "Pinned"
+msgstr "Закріплено"
+
+#: lib/emojiData.js:6 lib/emoticonData.js:8 lib/symbolData.js:8
 msgid "Recent"
 msgstr "Нещодавні"
 
-#: lib/emojiData.js:6
+#: lib/emojiData.js:7
 msgid "Smileys"
 msgstr "Смайли"
 
-#: lib/emojiData.js:7
+#: lib/emojiData.js:8
 msgid "People"
 msgstr "Люди"
 
-#: lib/emojiData.js:8
+#: lib/emojiData.js:9
 msgid "Nature"
 msgstr "Природа"
 
-#: lib/emojiData.js:9
+#: lib/emojiData.js:10
 msgid "Food"
 msgstr "Їжа"
 
-#: lib/emojiData.js:10
+#: lib/emojiData.js:11
 msgid "Travel"
 msgstr "Подорожі"
 
-#: lib/emojiData.js:11
+#: lib/emojiData.js:12
 msgid "Activities"
 msgstr "Заняття"
 
-#: lib/emojiData.js:12
+#: lib/emojiData.js:13
 msgid "Objects"
 msgstr "Об'єкти"
 
-#: lib/emojiData.js:14
+#: lib/emojiData.js:15
 msgid "Flags"
 msgstr "Прапори"
 
-#: lib/emojiData.js:23
+#: lib/emojiData.js:24
 msgid "Default"
 msgstr "Типовий"
 
-#: lib/emojiData.js:24
+#: lib/emojiData.js:25
 msgid "Light"
 msgstr "Світлий"
 
-#: lib/emojiData.js:25
+#: lib/emojiData.js:26
 msgid "Medium-Light"
 msgstr "Помірно світлий"
 
-#: lib/emojiData.js:26
+#: lib/emojiData.js:27
 msgid "Medium"
 msgstr "Середній"
 
-#: lib/emojiData.js:27
+#: lib/emojiData.js:28
 msgid "Medium-Dark"
 msgstr "Помірно темний"
 
-#: lib/emojiData.js:28
+#: lib/emojiData.js:29
 msgid "Dark"
 msgstr "Темний"
 
-#: lib/emoticonData.js:8
+#: lib/emoticonData.js:9
 msgid "Classic"
 msgstr "Класичні"
 
-#: lib/emoticonData.js:9
+#: lib/emoticonData.js:10
 msgid "Happy"
 msgstr "Радісні"
 
-#: lib/emoticonData.js:10
+#: lib/emoticonData.js:11
 msgid "Love"
 msgstr "Кохання"
 
-#: lib/emoticonData.js:11
+#: lib/emoticonData.js:12
 msgid "Shrug & Chill"
 msgstr "Спокій і байдужість"
 
-#: lib/emoticonData.js:12
+#: lib/emoticonData.js:13
 msgid "Sad & Sorry"
 msgstr "Сум і вибачення"
 
-#: lib/emoticonData.js:13
+#: lib/emoticonData.js:14
 msgid "Angry & Flip"
 msgstr "Злість і бунт"
 
-#: lib/emoticonData.js:14
+#: lib/emoticonData.js:15
 msgid "Surprised"
 msgstr "Здивування"
 
-#: lib/emoticonData.js:15
+#: lib/emoticonData.js:16
 msgid "Animals"
 msgstr "Тварини"
 
-#: lib/emoticonData.js:16
+#: lib/emoticonData.js:17
 msgid "Actions & Cool"
 msgstr "Дії та крутість"
 
@@ -461,7 +467,7 @@ msgstr "Відкрити вибір емотиконів"
 msgid "Open Symbol Picker"
 msgstr "Відкрити вибір символів"
 
-#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:297
+#: lib/shortcutsData.js:10 lib/ui/boardDrawer.js:296
 msgid "Toggle Incognito Mode"
 msgstr "Перемкнути режим інкогніто"
 
@@ -521,7 +527,7 @@ msgstr "Швидке вставлення слотів 1–9"
 msgid "Open card context menu"
 msgstr "Відкрити контекстне меню картки"
 
-#: lib/shortcutsData.js:36
+#: lib/shortcutsData.js:36 lib/shortcutsData.js:46
 msgid "Pin or unpin item"
 msgstr "Закріпити або відкріпити елемент"
 
@@ -538,38 +544,42 @@ msgid "Pickers"
 msgstr "Панелі вибору"
 
 #: lib/shortcutsData.js:45
+msgid "Open context menu"
+msgstr "Відкрити контекстне меню"
+
+#: lib/shortcutsData.js:47 lib/ui/catalogPickerView.js:302
 msgid "Remove item from Recent"
 msgstr "Прибрати елемент із Нещодавніх"
 
-#: lib/symbolData.js:8
+#: lib/symbolData.js:9
 msgid "Math"
 msgstr "Математика"
 
-#: lib/symbolData.js:9
+#: lib/symbolData.js:10
 msgid "Arrows & Keys"
 msgstr "Стрілки та клавіші"
 
-#: lib/symbolData.js:10
+#: lib/symbolData.js:11
 msgid "Currency"
 msgstr "Валюти"
 
-#: lib/symbolData.js:11
+#: lib/symbolData.js:12
 msgid "Punctuation"
 msgstr "Пунктуація"
 
-#: lib/symbolData.js:12
+#: lib/symbolData.js:13
 msgid "Greek"
 msgstr "Грецькі"
 
-#: lib/symbolData.js:13
+#: lib/symbolData.js:14
 msgid "Fractions & Powers"
 msgstr "Дроби та степені"
 
-#: lib/symbolData.js:14
+#: lib/symbolData.js:15
 msgid "Misc & Legal"
 msgstr "Різне та правові"
 
-#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:302
+#: lib/ui/boardDrawer.js:29 lib/ui/boardDrawer.js:301
 msgid "Clear Clipboard History"
 msgstr "Очистити історію буфера обміну"
 
@@ -601,19 +611,19 @@ msgstr "Очистити історію символів"
 msgid "Cleared symbol history"
 msgstr "Історію символів очищено"
 
-#: lib/ui/boardDrawer.js:299
+#: lib/ui/boardDrawer.js:298
 msgid "Disable Incognito Mode"
 msgstr "Вимкнути режим інкогніто"
 
-#: lib/ui/boardDrawer.js:299
+#: lib/ui/boardDrawer.js:298
 msgid "Enable Incognito Mode"
 msgstr "Увімкнути режим інкогніто"
 
-#: lib/ui/boardDrawer.js:304 lib/ui/boardDrawer.js:496
+#: lib/ui/boardDrawer.js:303 lib/ui/boardDrawer.js:495
 msgid "Click again to confirm"
 msgstr "Клацніть ще раз для підтвердження"
 
-#: lib/ui/boardDrawer.js:311 lib/ui/panelIndicator.js:42
+#: lib/ui/boardDrawer.js:310 lib/ui/panelIndicator.js:42
 msgid "Preferences"
 msgstr "Налаштування"
 
@@ -630,18 +640,14 @@ msgid "Click an emoji to paste"
 msgstr "Клацніть емодзі, щоб вставити"
 
 #: lib/ui/boardDrawer.js:391
-msgid "Right-click an emoji to remove from history"
-msgstr "Клацніть правою кнопкою по емодзі, щоб видалити з історії"
-
-#: lib/ui/boardDrawer.js:392
 msgid "No recent emojis yet"
 msgstr "Ще немає нещодавніх емодзі"
 
-#: lib/ui/boardDrawer.js:393
+#: lib/ui/boardDrawer.js:392
 msgid "Emojis you pick will appear here for quick access."
 msgstr "Вибрані емодзі з'являться тут для швидкого доступу."
 
-#: lib/ui/boardDrawer.js:394
+#: lib/ui/boardDrawer.js:393
 msgid "No matching emojis"
 msgstr "Немає відповідних емодзі"
 
@@ -658,18 +664,14 @@ msgid "Click an emoticon to paste"
 msgstr "Клацніть емотикон, щоб вставити"
 
 #: lib/ui/boardDrawer.js:410
-msgid "Right-click an emoticon to remove from history"
-msgstr "Клацніть правою кнопкою по емотикону, щоб видалити з історії"
-
-#: lib/ui/boardDrawer.js:411
 msgid "No recent emoticons yet"
 msgstr "Ще немає нещодавніх емотиконів"
 
-#: lib/ui/boardDrawer.js:412
+#: lib/ui/boardDrawer.js:411
 msgid "Emoticons you pick will appear here for quick access."
 msgstr "Вибрані емотикони з'являться тут для швидкого доступу."
 
-#: lib/ui/boardDrawer.js:413
+#: lib/ui/boardDrawer.js:412
 msgid "No matching emoticons"
 msgstr "Немає відповідних емотиконів"
 
@@ -686,270 +688,260 @@ msgid "Click a symbol to paste"
 msgstr "Клацніть символ, щоб вставити"
 
 #: lib/ui/boardDrawer.js:428
-msgid "Right-click a symbol to remove from history"
-msgstr "Клацніть правою кнопкою по символу, щоб видалити з історії"
-
-#: lib/ui/boardDrawer.js:429
 msgid "No recent symbols yet"
 msgstr "Ще немає нещодавніх символів"
 
-#: lib/ui/boardDrawer.js:430
+#: lib/ui/boardDrawer.js:429
 msgid "Symbols you pick will appear here for quick access."
 msgstr "Вибрані символи з'являться тут для швидкого доступу."
 
-#: lib/ui/boardDrawer.js:431
+#: lib/ui/boardDrawer.js:430
 msgid "No matching symbols"
 msgstr "Немає відповідних символів"
 
-#: lib/ui/catalogPickerView.js:92
-msgid "Skin tone"
-msgstr "Відтінок шкіри"
-
-#: lib/ui/catalogPickerView.js:154
-msgid "Loading…"
-msgstr "Завантаження…"
-
-#: lib/ui/catalogPickerView.js:167
-msgid "Try another keyword."
-msgstr "Спробуйте інше ключове слово."
-
-#: lib/ui/catalogPickerView.js:180
-#, javascript-format
-msgid "%d results across all categories"
-msgstr "%d результатів у всіх категоріях"
-
-#: lib/ui/catalogPickerView.js:238
-msgid "Right-click to remove"
-msgstr "Правий клік для видалення"
-
-#: lib/ui/clipboardView.js:39
-msgid "Your clipboard is empty"
-msgstr "Буфер обміну порожній"
-
-#: lib/ui/clipboardView.js:40
-msgid "Copy text, images, files, or file paths to see them here."
-msgstr ""
-"Скопіюйте текст, зображення, файли або шляхи до файлів, щоб побачити їх тут."
-
-#: lib/ui/clipboardView.js:45 lib/ui/clipboardView.js:815
-msgid "Pinned"
-msgstr "Закріплено"
-
-#: lib/ui/clipboardView.js:47
-msgid "No pinned items"
-msgstr "Немає закріплених елементів"
-
-#: lib/ui/clipboardView.js:48
-msgid "Pin important items to keep them here."
-msgstr "Закріпіть важливі елементи, щоб зберегти їх тут."
-
-#: lib/ui/clipboardView.js:53
-msgid "Text"
-msgstr "Текст"
-
-#: lib/ui/clipboardView.js:55
-msgid "No text items"
-msgstr "Немає текстових елементів"
-
-#: lib/ui/clipboardView.js:56
-msgid "Copied text, code, colors, and emojis will appear here."
-msgstr "Скопійований текст, код, кольори та емодзі з'являться тут."
-
-#: lib/ui/clipboardView.js:61
-msgid "Images"
-msgstr "Зображення"
-
-#: lib/ui/clipboardView.js:63
-msgid "No images"
-msgstr "Немає зображень"
-
-#: lib/ui/clipboardView.js:64
-msgid "Copied screenshots and images will appear here."
-msgstr "Скопійовані знімки екрана та зображення з'являться тут."
-
-#: lib/ui/clipboardView.js:69
-msgid "Files"
-msgstr "Файли"
-
-#: lib/ui/clipboardView.js:71
-msgid "No files"
-msgstr "Немає файлів"
-
-#: lib/ui/clipboardView.js:72
-msgid "Copied files and file paths will appear here."
-msgstr "Скопійовані файли та шляхи до файлів з'являться тут."
-
-#: lib/ui/clipboardView.js:77
-msgid "Links"
-msgstr "Посилання"
-
-#: lib/ui/clipboardView.js:79
-msgid "No links"
-msgstr "Немає посилань"
-
-#: lib/ui/clipboardView.js:80
-msgid "Copied web links will appear here."
-msgstr "Скопійовані вебпосилання з'являться тут."
-
-#: lib/ui/clipboardView.js:158
-msgid "Search clipboard history…"
-msgstr "Пошук в історії буфера обміну…"
-
-#: lib/ui/clipboardView.js:159
-msgid "Filter clipboard items"
-msgstr "Фільтрувати елементи буфера обміну"
-
-#: lib/ui/clipboardView.js:293
-msgid "No matching clipboard items"
-msgstr "Немає відповідних елементів буфера обміну"
-
-#: lib/ui/clipboardView.js:294
-msgid "Try a different search term or filter."
-msgstr "Спробуйте інший пошуковий запит або фільтр."
-
-#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
-msgid "Unpin"
-msgstr "Відкріпити"
-
-#: lib/ui/clipboardView.js:446 lib/ui/clipboardView.js:956
-msgid "Pin"
-msgstr "Закріпити"
-
-#: lib/ui/clipboardView.js:450 lib/ui/clipboardView.js:962
-msgid "Delete"
-msgstr "Видалити"
-
-#: lib/ui/clipboardView.js:577
+#: lib/ui/cardContent.js:174
 msgid "File moved or deleted"
 msgstr "Файл переміщено або видалено"
 
-#: lib/ui/clipboardView.js:580
+#: lib/ui/cardContent.js:177
 msgid "FOLDER"
 msgstr "ТЕКА"
 
-#: lib/ui/clipboardView.js:580
+#: lib/ui/cardContent.js:177
 msgid "FILE"
 msgstr "ФАЙЛ"
 
-#: lib/ui/clipboardView.js:582
+#: lib/ui/cardContent.js:179
 #, javascript-format
 msgid "%d FILES"
 msgstr "%d ФАЙЛІВ"
 
-#: lib/ui/clipboardView.js:590
+#: lib/ui/cardContent.js:186
 msgid "Directory"
 msgstr "Каталог"
 
-#: lib/ui/clipboardView.js:594
+#: lib/ui/cardContent.js:191
 msgid "Paste the file itself (default click pastes path)"
 msgstr "Вставити сам файл (типове клацання вставляє шлях)"
 
-#: lib/ui/clipboardView.js:595
+#: lib/ui/cardContent.js:192
 msgid "Paste the file path as text (default click pastes file)"
 msgstr "Вставити шлях до файлу як текст (типове клацання вставляє файл)"
 
-#: lib/ui/clipboardView.js:612
+#: lib/ui/cardContent.js:209
 msgid "EMOJI"
 msgstr "ЕМОДЗІ"
 
-#: lib/ui/clipboardView.js:620
+#: lib/ui/cardContent.js:217
 #, javascript-format
 msgid "%d emojis"
 msgstr "%d емодзі"
 
-#: lib/ui/clipboardView.js:637 lib/ui/clipboardView.js:715
-#: lib/ui/clipboardView.js:892 lib/ui/clipboardView.js:914
+#: lib/ui/cardContent.js:231 lib/ui/cardContent.js:310
+#: lib/ui/clipboardView.js:490 lib/ui/clipboardView.js:512
 msgid "Copy"
 msgstr "Копіювати"
 
-#: lib/ui/clipboardView.js:644
+#: lib/ui/cardContent.js:238
 msgid "COLOR"
 msgstr "КОЛІР"
 
-#: lib/ui/clipboardView.js:693
+#: lib/ui/cardContent.js:288
 msgid "EMAIL"
 msgstr "ПОШТА"
 
-#: lib/ui/clipboardView.js:699
+#: lib/ui/cardContent.js:294
 msgid "Email"
 msgstr "Ел. пошта"
 
-#: lib/ui/clipboardView.js:706
+#: lib/ui/cardContent.js:301
 #, javascript-format
 msgid "%d digits"
 msgstr "%d цифр"
 
-#: lib/ui/clipboardView.js:708
+#: lib/ui/cardContent.js:303
 msgid "PHONE"
 msgstr "ТЕЛЕФОН"
 
-#: lib/ui/clipboardView.js:715 lib/ui/clipboardView.js:905
+#: lib/ui/cardContent.js:310 lib/ui/clipboardView.js:503
 msgid "Copy Digits"
 msgstr "Копіювати цифри"
 
-#: lib/ui/clipboardView.js:735
+#: lib/ui/cardContent.js:330
 msgid "LINK"
 msgstr "ПОСИЛАННЯ"
 
-#: lib/ui/clipboardView.js:745
+#: lib/ui/cardContent.js:340
 msgid "CODE"
 msgstr "КОД"
 
-#: lib/ui/clipboardView.js:745
+#: lib/ui/cardContent.js:340
 msgid "TEXT"
 msgstr "ТЕКСТ"
 
-#: lib/ui/clipboardView.js:754
+#: lib/ui/cardContent.js:348
 #, javascript-format
 msgid "%d lines · %d chars"
 msgstr "%d рядк. · %d симв."
 
-#: lib/ui/clipboardView.js:755
+#: lib/ui/cardContent.js:349
 #, javascript-format
 msgid "%d chars"
 msgstr "%d симв."
 
-#: lib/ui/clipboardView.js:815
+#: lib/ui/catalogPickerView.js:105
+msgid "Skin tone"
+msgstr "Відтінок шкіри"
+
+#: lib/ui/catalogPickerView.js:171
+msgid "Loading…"
+msgstr "Завантаження…"
+
+#: lib/ui/catalogPickerView.js:197 lib/ui/clipboardView.js:34
+msgid "No pinned items"
+msgstr "Немає закріплених елементів"
+
+#: lib/ui/catalogPickerView.js:197 lib/ui/clipboardView.js:35
+msgid "Pin important items to keep them here."
+msgstr "Закріпіть важливі елементи, щоб зберегти їх тут."
+
+#: lib/ui/catalogPickerView.js:198
+msgid "Try another keyword."
+msgstr "Спробуйте інше ключове слово."
+
+#: lib/ui/catalogPickerView.js:204
+#, javascript-format
+msgid "%d results across all categories"
+msgstr "%d результатів у всіх категоріях"
+
+#: lib/ui/catalogPickerView.js:295 lib/ui/clipboardView.js:383
+#: lib/ui/clipboardView.js:554
+msgid "Unpin"
+msgstr "Відкріпити"
+
+#: lib/ui/catalogPickerView.js:295 lib/ui/clipboardView.js:383
+#: lib/ui/clipboardView.js:554
+msgid "Pin"
+msgstr "Закріпити"
+
+#: lib/ui/catalogPickerView.js:313 lib/ui/clipboardView.js:414
 msgid "Unpinned"
 msgstr "Відкріплено"
 
-#: lib/ui/clipboardView.js:836
+#: lib/ui/clipboardView.js:26
+msgid "Your clipboard is empty"
+msgstr "Буфер обміну порожній"
+
+#: lib/ui/clipboardView.js:27
+msgid "Copy text, images, files, or file paths to see them here."
+msgstr ""
+"Скопіюйте текст, зображення, файли або шляхи до файлів, щоб побачити їх тут."
+
+#: lib/ui/clipboardView.js:40
+msgid "Text"
+msgstr "Текст"
+
+#: lib/ui/clipboardView.js:42
+msgid "No text items"
+msgstr "Немає текстових елементів"
+
+#: lib/ui/clipboardView.js:43
+msgid "Copied text, code, colors, and emojis will appear here."
+msgstr "Скопійований текст, код, кольори та емодзі з'являться тут."
+
+#: lib/ui/clipboardView.js:48
+msgid "Images"
+msgstr "Зображення"
+
+#: lib/ui/clipboardView.js:50
+msgid "No images"
+msgstr "Немає зображень"
+
+#: lib/ui/clipboardView.js:51
+msgid "Copied screenshots and images will appear here."
+msgstr "Скопійовані знімки екрана та зображення з'являться тут."
+
+#: lib/ui/clipboardView.js:56
+msgid "Files"
+msgstr "Файли"
+
+#: lib/ui/clipboardView.js:58
+msgid "No files"
+msgstr "Немає файлів"
+
+#: lib/ui/clipboardView.js:59
+msgid "Copied files and file paths will appear here."
+msgstr "Скопійовані файли та шляхи до файлів з'являться тут."
+
+#: lib/ui/clipboardView.js:64
+msgid "Links"
+msgstr "Посилання"
+
+#: lib/ui/clipboardView.js:66
+msgid "No links"
+msgstr "Немає посилань"
+
+#: lib/ui/clipboardView.js:67
+msgid "Copied web links will appear here."
+msgstr "Скопійовані вебпосилання з'являться тут."
+
+#: lib/ui/clipboardView.js:85
+msgid "Search clipboard history…"
+msgstr "Пошук в історії буфера обміну…"
+
+#: lib/ui/clipboardView.js:86
+msgid "Filter clipboard items"
+msgstr "Фільтрувати елементи буфера обміну"
+
+#: lib/ui/clipboardView.js:220
+msgid "No matching clipboard items"
+msgstr "Немає відповідних елементів буфера обміну"
+
+#: lib/ui/clipboardView.js:221
+msgid "Try a different search term or filter."
+msgstr "Спробуйте інший пошуковий запит або фільтр."
+
+#: lib/ui/clipboardView.js:387 lib/ui/clipboardView.js:560
+msgid "Delete"
+msgstr "Видалити"
+
+#: lib/ui/clipboardView.js:434
 msgid "Open in browser"
 msgstr "Відкрити у браузері"
 
-#: lib/ui/clipboardView.js:836
+#: lib/ui/clipboardView.js:434
 msgid "Could not open link"
 msgstr "Не вдалося відкрити посилання"
 
-#: lib/ui/clipboardView.js:838
+#: lib/ui/clipboardView.js:436
 msgid "Compose email"
 msgstr "Написати листа"
 
-#: lib/ui/clipboardView.js:838
+#: lib/ui/clipboardView.js:436
 msgid "Could not open mail app"
 msgstr "Не вдалося відкрити поштову програму"
 
-#: lib/ui/clipboardView.js:840
+#: lib/ui/clipboardView.js:438
 msgid "Call number"
 msgstr "Зателефонувати"
 
-#: lib/ui/clipboardView.js:840
+#: lib/ui/clipboardView.js:438
 msgid "Could not open phone app"
 msgstr "Не вдалося відкрити програму для дзвінків"
 
-#: lib/ui/clipboardView.js:892
+#: lib/ui/clipboardView.js:490
 msgid "Paste"
 msgstr "Вставити"
 
-#: lib/ui/clipboardView.js:921
+#: lib/ui/clipboardView.js:519
 msgid "Copy Without Formatting"
 msgstr "Копіювати без форматування"
 
-#: lib/ui/clipboardView.js:926
+#: lib/ui/clipboardView.js:524
 msgid "Copy Trimmed"
 msgstr "Копіювати очищеним"
 
-#: lib/ui/clipboardView.js:947
+#: lib/ui/clipboardView.js:545
 msgid "Show QR Code"
 msgstr "Показати QR-код"
 
@@ -988,6 +980,18 @@ msgstr "%d год тому"
 #, javascript-format
 msgid "%dd ago"
 msgstr "%d дн тому"
+
+#~ msgid "Right-click an emoji to remove from history"
+#~ msgstr "Клацніть правою кнопкою по емодзі, щоб видалити з історії"
+
+#~ msgid "Right-click an emoticon to remove from history"
+#~ msgstr "Клацніть правою кнопкою по емотикону, щоб видалити з історії"
+
+#~ msgid "Right-click a symbol to remove from history"
+#~ msgstr "Клацніть правою кнопкою по символу, щоб видалити з історії"
+
+#~ msgid "Right-click to remove"
+#~ msgstr "Правий клік для видалення"
 
 #~ msgid "IMAGE"
 #~ msgstr "ЗОБРАЖЕННЯ"

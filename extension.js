@@ -7,6 +7,7 @@ import { PickPixel } from 'resource:///org/gnome/shell/ui/screenshot.js';
 
 import { ClipboardManager } from './lib/clipboardManager.js';
 import { formatColorAs } from './lib/contentUtils.js';
+import { PinnedItems } from './lib/pinnedItems.js';
 import { RecentHistory } from './lib/recentHistory.js';
 import { StorageManager } from './lib/storage.js';
 import { BoardDrawer } from './lib/ui/boardDrawer.js';
@@ -24,12 +25,18 @@ export default class BoardExtension extends Extension {
             emoticon: new RecentHistory('emoticon', this._settings, this._storage),
             symbol: new RecentHistory('symbol', this._settings, this._storage),
         };
+        this._pins = {
+            emoji: new PinnedItems('emoji', this._storage),
+            emoticon: new PinnedItems('emoticon', this._storage),
+            symbol: new PinnedItems('symbol', this._storage),
+        };
 
         this._drawer = new BoardDrawer({
             settings: this._settings,
             storage: this._storage,
             clipboard: this._clipboard,
             histories: this._histories,
+            pins: this._pins,
             gettext: this._gettext,
             onOpenPrefs: () => this.openPreferences(),
             onCopyColor: () => this._pickColor(),
@@ -80,6 +87,7 @@ export default class BoardExtension extends Extension {
         for (const history of Object.values(this._histories))
             history.destroy();
         this._histories = null;
+        this._pins = null;
         this._clipboard.destroy();
         this._clipboard = null;
         this._storage = null;
@@ -113,6 +121,8 @@ export default class BoardExtension extends Extension {
         this._clipboard.save();
         for (const history of Object.values(this._histories))
             history.save();
+        for (const pins of Object.values(this._pins))
+            pins.save();
     }
 
     _toggleIncognito() {

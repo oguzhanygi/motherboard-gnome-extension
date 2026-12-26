@@ -865,6 +865,24 @@
     color: #fafafb;
 }
 
+.board-emoji-btn.board-picker-btn-pinned,
+.board-emoticon-btn.board-picker-btn-pinned,
+.board-symbol-btn.board-picker-btn-pinned {
+    background-color: st-transparentize(-st-accent-color, 0.76);
+}
+
+.board-emoji-btn.board-picker-btn-pinned:hover,
+.board-emoticon-btn.board-picker-btn-pinned:hover,
+.board-symbol-btn.board-picker-btn-pinned:hover {
+    background-color: st-transparentize(-st-accent-color, 0.66);
+}
+
+.board-emoji-btn.board-picker-btn-pinned:active,
+.board-emoticon-btn.board-picker-btn-pinned:active,
+.board-symbol-btn.board-picker-btn-pinned:active {
+    background-color: st-transparentize(-st-accent-color, 0.60);
+}
+
 /* Emoji Skin Tone Selector Bar */
 .board-skin-tone-bar {
     spacing: 4px;
@@ -1642,4 +1660,23 @@
 
 .board-drawer.board-theme-light.board-drawer-blurred .board-mode-tab-active:hover {
     background-color: rgba(0, 0, 0, 0.13);
+}
+
+/* After the blurred rules, which are as specific */
+.board-drawer.board-theme-light .board-emoji-btn.board-picker-btn-pinned,
+.board-drawer.board-theme-light .board-emoticon-btn.board-picker-btn-pinned,
+.board-drawer.board-theme-light .board-symbol-btn.board-picker-btn-pinned {
+    background-color: st-transparentize(-st-accent-color, 0.82);
+}
+
+.board-drawer.board-theme-light .board-emoji-btn.board-picker-btn-pinned:hover,
+.board-drawer.board-theme-light .board-emoticon-btn.board-picker-btn-pinned:hover,
+.board-drawer.board-theme-light .board-symbol-btn.board-picker-btn-pinned:hover {
+    background-color: st-transparentize(-st-accent-color, 0.72);
+}
+
+.board-drawer.board-theme-light .board-emoji-btn.board-picker-btn-pinned:active,
+.board-drawer.board-theme-light .board-emoticon-btn.board-picker-btn-pinned:active,
+.board-drawer.board-theme-light .board-symbol-btn.board-picker-btn-pinned:active {
+    background-color: st-transparentize(-st-accent-color, 0.66);
 }
